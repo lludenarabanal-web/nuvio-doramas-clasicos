@@ -1,0 +1,32 @@
+{
+  "name": "Doramas Clásicos ES",
+  "version": "1.2.0",
+  "scrapers": [
+    {
+      "id": "joyaarchive",
+      "name": "Joya en el Palacio (Español)",
+      "description": "Una joya en el palacio con audio en español desde Internet Archive.",
+      "version": "1.0.0",
+      "author": "Ajuste local",
+      "supportedTypes": ["tv"],
+      "filename": "joya.js",
+      "enabled": true,
+      "formats": ["mp4"],
+      "contentLanguage": ["es"],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "doramasclasicos",
+      "name": "Doramas Clásicos ES",
+      "description": "Doramas antiguos con audio en español desde Internet Archive (Videoplaytv y otros).",
+      "version": "1.0.0",
+      "author": "Ajuste local",
+      "supportedTypes": ["tv", "movie"],
+      "filename": "clasicos.js",
+      "enabled": true,
+      "formats": ["mp4"],
+      "contentLanguage": ["es"],
+      "supportsExternalPlayer": true
+    }
+  ]
+}
