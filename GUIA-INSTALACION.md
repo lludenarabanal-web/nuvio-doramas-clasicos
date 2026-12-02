@@ -34,7 +34,7 @@ En **Perfil → Configuración → Contenido y descubrimiento → Plugins**:
 |---|---|
 | Nuvio Latam+ 2.2.30 | `https://raw.githubusercontent.com/tico%6cibre/Nuvio/%6dain/manifest.json` |
 | Donghua Extensions 1.1.0 | `https://raw.githubusercontent.com/robertozv80/nuvio-donghua/47488915ecdab3fc29464f0086c5d57756bfa30f/manifest.json` |
-| Doramas Clásicos ES 1.2.0 | `https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/PENDING/manifest.json` |
+| Doramas Clásicos ES 1.2.0 | `https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/66748c2668a6a33dce1c8e78fc0dd71dfbc137f9/manifest.json` |
 
 - Activar **Habilitar proveedores de complementos a nivel mundial**.
 - Activar **Proveedores de complementos de grupo por repositorio**.
