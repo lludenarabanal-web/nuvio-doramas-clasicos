@@ -20,7 +20,7 @@ servidos por **HTTP directo** desde Internet Archive. Sin torrent, sin P2P y sin
 2. Pega la URL del manifiesto:
 
    ```text
-   https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/PENDING/manifest.json
+   https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/d9a608bfaa518dd4890843e107a3f5f8d4f0b3fb/manifest.json
    ```
 
 3. Toca **Instalar repositorio de complementos**.
