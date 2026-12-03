@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-cultura-24",
+    "type": "tv",
+    "name": "Cultura 24",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cultura-24.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cultura-24.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cultura-24.svg",
+    "logo": "https://i.imgur.com/h0LxXsx.png",
+    "description": "Señal en vivo de Cultura 24. Cultura, educación y producción peruana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Cultura"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

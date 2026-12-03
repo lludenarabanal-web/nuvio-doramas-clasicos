@@ -1,0 +1,45 @@
+{
+  "id": "org.lludenarabanal.tvperu",
+  "version": "1.0.0",
+  "name": "TV Perú en Vivo",
+  "description": "Canales peruanos en vivo en español: TV nacional, noticias, deportes, música y señales regionales. HTTP directo, sin P2P.",
+  "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/assets/logo.svg",
+  "types": [
+    "tv"
+  ],
+  "resources": [
+    "catalog",
+    "meta",
+    "stream"
+  ],
+  "catalogs": [
+    {
+      "type": "tv",
+      "id": "peru",
+      "name": "TV Perú en Vivo"
+    },
+    {
+      "type": "tv",
+      "id": "noticias",
+      "name": "Noticias Perú"
+    },
+    {
+      "type": "tv",
+      "id": "deportes",
+      "name": "Deportes Perú"
+    },
+    {
+      "type": "tv",
+      "id": "regional",
+      "name": "TV Regional Perú"
+    },
+    {
+      "type": "tv",
+      "id": "musica",
+      "name": "Música y Cultura Perú"
+    }
+  ],
+  "behaviorHints": {
+    "adult": false
+  }
+}

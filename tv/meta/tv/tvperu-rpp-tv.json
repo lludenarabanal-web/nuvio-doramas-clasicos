@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-rpp-tv",
+    "type": "tv",
+    "name": "RPP TV",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rpp-tv.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rpp-tv.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rpp-tv.svg",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/36/RPP_logo.png",
+    "description": "Señal en vivo de RPP TV. Noticias y actualidad de Perú.",
+    "releaseInfo": "1080p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Noticias"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

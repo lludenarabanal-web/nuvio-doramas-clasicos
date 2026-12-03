@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-unitel-peru",
+    "type": "tv",
+    "name": "Unitel Perú",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/unitel-peru.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/unitel-peru.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/unitel-peru.svg",
+    "logo": "https://i.imgur.com/F0PWpyc.png",
+    "description": "Señal en vivo de Unitel Perú. Señal regional peruana.",
+    "releaseInfo": "1080p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Regional"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

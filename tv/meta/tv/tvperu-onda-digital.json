@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-onda-digital",
+    "type": "tv",
+    "name": "Onda Digital",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/onda-digital.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/onda-digital.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/onda-digital.svg",
+    "logo": "https://i.imgur.com/3R2emx7.jpg",
+    "description": "Señal en vivo de Onda Digital. Señal regional peruana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Regional"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

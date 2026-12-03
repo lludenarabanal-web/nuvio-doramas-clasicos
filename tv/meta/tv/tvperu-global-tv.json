@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-global-tv",
+    "type": "tv",
+    "name": "Global TV",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/global-tv.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/global-tv.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/global-tv.svg",
+    "logo": "https://i.imgur.com/yuEou9C.png",
+    "description": "Señal en vivo de Global TV. Programación general, noticias y entretenimiento.",
+    "releaseInfo": "1080p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "General"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

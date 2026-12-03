@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-latina-noticias",
+    "type": "tv",
+    "name": "Latina Noticias 24/7",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/latina-noticias.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/latina-noticias.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/latina-noticias.svg",
+    "logo": "https://assets.rudo.video/assets/latina/live/logoApi_4b43aad719f5bbf7aa2813c2199e6e3e1755620584.png",
+    "description": "Señal en vivo de Latina Noticias 24/7. Noticias y actualidad de Perú.",
+    "releaseInfo": "1080p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Noticias"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

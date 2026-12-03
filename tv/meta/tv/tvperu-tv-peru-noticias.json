@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-tv-peru-noticias",
+    "type": "tv",
+    "name": "TV Perú Noticias",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-peru-noticias.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-peru-noticias.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-peru-noticias.svg",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TV_Per%C3%BA_Noticias_-_2019_logo.png/960px-TV_Per%C3%BA_Noticias_-_2019_logo.png",
+    "description": "Señal en vivo de TV Perú Noticias. Noticias y actualidad de Perú.",
+    "releaseInfo": "1080p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Noticias"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "Cultura 24",
+      "title": "720p • En vivo",
+      "description": "Señal en vivo • 720p",
+      "url": "https://www.opencaster.com/resources/hls_stream/cultura24.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

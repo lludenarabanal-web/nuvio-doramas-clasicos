@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-radio-onda-digital",
+    "type": "tv",
+    "name": "Radio Onda Digital",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/radio-onda-digital.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/radio-onda-digital.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/radio-onda-digital.svg",
+    "logo": "https://i.imgur.com/Lid5RTv.png",
+    "description": "Señal en vivo de Radio Onda Digital. Música peruana y latinoamericana.",
+    "releaseInfo": "1080p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Música"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

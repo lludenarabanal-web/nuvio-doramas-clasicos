@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-radio-uno-tacna",
+    "type": "tv",
+    "name": "Radio Uno Tacna",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/radio-uno-tacna.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/radio-uno-tacna.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/radio-uno-tacna.svg",
+    "logo": "https://i.imgur.com/PswowQP.png",
+    "description": "Señal en vivo de Radio Uno Tacna. Noticias y actualidad de Perú.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Noticias"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

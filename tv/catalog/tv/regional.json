@@ -1,0 +1,1224 @@
+{
+  "metas": [
+    {
+      "id": "tvperu-36-tv-huacho",
+      "type": "tv",
+      "name": "36 TV Huacho",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/36-tv-huacho.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/36-tv-huacho.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/36-tv-huacho.svg",
+      "logo": "https://i.imgur.com/F4NZM3s.jpeg",
+      "description": "Señal en vivo de 36 TV Huacho. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-abc-teleshow",
+      "type": "tv",
+      "name": "ABC Teleshow",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/abc-teleshow.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/abc-teleshow.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/abc-teleshow.svg",
+      "logo": "https://i.imgur.com/cF7gJ2Q.jpeg",
+      "description": "Señal en vivo de ABC Teleshow. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-abtelevision",
+      "type": "tv",
+      "name": "ABTelevisión",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/abtelevision.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/abtelevision.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/abtelevision.svg",
+      "logo": "https://i.imgur.com/tqMDscD.png",
+      "description": "Señal en vivo de ABTelevisión. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-agro-tv",
+      "type": "tv",
+      "name": "Agro TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/agro-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/agro-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/agro-tv.svg",
+      "logo": "https://i.imgur.com/1uLGa3w.png",
+      "description": "Señal en vivo de Agro TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-amazonica-tv",
+      "type": "tv",
+      "name": "Amazónica TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/amazonica-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/amazonica-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/amazonica-tv.svg",
+      "logo": "https://i.imgur.com/22ebHAX.jpeg",
+      "description": "Señal en vivo de Amazónica TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-antena-sur",
+      "type": "tv",
+      "name": "Antena Sur",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/antena-sur.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/antena-sur.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/antena-sur.svg",
+      "logo": "https://i.imgur.com/4aHrD2l.jpeg",
+      "description": "Señal en vivo de Antena Sur. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-bella-abanquina",
+      "type": "tv",
+      "name": "Bella Abanquina TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bella-abanquina.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bella-abanquina.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bella-abanquina.svg",
+      "logo": "https://i.imgur.com/bORM4rt.png",
+      "description": "Señal en vivo de Bella Abanquina TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-bnb-digital",
+      "type": "tv",
+      "name": "BNB Digital",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bnb-digital.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bnb-digital.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bnb-digital.svg",
+      "logo": "https://i.imgur.com/MgEN1F8.png",
+      "description": "Señal en vivo de BNB Digital. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-cadena-tv",
+      "type": "tv",
+      "name": "Cadena TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cadena-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cadena-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cadena-tv.svg",
+      "logo": "https://i.imgur.com/stvzqzd.png",
+      "description": "Señal en vivo de Cadena TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-canal-25-ayacucho",
+      "type": "tv",
+      "name": "Canal 25 Ayacucho",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-25-ayacucho.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-25-ayacucho.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-25-ayacucho.svg",
+      "logo": "https://i.imgur.com/lU02cWc.png",
+      "description": "Señal en vivo de Canal 25 Ayacucho. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-canal-m",
+      "type": "tv",
+      "name": "Canal M Televisión",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-m.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-m.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-m.svg",
+      "logo": "https://i.imgur.com/EcdNFuJ.png",
+      "description": "Señal en vivo de Canal M Televisión. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-canal-mas",
+      "type": "tv",
+      "name": "Canal Más TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-mas.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-mas.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-mas.svg",
+      "logo": "https://i.imgur.com/rdHygJ1.png",
+      "description": "Señal en vivo de Canal Más TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-casma-tv",
+      "type": "tv",
+      "name": "Casma TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/casma-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/casma-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/casma-tv.svg",
+      "logo": "https://i.imgur.com/42aE0nm.jpeg",
+      "description": "Señal en vivo de Casma TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-charapa-tv",
+      "type": "tv",
+      "name": "Charapa TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/charapa-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/charapa-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/charapa-tv.svg",
+      "logo": "https://i.imgur.com/tFRmMkf.png",
+      "description": "Señal en vivo de Charapa TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-dac-tv",
+      "type": "tv",
+      "name": "DAC TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/dac-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/dac-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/dac-tv.svg",
+      "logo": "https://i.imgur.com/g4pZ3ZW.jpeg",
+      "description": "Señal en vivo de DAC TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-delta-tv",
+      "type": "tv",
+      "name": "Delta TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/delta-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/delta-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/delta-tv.svg",
+      "logo": "https://i.imgur.com/crttwAR.png",
+      "description": "Señal en vivo de Delta TV. Señal regional peruana.",
+      "releaseInfo": "SD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-dtv-peru",
+      "type": "tv",
+      "name": "DTV Perú",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/dtv-peru.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/dtv-peru.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/dtv-peru.svg",
+      "logo": "https://i.imgur.com/OSvegAq.png",
+      "description": "Señal en vivo de DTV Perú. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-genios-tv",
+      "type": "tv",
+      "name": "Genios TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/genios-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/genios-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/genios-tv.svg",
+      "logo": "https://i.imgur.com/iH2Lx6E.png",
+      "description": "Señal en vivo de Genios TV. Señal regional peruana.",
+      "releaseInfo": "1080p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-imperial-tv",
+      "type": "tv",
+      "name": "Imperial Televisión",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/imperial-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/imperial-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/imperial-tv.svg",
+      "logo": "https://i.imgur.com/eYXqkyN.png",
+      "description": "Señal en vivo de Imperial Televisión. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-lider-tv",
+      "type": "tv",
+      "name": "Líder TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/lider-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/lider-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/lider-tv.svg",
+      "logo": "https://i.imgur.com/naZXUdR.jpeg",
+      "description": "Señal en vivo de Líder TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-master-tv",
+      "type": "tv",
+      "name": "Master TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/master-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/master-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/master-tv.svg",
+      "logo": "https://i.imgur.com/K2ZimRv.png",
+      "description": "Señal en vivo de Master TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-media-tv",
+      "type": "tv",
+      "name": "Media TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/media-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/media-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/media-tv.svg",
+      "logo": "https://i.imgur.com/BAaR5T5.png",
+      "description": "Señal en vivo de Media TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-mega-tv-jaen",
+      "type": "tv",
+      "name": "Mega TV Jaén",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/mega-tv-jaen.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/mega-tv-jaen.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/mega-tv-jaen.svg",
+      "logo": "https://i.imgur.com/zK1YcpJ.png",
+      "description": "Señal en vivo de Mega TV Jaén. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-nativa",
+      "type": "tv",
+      "name": "Nativa",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/nativa.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/nativa.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/nativa.svg",
+      "logo": "https://i.imgur.com/Y9k9XSO.png",
+      "description": "Señal en vivo de Nativa. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-nativa-satipo",
+      "type": "tv",
+      "name": "Nativa TV Satipo",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/nativa-satipo.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/nativa-satipo.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/nativa-satipo.svg",
+      "logo": "https://i.imgur.com/ScCAgGB.png",
+      "description": "Señal en vivo de Nativa TV Satipo. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-nzk-tv",
+      "type": "tv",
+      "name": "NZK Televisión",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/nzk-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/nzk-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/nzk-tv.svg",
+      "logo": "https://i.imgur.com/IqsB6VR.jpeg",
+      "description": "Señal en vivo de NZK Televisión. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-onda-digital",
+      "type": "tv",
+      "name": "Onda Digital",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/onda-digital.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/onda-digital.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/onda-digital.svg",
+      "logo": "https://i.imgur.com/3R2emx7.jpg",
+      "description": "Señal en vivo de Onda Digital. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-ozono-tv",
+      "type": "tv",
+      "name": "Ozono TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/ozono-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/ozono-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/ozono-tv.svg",
+      "logo": "https://i.imgur.com/Wkdibpv.png",
+      "description": "Señal en vivo de Ozono TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-piura-tv",
+      "type": "tv",
+      "name": "Piura TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/piura-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/piura-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/piura-tv.svg",
+      "logo": "https://i.imgur.com/KnJAqbd.png",
+      "description": "Señal en vivo de Piura TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-planea-tv",
+      "type": "tv",
+      "name": "Planea TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/planea-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/planea-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/planea-tv.svg",
+      "logo": "https://i.imgur.com/EoLhvBN.png",
+      "description": "Señal en vivo de Planea TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-qollasuyo-tv",
+      "type": "tv",
+      "name": "Qollasuyo TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/qollasuyo-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/qollasuyo-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/qollasuyo-tv.svg",
+      "logo": "https://i.imgur.com/6bi7fGB.jpeg",
+      "description": "Señal en vivo de Qollasuyo TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-radio-tv-oriente",
+      "type": "tv",
+      "name": "Radio TV Oriente",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/radio-tv-oriente.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/radio-tv-oriente.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/radio-tv-oriente.svg",
+      "logo": "https://i.imgur.com/iHaFLHX.png",
+      "description": "Señal en vivo de Radio TV Oriente. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-region-tv-callao",
+      "type": "tv",
+      "name": "Región TV Callao",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/region-tv-callao.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/region-tv-callao.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/region-tv-callao.svg",
+      "logo": "https://i.imgur.com/I4grcqk.png",
+      "description": "Señal en vivo de Región TV Callao. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-rtp-peru",
+      "type": "tv",
+      "name": "RTP Perú",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rtp-peru.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rtp-peru.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rtp-peru.svg",
+      "logo": "https://i.imgur.com/nHMqAHn.jpeg",
+      "description": "Señal en vivo de RTP Perú. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-sol-tv",
+      "type": "tv",
+      "name": "Sol TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/sol-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/sol-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/sol-tv.svg",
+      "logo": "https://i.imgur.com/GtNkuAc.png",
+      "description": "Señal en vivo de Sol TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-studio-pasco-tv",
+      "type": "tv",
+      "name": "Studio Pasco TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/studio-pasco-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/studio-pasco-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/studio-pasco-tv.svg",
+      "logo": "https://i.imgur.com/zgyNuVE.jpeg",
+      "description": "Señal en vivo de Studio Pasco TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-sullana-tv",
+      "type": "tv",
+      "name": "Sullana TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/sullana-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/sullana-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/sullana-tv.svg",
+      "logo": "https://i.imgur.com/BOqtK0a.png",
+      "description": "Señal en vivo de Sullana TV. Señal regional peruana.",
+      "releaseInfo": "1080p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-super-canal",
+      "type": "tv",
+      "name": "Super Canal",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/super-canal.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/super-canal.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/super-canal.svg",
+      "logo": "https://i.imgur.com/eotfCMd.png",
+      "description": "Señal en vivo de Super Canal. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-teleselva",
+      "type": "tv",
+      "name": "Teleselva",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/teleselva.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/teleselva.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/teleselva.svg",
+      "logo": "https://i.imgur.com/cu7hTn8.png",
+      "description": "Señal en vivo de Teleselva. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-telesystem-tv",
+      "type": "tv",
+      "name": "Telesystem TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/telesystem-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/telesystem-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/telesystem-tv.svg",
+      "logo": "https://i.imgur.com/CI4CNgL.jpeg",
+      "description": "Señal en vivo de Telesystem TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-television-tarapoto",
+      "type": "tv",
+      "name": "Televisión Tarapoto",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/television-tarapoto.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/television-tarapoto.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/television-tarapoto.svg",
+      "logo": "https://i.imgur.com/Dzen7sh.png",
+      "description": "Señal en vivo de Televisión Tarapoto. Señal regional peruana.",
+      "releaseInfo": "1080p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-teve-empresa",
+      "type": "tv",
+      "name": "Teve Empresa",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/teve-empresa.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/teve-empresa.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/teve-empresa.svg",
+      "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/04/07/02/1775503150878/c34840061c94_480_270.png",
+      "description": "Señal en vivo de Teve Empresa. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-tevesur",
+      "type": "tv",
+      "name": "Tevesur",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tevesur.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tevesur.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tevesur.svg",
+      "logo": "https://i.imgur.com/LcZ2Hhd.jpeg",
+      "description": "Señal en vivo de Tevesur. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-tv-mar",
+      "type": "tv",
+      "name": "TV MAR",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-mar.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-mar.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-mar.svg",
+      "logo": "https://i.imgur.com/VXvbNjT.png",
+      "description": "Señal en vivo de TV MAR. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-tv-max",
+      "type": "tv",
+      "name": "TV MAX",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-max.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-max.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-max.svg",
+      "logo": "https://i.imgur.com/JFBpDJ1.jpeg",
+      "description": "Señal en vivo de TV MAX. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-tv-norte-chiclayo",
+      "type": "tv",
+      "name": "TV Norte Chiclayo",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-norte-chiclayo.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-norte-chiclayo.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-norte-chiclayo.svg",
+      "logo": "https://i.imgur.com/0fg6m2L.png",
+      "description": "Señal en vivo de TV Norte Chiclayo. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-tv-plus-chincha",
+      "type": "tv",
+      "name": "TV+ Chincha",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-plus-chincha.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-plus-chincha.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-plus-chincha.svg",
+      "logo": "https://i.imgur.com/bjQpQsu.jpeg",
+      "description": "Señal en vivo de TV+ Chincha. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-tvenlinea",
+      "type": "tv",
+      "name": "TVenLínea",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tvenlinea.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tvenlinea.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tvenlinea.svg",
+      "logo": "https://i.imgur.com/txV8lw0.png",
+      "description": "Señal en vivo de TVenLínea. Señal regional peruana.",
+      "releaseInfo": "1080p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-ucayalina-tv",
+      "type": "tv",
+      "name": "Ucayalina de Televisión",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/ucayalina-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/ucayalina-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/ucayalina-tv.svg",
+      "logo": "https://i.imgur.com/jBhfcqy.png",
+      "description": "Señal en vivo de Ucayalina de Televisión. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-unicentro-tv",
+      "type": "tv",
+      "name": "Unicentro TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/unicentro-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/unicentro-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/unicentro-tv.svg",
+      "logo": "https://i.imgur.com/lhewC3K.png",
+      "description": "Señal en vivo de Unicentro TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-unitel-peru",
+      "type": "tv",
+      "name": "Unitel Perú",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/unitel-peru.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/unitel-peru.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/unitel-peru.svg",
+      "logo": "https://i.imgur.com/F0PWpyc.png",
+      "description": "Señal en vivo de Unitel Perú. Señal regional peruana.",
+      "releaseInfo": "1080p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-uranio-tv",
+      "type": "tv",
+      "name": "Uranio TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/uranio-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/uranio-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/uranio-tv.svg",
+      "logo": "https://i.imgur.com/EeNpfIr.png",
+      "description": "Señal en vivo de Uranio TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-vision-sur",
+      "type": "tv",
+      "name": "Visión Sur",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/vision-sur.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/vision-sur.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/vision-sur.svg",
+      "logo": "https://i.imgur.com/AbZYWEQ.png",
+      "description": "Señal en vivo de Visión Sur. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-viva-tv-yurimaguas",
+      "type": "tv",
+      "name": "Viva TV Yurimaguas",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/viva-tv-yurimaguas.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/viva-tv-yurimaguas.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/viva-tv-yurimaguas.svg",
+      "logo": "https://i.imgur.com/GkSoxhx.png",
+      "description": "Señal en vivo de Viva TV Yurimaguas. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-vr-canal-21-nasca",
+      "type": "tv",
+      "name": "VR Canal 21 Nasca",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/vr-canal-21-nasca.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/vr-canal-21-nasca.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/vr-canal-21-nasca.svg",
+      "logo": "https://i.imgur.com/rxzz6kD.jpeg",
+      "description": "Señal en vivo de VR Canal 21 Nasca. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-wayra-tv",
+      "type": "tv",
+      "name": "Wayra TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/wayra-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/wayra-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/wayra-tv.svg",
+      "logo": "https://i.imgur.com/eQLRVFp.png",
+      "description": "Señal en vivo de Wayra TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-west",
+      "type": "tv",
+      "name": "WEST",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/west.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/west.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/west.svg",
+      "logo": "https://aptcperu.org/wp-content/uploads/2026/04/logoMesa-de-trabajo-1-copia-5.png",
+      "description": "Señal en vivo de WEST. Señal regional peruana.",
+      "releaseInfo": "1080p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-wtv",
+      "type": "tv",
+      "name": "WTV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/wtv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/wtv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/wtv.svg",
+      "logo": "https://i.imgur.com/V10iVeh.png",
+      "description": "Señal en vivo de WTV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-yurimaguas-tv",
+      "type": "tv",
+      "name": "Yurimaguas TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/yurimaguas-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/yurimaguas-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/yurimaguas-tv.svg",
+      "logo": "https://i.imgur.com/VWC6Pt1.png",
+      "description": "Señal en vivo de Yurimaguas TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-yurivision",
+      "type": "tv",
+      "name": "Yurivisión",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/yurivision.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/yurivision.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/yurivision.svg",
+      "logo": "https://i.imgur.com/VhWuaER.jpeg",
+      "description": "Señal en vivo de Yurivisión. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-zeleve-tv",
+      "type": "tv",
+      "name": "Zeleve TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/zeleve-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/zeleve-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/zeleve-tv.svg",
+      "logo": "https://i.imgur.com/CGWaunJ.jpeg",
+      "description": "Señal en vivo de Zeleve TV. Señal regional peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Regional"
+      ],
+      "country": "PE",
+      "language": "es"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-bella-abanquina",
+    "type": "tv",
+    "name": "Bella Abanquina TV",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bella-abanquina.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bella-abanquina.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bella-abanquina.svg",
+    "logo": "https://i.imgur.com/bORM4rt.png",
+    "description": "Señal en vivo de Bella Abanquina TV. Señal regional peruana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Regional"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

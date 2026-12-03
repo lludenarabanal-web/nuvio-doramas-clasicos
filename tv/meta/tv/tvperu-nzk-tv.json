@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-nzk-tv",
+    "type": "tv",
+    "name": "NZK Televisión",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/nzk-tv.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/nzk-tv.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/nzk-tv.svg",
+    "logo": "https://i.imgur.com/IqsB6VR.jpeg",
+    "description": "Señal en vivo de NZK Televisión. Señal regional peruana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Regional"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

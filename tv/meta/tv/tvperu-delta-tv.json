@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-delta-tv",
+    "type": "tv",
+    "name": "Delta TV",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/delta-tv.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/delta-tv.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/delta-tv.svg",
+    "logo": "https://i.imgur.com/crttwAR.png",
+    "description": "Señal en vivo de Delta TV. Señal regional peruana.",
+    "releaseInfo": "SD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Regional"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

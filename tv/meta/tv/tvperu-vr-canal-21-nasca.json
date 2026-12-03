@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-vr-canal-21-nasca",
+    "type": "tv",
+    "name": "VR Canal 21 Nasca",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/vr-canal-21-nasca.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/vr-canal-21-nasca.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/vr-canal-21-nasca.svg",
+    "logo": "https://i.imgur.com/rxzz6kD.jpeg",
+    "description": "Señal en vivo de VR Canal 21 Nasca. Señal regional peruana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Regional"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

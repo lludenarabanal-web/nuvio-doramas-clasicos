@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-bicolor-plus-3",
+    "type": "tv",
+    "name": "Bicolor+ Premium 3",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bicolor-plus-3.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bicolor-plus-3.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bicolor-plus-3.svg",
+    "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194198636/d91910da3254_640_360.png",
+    "description": "Señal en vivo de Bicolor+ Premium 3. Deportes y fútbol peruano.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Deportes"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

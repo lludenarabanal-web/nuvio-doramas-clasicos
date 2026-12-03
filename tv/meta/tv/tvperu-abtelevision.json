@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-abtelevision",
+    "type": "tv",
+    "name": "ABTelevisión",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/abtelevision.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/abtelevision.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/abtelevision.svg",
+    "logo": "https://i.imgur.com/tqMDscD.png",
+    "description": "Señal en vivo de ABTelevisión. Señal regional peruana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Regional"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

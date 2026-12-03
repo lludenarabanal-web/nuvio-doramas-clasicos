@@ -1,0 +1,84 @@
+{
+  "metas": [
+    {
+      "id": "tvperu-l1-max",
+      "type": "tv",
+      "name": "L1 Max",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/l1-max.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/l1-max.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/l1-max.svg",
+      "logo": "https://i.imgur.com/2fziU2B.png",
+      "description": "Señal en vivo de L1 Max. Deportes y fútbol peruano.",
+      "releaseInfo": "1080p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Deportes"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-bicolor-plus",
+      "type": "tv",
+      "name": "Bicolor+",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bicolor-plus.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bicolor-plus.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bicolor-plus.svg",
+      "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790182833200/6a8e1eb7f5d6_640_360.png",
+      "description": "Señal en vivo de Bicolor+. Deportes y fútbol peruano.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Deportes"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-bicolor-plus-2",
+      "type": "tv",
+      "name": "Bicolor+ Premium 2",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bicolor-plus-2.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bicolor-plus-2.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bicolor-plus-2.svg",
+      "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194132371/1e57475a9a6b_640_360.png",
+      "description": "Señal en vivo de Bicolor+ Premium 2. Deportes y fútbol peruano.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Deportes"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-bicolor-plus-3",
+      "type": "tv",
+      "name": "Bicolor+ Premium 3",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bicolor-plus-3.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bicolor-plus-3.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bicolor-plus-3.svg",
+      "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194198636/d91910da3254_640_360.png",
+      "description": "Señal en vivo de Bicolor+ Premium 3. Deportes y fútbol peruano.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Deportes"
+      ],
+      "country": "PE",
+      "language": "es"
+    }
+  ]
+}

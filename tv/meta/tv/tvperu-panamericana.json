@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-panamericana",
+    "type": "tv",
+    "name": "Panamericana TV",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/panamericana.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/panamericana.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/panamericana.svg",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Logo_Panamericana_2020.png/1280px-Logo_Panamericana_2020.png",
+    "description": "Señal en vivo de Panamericana TV. Programación general, noticias y entretenimiento.",
+    "releaseInfo": "1080p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "General"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

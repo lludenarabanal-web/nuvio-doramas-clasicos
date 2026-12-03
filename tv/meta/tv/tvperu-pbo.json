@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-pbo",
+    "type": "tv",
+    "name": "PBO",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/pbo.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/pbo.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/pbo.svg",
+    "logo": "https://i.imgur.com/vBpxX4S.png",
+    "description": "Señal en vivo de PBO. Noticias y actualidad de Perú.",
+    "releaseInfo": "1080p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Noticias"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

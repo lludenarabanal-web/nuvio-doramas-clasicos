@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-l1-max",
+    "type": "tv",
+    "name": "L1 Max",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/l1-max.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/l1-max.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/l1-max.svg",
+    "logo": "https://i.imgur.com/2fziU2B.png",
+    "description": "Señal en vivo de L1 Max. Deportes y fútbol peruano.",
+    "releaseInfo": "1080p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Deportes"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

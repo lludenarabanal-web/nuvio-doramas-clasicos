@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-tvuno",
+    "type": "tv",
+    "name": "TVUNO",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tvuno.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tvuno.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tvuno.svg",
+    "logo": "https://i.imgur.com/dht94P4.png",
+    "description": "Señal en vivo de TVUNO. Música peruana y latinoamericana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Música"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

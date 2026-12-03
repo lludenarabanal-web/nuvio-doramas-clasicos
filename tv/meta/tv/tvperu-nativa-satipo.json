@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-nativa-satipo",
+    "type": "tv",
+    "name": "Nativa TV Satipo",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/nativa-satipo.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/nativa-satipo.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/nativa-satipo.svg",
+    "logo": "https://i.imgur.com/ScCAgGB.png",
+    "description": "Señal en vivo de Nativa TV Satipo. Señal regional peruana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Regional"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

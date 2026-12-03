@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-qollasuyo-tv",
+    "type": "tv",
+    "name": "Qollasuyo TV",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/qollasuyo-tv.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/qollasuyo-tv.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/qollasuyo-tv.svg",
+    "logo": "https://i.imgur.com/6bi7fGB.jpeg",
+    "description": "Señal en vivo de Qollasuyo TV. Señal regional peruana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Regional"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

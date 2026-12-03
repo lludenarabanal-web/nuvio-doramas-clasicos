@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-andes-tv",
+    "type": "tv",
+    "name": "Andes Televisión",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/andes-tv.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/andes-tv.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/andes-tv.svg",
+    "logo": "https://i.imgur.com/CsW4Op8.png",
+    "description": "Señal en vivo de Andes Televisión. Programación religiosa.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Religioso"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

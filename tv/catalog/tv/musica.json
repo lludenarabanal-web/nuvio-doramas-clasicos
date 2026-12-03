@@ -1,0 +1,304 @@
+{
+  "metas": [
+    {
+      "id": "tvperu-tv-peruanisima",
+      "type": "tv",
+      "name": "TV Peruanísima",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-peruanisima.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-peruanisima.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-peruanisima.svg",
+      "logo": "https://i.imgur.com/m50qAVY.png",
+      "description": "Señal en vivo de TV Peruanísima. Música peruana y latinoamericana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Música"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-cultura-24",
+      "type": "tv",
+      "name": "Cultura 24",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cultura-24.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cultura-24.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cultura-24.svg",
+      "logo": "https://i.imgur.com/h0LxXsx.png",
+      "description": "Señal en vivo de Cultura 24. Cultura, educación y producción peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cultura"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-radio-onda-digital",
+      "type": "tv",
+      "name": "Radio Onda Digital",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/radio-onda-digital.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/radio-onda-digital.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/radio-onda-digital.svg",
+      "logo": "https://i.imgur.com/Lid5RTv.png",
+      "description": "Señal en vivo de Radio Onda Digital. Música peruana y latinoamericana.",
+      "releaseInfo": "1080p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Música"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-radio-rumba-tv",
+      "type": "tv",
+      "name": "Radio Rumba TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/radio-rumba-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/radio-rumba-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/radio-rumba-tv.svg",
+      "logo": "https://i.imgur.com/BYcxI03.png",
+      "description": "Señal en vivo de Radio Rumba TV. Música peruana y latinoamericana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Música"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-miel-tv",
+      "type": "tv",
+      "name": "Miel TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/miel-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/miel-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/miel-tv.svg",
+      "logo": "https://i.imgur.com/dPSFrCs.png",
+      "description": "Señal en vivo de Miel TV. Música peruana y latinoamericana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Música"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-la-fabulosa-tv",
+      "type": "tv",
+      "name": "La Fabulosa TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/la-fabulosa-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/la-fabulosa-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/la-fabulosa-tv.svg",
+      "logo": "https://i.imgur.com/GjME5H0.png",
+      "description": "Señal en vivo de La Fabulosa TV. Música peruana y latinoamericana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Música"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-galactica-tv",
+      "type": "tv",
+      "name": "Galáctica TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/galactica-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/galactica-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/galactica-tv.svg",
+      "logo": "https://i.imgur.com/byL1zCV.jpeg",
+      "description": "Señal en vivo de Galáctica TV. Música peruana y latinoamericana.",
+      "releaseInfo": "SD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Música"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-rumbamix-tv",
+      "type": "tv",
+      "name": "RumbaMix TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rumbamix-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rumbamix-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rumbamix-tv.svg",
+      "logo": "https://i.imgur.com/rwA3HIp.png",
+      "description": "Señal en vivo de RumbaMix TV. Música peruana y latinoamericana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Música"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-sanjuanera-tv",
+      "type": "tv",
+      "name": "Sanjuanera TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/sanjuanera-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/sanjuanera-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/sanjuanera-tv.svg",
+      "logo": "https://i.imgur.com/QB3tz0d.png",
+      "description": "Señal en vivo de Sanjuanera TV. Música peruana y latinoamericana.",
+      "releaseInfo": "1080p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Música"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-turbo-mix-tv",
+      "type": "tv",
+      "name": "Turbo Mix Radio TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/turbo-mix-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/turbo-mix-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/turbo-mix-tv.svg",
+      "logo": "https://i.imgur.com/AsdBQa3.png",
+      "description": "Señal en vivo de Turbo Mix Radio TV. Música peruana y latinoamericana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Música"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-atlantis-radio-tv",
+      "type": "tv",
+      "name": "Atlantis Radio TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/atlantis-radio-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/atlantis-radio-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/atlantis-radio-tv.svg",
+      "logo": "https://i.imgur.com/1eB9roP.png",
+      "description": "Señal en vivo de Atlantis Radio TV. Música peruana y latinoamericana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Música"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-tvuno",
+      "type": "tv",
+      "name": "TVUNO",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tvuno.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tvuno.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tvuno.svg",
+      "logo": "https://i.imgur.com/dht94P4.png",
+      "description": "Señal en vivo de TVUNO. Música peruana y latinoamericana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Música"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-usmptv",
+      "type": "tv",
+      "name": "USMP TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/usmptv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/usmptv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/usmptv.svg",
+      "logo": "https://i.imgur.com/9cmIv3q.png",
+      "description": "Señal en vivo de USMP TV. Cultura, educación y producción peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cultura"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-universitaria-tv",
+      "type": "tv",
+      "name": "Universitaria TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/universitaria-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/universitaria-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/universitaria-tv.svg",
+      "logo": "https://i.imgur.com/OcDimHX.png",
+      "description": "Señal en vivo de Universitaria TV. Cultura, educación y producción peruana.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cultura"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-justicia-tv",
+      "type": "tv",
+      "name": "Justicia TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/justicia-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/justicia-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/justicia-tv.svg",
+      "logo": "https://i.imgur.com/VOjLXJd.png",
+      "description": "Señal en vivo de Justicia TV. Cultura, educación y producción peruana.",
+      "releaseInfo": "1080p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cultura"
+      ],
+      "country": "PE",
+      "language": "es"
+    }
+  ]
+}

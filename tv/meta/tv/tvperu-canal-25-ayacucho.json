@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-canal-25-ayacucho",
+    "type": "tv",
+    "name": "Canal 25 Ayacucho",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-25-ayacucho.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-25-ayacucho.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-25-ayacucho.svg",
+    "logo": "https://i.imgur.com/lU02cWc.png",
+    "description": "Señal en vivo de Canal 25 Ayacucho. Señal regional peruana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Regional"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

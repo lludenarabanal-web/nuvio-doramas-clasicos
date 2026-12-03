@@ -1,0 +1,204 @@
+{
+  "metas": [
+    {
+      "id": "tvperu-tv-peru-noticias",
+      "type": "tv",
+      "name": "TV Perú Noticias",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-peru-noticias.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-peru-noticias.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-peru-noticias.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TV_Per%C3%BA_Noticias_-_2019_logo.png/960px-TV_Per%C3%BA_Noticias_-_2019_logo.png",
+      "description": "Señal en vivo de TV Perú Noticias. Noticias y actualidad de Perú.",
+      "releaseInfo": "1080p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Noticias"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-canal-n",
+      "type": "tv",
+      "name": "Canal N",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-n.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-n.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-n.svg",
+      "logo": "https://i.imgur.com/Xytvw3J.png",
+      "description": "Señal en vivo de Canal N. Noticias y actualidad de Perú.",
+      "releaseInfo": "576p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Noticias"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-rpp-tv",
+      "type": "tv",
+      "name": "RPP TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rpp-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rpp-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rpp-tv.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/36/RPP_logo.png",
+      "description": "Señal en vivo de RPP TV. Noticias y actualidad de Perú.",
+      "releaseInfo": "1080p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Noticias"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-exitosa-tv",
+      "type": "tv",
+      "name": "Exitosa TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/exitosa-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/exitosa-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/exitosa-tv.svg",
+      "logo": "https://i.imgur.com/pu0BSB7.png",
+      "description": "Señal en vivo de Exitosa TV. Noticias y actualidad de Perú.",
+      "releaseInfo": "1080p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Noticias"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-atv-plus",
+      "type": "tv",
+      "name": "ATV+",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/atv-plus.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/atv-plus.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/atv-plus.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/5/56/ATV%2B_logo_2020.png",
+      "description": "Señal en vivo de ATV+. Noticias y actualidad de Perú.",
+      "releaseInfo": "1080p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Noticias"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-latina-noticias",
+      "type": "tv",
+      "name": "Latina Noticias 24/7",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/latina-noticias.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/latina-noticias.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/latina-noticias.svg",
+      "logo": "https://assets.rudo.video/assets/latina/live/logoApi_4b43aad719f5bbf7aa2813c2199e6e3e1755620584.png",
+      "description": "Señal en vivo de Latina Noticias 24/7. Noticias y actualidad de Perú.",
+      "releaseInfo": "1080p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Noticias"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-pbo",
+      "type": "tv",
+      "name": "PBO",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/pbo.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/pbo.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/pbo.svg",
+      "logo": "https://i.imgur.com/vBpxX4S.png",
+      "description": "Señal en vivo de PBO. Noticias y actualidad de Perú.",
+      "releaseInfo": "1080p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Noticias"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-qosqo-times",
+      "type": "tv",
+      "name": "Qosqo Times",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/qosqo-times.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/qosqo-times.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/qosqo-times.svg",
+      "logo": "https://i.imgur.com/oWJauwQ.png",
+      "description": "Señal en vivo de Qosqo Times. Noticias y actualidad de Perú.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Noticias"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-radio-uno-tacna",
+      "type": "tv",
+      "name": "Radio Uno Tacna",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/radio-uno-tacna.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/radio-uno-tacna.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/radio-uno-tacna.svg",
+      "logo": "https://i.imgur.com/PswowQP.png",
+      "description": "Señal en vivo de Radio Uno Tacna. Noticias y actualidad de Perú.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Noticias"
+      ],
+      "country": "PE",
+      "language": "es"
+    },
+    {
+      "id": "tvperu-rselva-tv",
+      "type": "tv",
+      "name": "RSelva TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rselva-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rselva-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rselva-tv.svg",
+      "logo": "https://i.imgur.com/DAK5ZnD.png",
+      "description": "Señal en vivo de RSelva TV. Noticias y actualidad de Perú.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Noticias"
+      ],
+      "country": "PE",
+      "language": "es"
+    }
+  ]
+}

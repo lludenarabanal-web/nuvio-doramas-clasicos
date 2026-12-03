@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-sanjuanera-tv",
+    "type": "tv",
+    "name": "Sanjuanera TV",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/sanjuanera-tv.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/sanjuanera-tv.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/sanjuanera-tv.svg",
+    "logo": "https://i.imgur.com/QB3tz0d.png",
+    "description": "Señal en vivo de Sanjuanera TV. Música peruana y latinoamericana.",
+    "releaseInfo": "1080p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Música"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

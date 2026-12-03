@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-atv-sur",
+    "type": "tv",
+    "name": "ATV Sur",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/atv-sur.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/atv-sur.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/atv-sur.svg",
+    "logo": "https://i.imgur.com/LnyVa5H.png",
+    "description": "Señal en vivo de ATV Sur. Programación general, noticias y entretenimiento.",
+    "releaseInfo": "1080p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "General"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

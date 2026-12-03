@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-rumbamix-tv",
+    "type": "tv",
+    "name": "RumbaMix TV",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rumbamix-tv.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rumbamix-tv.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rumbamix-tv.svg",
+    "logo": "https://i.imgur.com/rwA3HIp.png",
+    "description": "Señal en vivo de RumbaMix TV. Música peruana y latinoamericana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Música"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

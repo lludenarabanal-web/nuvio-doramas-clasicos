@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-antena-sur",
+    "type": "tv",
+    "name": "Antena Sur",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/antena-sur.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/antena-sur.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/antena-sur.svg",
+    "logo": "https://i.imgur.com/4aHrD2l.jpeg",
+    "description": "Señal en vivo de Antena Sur. Señal regional peruana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Regional"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

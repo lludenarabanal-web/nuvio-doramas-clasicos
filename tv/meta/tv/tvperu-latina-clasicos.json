@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-latina-clasicos",
+    "type": "tv",
+    "name": "Latina Clásicos",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/latina-clasicos.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/latina-clasicos.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/latina-clasicos.svg",
+    "logo": "https://i.imgur.com/q0dAWyj.png",
+    "description": "Señal en vivo de Latina Clásicos. Programación general, noticias y entretenimiento.",
+    "releaseInfo": "1080p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "General"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

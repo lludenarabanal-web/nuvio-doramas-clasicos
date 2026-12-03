@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-tv-norte-chiclayo",
+    "type": "tv",
+    "name": "TV Norte Chiclayo",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-norte-chiclayo.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-norte-chiclayo.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-norte-chiclayo.svg",
+    "logo": "https://i.imgur.com/0fg6m2L.png",
+    "description": "Señal en vivo de TV Norte Chiclayo. Señal regional peruana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Regional"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

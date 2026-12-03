@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-chikitoonz",
+    "type": "tv",
+    "name": "Chikitoonz",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/chikitoonz.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/chikitoonz.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/chikitoonz.svg",
+    "logo": "https://chikitoonz.com/site/wp-content/uploads/2024/08/logochikitoonz2.png",
+    "description": "Señal en vivo de Chikitoonz. Programación infantil.",
+    "releaseInfo": "1080p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Infantil"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

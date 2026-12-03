@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-exitosa-tv",
+    "type": "tv",
+    "name": "Exitosa TV",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/exitosa-tv.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/exitosa-tv.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/exitosa-tv.svg",
+    "logo": "https://i.imgur.com/pu0BSB7.png",
+    "description": "Señal en vivo de Exitosa TV. Noticias y actualidad de Perú.",
+    "releaseInfo": "1080p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Noticias"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

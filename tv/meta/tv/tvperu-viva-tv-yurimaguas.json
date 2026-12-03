@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-viva-tv-yurimaguas",
+    "type": "tv",
+    "name": "Viva TV Yurimaguas",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/viva-tv-yurimaguas.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/viva-tv-yurimaguas.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/viva-tv-yurimaguas.svg",
+    "logo": "https://i.imgur.com/GkSoxhx.png",
+    "description": "Señal en vivo de Viva TV Yurimaguas. Señal regional peruana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Regional"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

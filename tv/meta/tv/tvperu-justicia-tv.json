@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-justicia-tv",
+    "type": "tv",
+    "name": "Justicia TV",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/justicia-tv.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/justicia-tv.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/justicia-tv.svg",
+    "logo": "https://i.imgur.com/VOjLXJd.png",
+    "description": "Señal en vivo de Justicia TV. Cultura, educación y producción peruana.",
+    "releaseInfo": "1080p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Cultura"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

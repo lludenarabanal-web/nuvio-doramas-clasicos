@@ -1,0 +1,1473 @@
+{
+  "generatedAt": "2026-12-03",
+  "source": "iptv-org/iptv — pe.m3u (canales verificados)",
+  "baseUrl": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv",
+  "channels": [
+    {
+      "id": "tvperu-tv-peru",
+      "slug": "tv-peru",
+      "name": "TV Perú",
+      "kind": "general",
+      "quality": "1080p",
+      "logo": "https://i.imgur.com/6io0IrX.png",
+      "url": "http://181.224.200.5:2277/play/a0dx/index.m3u8",
+      "categories": [
+        "peru"
+      ],
+      "priority": 10,
+      "sourceId": "TVPeru.pe@SD"
+    },
+    {
+      "id": "tvperu-america-tv",
+      "slug": "america-tv",
+      "name": "América TV",
+      "kind": "general",
+      "quality": "1080p",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Am%C3%A9rica_Televisi%C3%B3n.svg/500px-Am%C3%A9rica_Televisi%C3%B3n.svg.png",
+      "url": "http://190.93.224.42/AMERICA-TV/index.m3u8",
+      "categories": [
+        "peru"
+      ],
+      "priority": 20,
+      "sourceId": "AmericaTelevision.pe@SD"
+    },
+    {
+      "id": "tvperu-latina",
+      "slug": "latina",
+      "name": "Latina",
+      "kind": "general",
+      "quality": "1080p",
+      "logo": "https://i.imgur.com/MOsWriY.png",
+      "url": "http://190.93.224.42/LATINA/index.m3u8",
+      "categories": [
+        "peru"
+      ],
+      "priority": 30,
+      "sourceId": "Latina.pe@SD"
+    },
+    {
+      "id": "tvperu-panamericana",
+      "slug": "panamericana",
+      "name": "Panamericana TV",
+      "kind": "general",
+      "quality": "1080p",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Logo_Panamericana_2020.png/1280px-Logo_Panamericana_2020.png",
+      "url": "http://45.171.108.253:8888/PANAMERICANA/index.m3u8",
+      "categories": [
+        "peru"
+      ],
+      "priority": 40,
+      "sourceId": "PanamericanaTV.pe@SD"
+    },
+    {
+      "id": "tvperu-atv",
+      "slug": "atv",
+      "name": "ATV",
+      "kind": "general",
+      "quality": "1080p",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/ATV_Peru_2025.svg/1920px-ATV_Peru_2025.svg.png",
+      "url": "http://190.93.224.42/ATV/index.m3u8",
+      "categories": [
+        "peru"
+      ],
+      "priority": 50,
+      "sourceId": "ATV.pe@SD"
+    },
+    {
+      "id": "tvperu-global-tv",
+      "slug": "global-tv",
+      "name": "Global TV",
+      "kind": "general",
+      "quality": "1080p",
+      "logo": "https://i.imgur.com/yuEou9C.png",
+      "url": "http://190.93.224.42/GLOBAL/index.m3u8",
+      "categories": [
+        "peru"
+      ],
+      "priority": 60,
+      "sourceId": "GlobalTV.pe@SD"
+    },
+    {
+      "id": "tvperu-willax",
+      "slug": "willax",
+      "name": "Willax TV",
+      "kind": "general",
+      "quality": "1080p",
+      "logo": "https://i.imgur.com/bZnDDPH.png",
+      "url": "http://190.93.224.42/WILLAX/index.m3u8",
+      "categories": [
+        "peru"
+      ],
+      "priority": 70,
+      "sourceId": "WillaxTV.pe@SD"
+    },
+    {
+      "id": "tvperu-atv-sur",
+      "slug": "atv-sur",
+      "name": "ATV Sur",
+      "kind": "general",
+      "quality": "1080p",
+      "logo": "https://i.imgur.com/LnyVa5H.png",
+      "url": "http://190.93.224.42/ATV-SUR/index.m3u8",
+      "categories": [
+        "peru"
+      ],
+      "priority": 80,
+      "sourceId": "ATVSur.pe@SD"
+    },
+    {
+      "id": "tvperu-la-tele",
+      "slug": "la-tele",
+      "name": "La Tele",
+      "kind": "general",
+      "quality": "1080p",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/LaTele_Per%C3%BA_2018_Logo.png/960px-LaTele_Per%C3%BA_2018_Logo.png",
+      "url": "http://190.93.224.42/LA-TELE/index.m3u8",
+      "categories": [
+        "peru"
+      ],
+      "priority": 90,
+      "sourceId": "LaTele.pe@SD"
+    },
+    {
+      "id": "tvperu-latina-clasicos",
+      "slug": "latina-clasicos",
+      "name": "Latina Clásicos",
+      "kind": "general",
+      "quality": "1080p",
+      "logo": "https://i.imgur.com/q0dAWyj.png",
+      "url": "http://45.171.108.253:8888/LATINA/index.m3u8",
+      "categories": [
+        "peru"
+      ],
+      "priority": 100,
+      "sourceId": "LatinaClasicos.pe@SD"
+    },
+    {
+      "id": "tvperu-tv-peru-noticias",
+      "slug": "tv-peru-noticias",
+      "name": "TV Perú Noticias",
+      "kind": "noticias",
+      "quality": "1080p",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TV_Per%C3%BA_Noticias_-_2019_logo.png/960px-TV_Per%C3%BA_Noticias_-_2019_logo.png",
+      "url": "http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8",
+      "categories": [
+        "peru",
+        "noticias"
+      ],
+      "priority": 110,
+      "sourceId": "TVPeruNoticias.pe@SD"
+    },
+    {
+      "id": "tvperu-canal-n",
+      "slug": "canal-n",
+      "name": "Canal N",
+      "kind": "noticias",
+      "quality": "576p",
+      "logo": "https://i.imgur.com/Xytvw3J.png",
+      "url": "http://190.108.91.206:9050/play/a0bd/index.m3u8",
+      "categories": [
+        "peru",
+        "noticias"
+      ],
+      "priority": 120,
+      "sourceId": "CanalN.pe@SD"
+    },
+    {
+      "id": "tvperu-rpp-tv",
+      "slug": "rpp-tv",
+      "name": "RPP TV",
+      "kind": "noticias",
+      "quality": "1080p",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/36/RPP_logo.png",
+      "url": "http://190.93.224.42/RPP/index.m3u8",
+      "categories": [
+        "peru",
+        "noticias"
+      ],
+      "priority": 130,
+      "sourceId": "RPPTV.pe@SD"
+    },
+    {
+      "id": "tvperu-exitosa-tv",
+      "slug": "exitosa-tv",
+      "name": "Exitosa TV",
+      "kind": "noticias",
+      "quality": "1080p",
+      "logo": "https://i.imgur.com/pu0BSB7.png",
+      "url": "http://190.93.224.42/EXITOSA/index.m3u8",
+      "categories": [
+        "peru",
+        "noticias"
+      ],
+      "priority": 140,
+      "sourceId": "ExitosaTV.pe@SD"
+    },
+    {
+      "id": "tvperu-atv-plus",
+      "slug": "atv-plus",
+      "name": "ATV+",
+      "kind": "noticias",
+      "quality": "1080p",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/5/56/ATV%2B_logo_2020.png",
+      "url": "http://45.171.108.253:8888/ATV/index.m3u8",
+      "categories": [
+        "peru",
+        "noticias"
+      ],
+      "priority": 150,
+      "sourceId": "ATVPlus.pe@SD"
+    },
+    {
+      "id": "tvperu-latina-noticias",
+      "slug": "latina-noticias",
+      "name": "Latina Noticias 24/7",
+      "kind": "noticias",
+      "quality": "1080p",
+      "logo": "https://assets.rudo.video/assets/latina/live/logoApi_4b43aad719f5bbf7aa2813c2199e6e3e1755620584.png",
+      "url": "https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8",
+      "categories": [
+        "peru",
+        "noticias"
+      ],
+      "priority": 160,
+      "sourceId": "LatinaNoticias247.pe@SD"
+    },
+    {
+      "id": "tvperu-l1-max",
+      "slug": "l1-max",
+      "name": "L1 Max",
+      "kind": "deportes",
+      "quality": "1080p",
+      "logo": "https://i.imgur.com/2fziU2B.png",
+      "url": "http://190.93.224.42/LIGA-1-MAX/index.m3u8",
+      "categories": [
+        "peru",
+        "deportes"
+      ],
+      "priority": 170,
+      "sourceId": "L1Max.pe@SD"
+    },
+    {
+      "id": "tvperu-pbo",
+      "slug": "pbo",
+      "name": "PBO",
+      "kind": "noticias",
+      "quality": "1080p",
+      "logo": "https://i.imgur.com/vBpxX4S.png",
+      "url": "http://190.93.224.42/PBO/index.m3u8",
+      "categories": [
+        "noticias"
+      ],
+      "priority": 170,
+      "sourceId": "PBO.pe@SD"
+    },
+    {
+      "id": "tvperu-bicolor-plus",
+      "slug": "bicolor-plus",
+      "name": "Bicolor+",
+      "kind": "deportes",
+      "quality": "720p",
+      "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790182833200/6a8e1eb7f5d6_640_360.png",
+      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8",
+      "categories": [
+        "peru",
+        "deportes"
+      ],
+      "priority": 180,
+      "sourceId": "BicolorPlus.pe@SD"
+    },
+    {
+      "id": "tvperu-qosqo-times",
+      "slug": "qosqo-times",
+      "name": "Qosqo Times",
+      "kind": "noticias",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/oWJauwQ.png",
+      "url": "https://live-evg5.tv360.bitel.com.pe/bitel/qosqo/playlist.m3u8",
+      "categories": [
+        "noticias"
+      ],
+      "priority": 180,
+      "sourceId": "QosqoTimes.pe@SD"
+    },
+    {
+      "id": "tvperu-bicolor-plus-2",
+      "slug": "bicolor-plus-2",
+      "name": "Bicolor+ Premium 2",
+      "kind": "deportes",
+      "quality": "720p",
+      "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194132371/1e57475a9a6b_640_360.png",
+      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8",
+      "categories": [
+        "deportes"
+      ],
+      "priority": 190,
+      "sourceId": "BicolorPlusPremium2.pe@SD"
+    },
+    {
+      "id": "tvperu-radio-uno-tacna",
+      "slug": "radio-uno-tacna",
+      "name": "Radio Uno Tacna",
+      "kind": "noticias",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/PswowQP.png",
+      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/radiounotv/playlist.m3u8",
+      "categories": [
+        "noticias"
+      ],
+      "priority": 190,
+      "sourceId": "RadioUnoTacna.pe@SD"
+    },
+    {
+      "id": "tvperu-tv-peruanisima",
+      "slug": "tv-peruanisima",
+      "name": "TV Peruanísima",
+      "kind": "musica",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/m50qAVY.png",
+      "url": "https://k20.usastreams.com:8081/tvperuanisima/index.m3u8",
+      "categories": [
+        "peru",
+        "musica"
+      ],
+      "priority": 190,
+      "sourceId": "TVPeruanisima.pe@SD"
+    },
+    {
+      "id": "tvperu-bicolor-plus-3",
+      "slug": "bicolor-plus-3",
+      "name": "Bicolor+ Premium 3",
+      "kind": "deportes",
+      "quality": "720p",
+      "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194198636/d91910da3254_640_360.png",
+      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8",
+      "categories": [
+        "deportes"
+      ],
+      "priority": 200,
+      "sourceId": "BicolorPlusPremium3.pe@SD"
+    },
+    {
+      "id": "tvperu-cultura-24",
+      "slug": "cultura-24",
+      "name": "Cultura 24",
+      "kind": "cultura",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/h0LxXsx.png",
+      "url": "https://www.opencaster.com/resources/hls_stream/cultura24.m3u8",
+      "categories": [
+        "peru",
+        "musica"
+      ],
+      "priority": 200,
+      "sourceId": "Cultura24.pe@SD"
+    },
+    {
+      "id": "tvperu-rselva-tv",
+      "slug": "rselva-tv",
+      "name": "RSelva TV",
+      "kind": "noticias",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/DAK5ZnD.png",
+      "url": "https://live-evg11.tv360.bitel.com.pe/bitel/selvaticaSRT/playlist.m3u8",
+      "categories": [
+        "noticias"
+      ],
+      "priority": 200,
+      "sourceId": "RSelvaTV.pe@SD"
+    },
+    {
+      "id": "tvperu-chikitoonz",
+      "slug": "chikitoonz",
+      "name": "Chikitoonz",
+      "kind": "infantil",
+      "quality": "1080p",
+      "logo": "https://chikitoonz.com/site/wp-content/uploads/2024/08/logochikitoonz2.png",
+      "url": "http://45.70.201.81:8000/play/a00p/index.m3u8",
+      "categories": [
+        "peru"
+      ],
+      "priority": 210,
+      "sourceId": "Chikitoonz.pe@SD"
+    },
+    {
+      "id": "tvperu-radio-onda-digital",
+      "slug": "radio-onda-digital",
+      "name": "Radio Onda Digital",
+      "kind": "musica",
+      "quality": "1080p",
+      "logo": "https://i.imgur.com/Lid5RTv.png",
+      "url": "https://live.ondadigitaltv.com/RADIOODTV/index.m3u8",
+      "categories": [
+        "musica"
+      ],
+      "priority": 210,
+      "sourceId": "RadioOndaDigital.pe@SD"
+    },
+    {
+      "id": "tvperu-peques-tv",
+      "slug": "peques-tv",
+      "name": "Peques TV",
+      "kind": "infantil",
+      "quality": "720p",
+      "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767647409377/6123aa5e7fc7.png",
+      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/pequestv/playlist.m3u8",
+      "categories": [
+        "peru"
+      ],
+      "priority": 220,
+      "sourceId": "PequesTV.pe@SD"
+    },
+    {
+      "id": "tvperu-radio-rumba-tv",
+      "slug": "radio-rumba-tv",
+      "name": "Radio Rumba TV",
+      "kind": "musica",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/BYcxI03.png",
+      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/rumba/playlist.m3u8",
+      "categories": [
+        "musica"
+      ],
+      "priority": 220,
+      "sourceId": "RadioRumbaTV.pe@SD"
+    },
+    {
+      "id": "tvperu-bethel-tv",
+      "slug": "bethel-tv",
+      "name": "Bethel TV",
+      "kind": "religioso",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/zCVh765.png",
+      "url": "https://alfa.betheltv.tv/srt/3_abr/playlist.m3u8",
+      "categories": [
+        "peru"
+      ],
+      "priority": 230,
+      "sourceId": "BethelTV.pe@SD"
+    },
+    {
+      "id": "tvperu-miel-tv",
+      "slug": "miel-tv",
+      "name": "Miel TV",
+      "kind": "musica",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/dPSFrCs.png",
+      "url": "https://live-evg5.tv360.bitel.com.pe/bitel/mieltvSRT/playlist.m3u8",
+      "categories": [
+        "musica"
+      ],
+      "priority": 230,
+      "sourceId": "MielTV.pe@SD"
+    },
+    {
+      "id": "tvperu-andes-tv",
+      "slug": "andes-tv",
+      "name": "Andes Televisión",
+      "kind": "religioso",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/CsW4Op8.png",
+      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/andestvSRT/playlist.m3u8",
+      "categories": [
+        "peru"
+      ],
+      "priority": 240,
+      "sourceId": "AndesTelevision.pe@SD"
+    },
+    {
+      "id": "tvperu-la-fabulosa-tv",
+      "slug": "la-fabulosa-tv",
+      "name": "La Fabulosa TV",
+      "kind": "musica",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/GjME5H0.png",
+      "url": "https://eu1.servers10.com:8081/8004/index.m3u8",
+      "categories": [
+        "musica"
+      ],
+      "priority": 240,
+      "sourceId": "LaFabulosaTV.pe@SD"
+    },
+    {
+      "id": "tvperu-galactica-tv",
+      "slug": "galactica-tv",
+      "name": "Galáctica TV",
+      "kind": "musica",
+      "quality": "SD",
+      "logo": "https://i.imgur.com/byL1zCV.jpeg",
+      "url": "https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8",
+      "categories": [
+        "musica"
+      ],
+      "priority": 250,
+      "sourceId": "GalacticaTV.pe@SD"
+    },
+    {
+      "id": "tvperu-rumbamix-tv",
+      "slug": "rumbamix-tv",
+      "name": "RumbaMix TV",
+      "kind": "musica",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/rwA3HIp.png",
+      "url": "https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8",
+      "categories": [
+        "musica"
+      ],
+      "priority": 260,
+      "sourceId": "RumbaMixTV.pe@SD"
+    },
+    {
+      "id": "tvperu-sanjuanera-tv",
+      "slug": "sanjuanera-tv",
+      "name": "Sanjuanera TV",
+      "kind": "musica",
+      "quality": "1080p",
+      "logo": "https://i.imgur.com/QB3tz0d.png",
+      "url": "https://live.obslivestream.com/sanjuanera/index.m3u8",
+      "categories": [
+        "musica"
+      ],
+      "priority": 270,
+      "sourceId": "SanjuaneraTV.pe@SD"
+    },
+    {
+      "id": "tvperu-turbo-mix-tv",
+      "slug": "turbo-mix-tv",
+      "name": "Turbo Mix Radio TV",
+      "kind": "musica",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/AsdBQa3.png",
+      "url": "https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8",
+      "categories": [
+        "musica"
+      ],
+      "priority": 280,
+      "sourceId": "TurboMixRadioTV.pe@SD"
+    },
+    {
+      "id": "tvperu-atlantis-radio-tv",
+      "slug": "atlantis-radio-tv",
+      "name": "Atlantis Radio TV",
+      "kind": "musica",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/1eB9roP.png",
+      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/atlantisSRT/playlist.m3u8",
+      "categories": [
+        "musica"
+      ],
+      "priority": 290,
+      "sourceId": "AtlantisRadioTV.pe@SD"
+    },
+    {
+      "id": "tvperu-tvuno",
+      "slug": "tvuno",
+      "name": "TVUNO",
+      "kind": "musica",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/dht94P4.png",
+      "url": "https://streamtv.onliv3.online:1936/karibtv/karibtv/playlist.m3u8",
+      "categories": [
+        "musica"
+      ],
+      "priority": 300,
+      "sourceId": "TVUNO.pe@SD"
+    },
+    {
+      "id": "tvperu-usmptv",
+      "slug": "usmptv",
+      "name": "USMP TV",
+      "kind": "cultura",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/9cmIv3q.png",
+      "url": "http://187.102.210.46/USMP/index.m3u8",
+      "categories": [
+        "musica"
+      ],
+      "priority": 310,
+      "sourceId": "USMPTV.pe@SD"
+    },
+    {
+      "id": "tvperu-universitaria-tv",
+      "slug": "universitaria-tv",
+      "name": "Universitaria TV",
+      "kind": "cultura",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/OcDimHX.png",
+      "url": "https://live-evg11.tv360.bitel.com.pe/bitel/uraniotv/playlist.m3u8",
+      "categories": [
+        "musica"
+      ],
+      "priority": 320,
+      "sourceId": "UniversitariaTV.pe@SD"
+    },
+    {
+      "id": "tvperu-justicia-tv",
+      "slug": "justicia-tv",
+      "name": "Justicia TV",
+      "kind": "cultura",
+      "quality": "1080p",
+      "logo": "https://i.imgur.com/VOjLXJd.png",
+      "url": "http://190.93.224.42/JUSTICIA-TV/index.m3u8",
+      "categories": [
+        "musica"
+      ],
+      "priority": 330,
+      "sourceId": "JusticiaTV.pe@SD"
+    },
+    {
+      "id": "tvperu-36-tv-huacho",
+      "slug": "36-tv-huacho",
+      "name": "36 TV Huacho",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/F4NZM3s.jpeg",
+      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/36tvSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1000,
+      "sourceId": "36TVHuacho.pe@SD"
+    },
+    {
+      "id": "tvperu-abc-teleshow",
+      "slug": "abc-teleshow",
+      "name": "ABC Teleshow",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/cF7gJ2Q.jpeg",
+      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/abctv/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1010,
+      "sourceId": "ABCTeleshow.pe@SD"
+    },
+    {
+      "id": "tvperu-abtelevision",
+      "slug": "abtelevision",
+      "name": "ABTelevisión",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/tqMDscD.png",
+      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/abctelevisionSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1020,
+      "sourceId": "ABTelevision.pe@SD"
+    },
+    {
+      "id": "tvperu-agro-tv",
+      "slug": "agro-tv",
+      "name": "Agro TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/1uLGa3w.png",
+      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/agroSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1030,
+      "sourceId": "AgroTV.pe@SD"
+    },
+    {
+      "id": "tvperu-amazonica-tv",
+      "slug": "amazonica-tv",
+      "name": "Amazónica TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/22ebHAX.jpeg",
+      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1040,
+      "sourceId": "AmazonicaTV.pe@SD"
+    },
+    {
+      "id": "tvperu-antena-sur",
+      "slug": "antena-sur",
+      "name": "Antena Sur",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/4aHrD2l.jpeg",
+      "url": "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1050,
+      "sourceId": "AntenaSUR.pe@SD"
+    },
+    {
+      "id": "tvperu-bella-abanquina",
+      "slug": "bella-abanquina",
+      "name": "Bella Abanquina TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/bORM4rt.png",
+      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/bellaabanquinaSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1060,
+      "sourceId": "BellaAbanquinaTV.pe@SD"
+    },
+    {
+      "id": "tvperu-bnb-digital",
+      "slug": "bnb-digital",
+      "name": "BNB Digital",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/MgEN1F8.png",
+      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/bnbSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1070,
+      "sourceId": "BNBDigital.pe@SD"
+    },
+    {
+      "id": "tvperu-cadena-tv",
+      "slug": "cadena-tv",
+      "name": "Cadena TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/stvzqzd.png",
+      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/cadenatv/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1080,
+      "sourceId": "CadenaTV.pe@SD"
+    },
+    {
+      "id": "tvperu-canal-25-ayacucho",
+      "slug": "canal-25-ayacucho",
+      "name": "Canal 25 Ayacucho",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/lU02cWc.png",
+      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/canal25ayacucho/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1090,
+      "sourceId": "Canal25Ayacucho.pe@SD"
+    },
+    {
+      "id": "tvperu-canal-m",
+      "slug": "canal-m",
+      "name": "Canal M Televisión",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/EcdNFuJ.png",
+      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/anqaratv/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1100,
+      "sourceId": "CANALMTelevision.pe@SD"
+    },
+    {
+      "id": "tvperu-canal-mas",
+      "slug": "canal-mas",
+      "name": "Canal Más TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/rdHygJ1.png",
+      "url": "https://live-evg11.tv360.bitel.com.pe/bitel/mastvSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1110,
+      "sourceId": "CanalMasTV.pe@SD"
+    },
+    {
+      "id": "tvperu-casma-tv",
+      "slug": "casma-tv",
+      "name": "Casma TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/42aE0nm.jpeg",
+      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1120,
+      "sourceId": "CasmaTV.pe@SD"
+    },
+    {
+      "id": "tvperu-charapa-tv",
+      "slug": "charapa-tv",
+      "name": "Charapa TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/tFRmMkf.png",
+      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/charapatvSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1130,
+      "sourceId": "CharapaTV.pe@SD"
+    },
+    {
+      "id": "tvperu-dac-tv",
+      "slug": "dac-tv",
+      "name": "DAC TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/g4pZ3ZW.jpeg",
+      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/dactvSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1140,
+      "sourceId": "DacTV.pe@SD"
+    },
+    {
+      "id": "tvperu-delta-tv",
+      "slug": "delta-tv",
+      "name": "Delta TV",
+      "kind": "regional",
+      "quality": "SD",
+      "logo": "https://i.imgur.com/crttwAR.png",
+      "url": "https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1150,
+      "sourceId": "DeltaTV.pe@SD"
+    },
+    {
+      "id": "tvperu-dtv-peru",
+      "slug": "dtv-peru",
+      "name": "DTV Perú",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/OSvegAq.png",
+      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/sabormixtvSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1160,
+      "sourceId": "DTV.pe@SD"
+    },
+    {
+      "id": "tvperu-genios-tv",
+      "slug": "genios-tv",
+      "name": "Genios TV",
+      "kind": "regional",
+      "quality": "1080p",
+      "logo": "https://i.imgur.com/iH2Lx6E.png",
+      "url": "https://sc3.wasidata.com/Genios2_1902/video.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1170,
+      "sourceId": "GeniosTV.pe@SD"
+    },
+    {
+      "id": "tvperu-imperial-tv",
+      "slug": "imperial-tv",
+      "name": "Imperial Televisión",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/eYXqkyN.png",
+      "url": "https://live-evg5.tv360.bitel.com.pe/bitel/imperialSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1180,
+      "sourceId": "ImperialTelevision.pe@SD"
+    },
+    {
+      "id": "tvperu-lider-tv",
+      "slug": "lider-tv",
+      "name": "Líder TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/naZXUdR.jpeg",
+      "url": "https://chankillo.agenciastreaming.com/lidertv/index.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1190,
+      "sourceId": "LiderTV.pe@SD"
+    },
+    {
+      "id": "tvperu-master-tv",
+      "slug": "master-tv",
+      "name": "Master TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/K2ZimRv.png",
+      "url": "https://live-evg5.tv360.bitel.com.pe/bitel/mastertvSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1200,
+      "sourceId": "MasterTV.pe@SD"
+    },
+    {
+      "id": "tvperu-media-tv",
+      "slug": "media-tv",
+      "name": "Media TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/BAaR5T5.png",
+      "url": "https://live-evg5.tv360.bitel.com.pe/bitel/mediatv/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1210,
+      "sourceId": "MediaTV.pe@SD"
+    },
+    {
+      "id": "tvperu-mega-tv-jaen",
+      "slug": "mega-tv-jaen",
+      "name": "Mega TV Jaén",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/zK1YcpJ.png",
+      "url": "https://live-evg5.tv360.bitel.com.pe/bitel/megatv/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1220,
+      "sourceId": "MegaTVJaen.pe@SD"
+    },
+    {
+      "id": "tvperu-nativa",
+      "slug": "nativa",
+      "name": "Nativa",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/Y9k9XSO.png",
+      "url": "http://187.102.210.46/NATIVATV/index.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1230,
+      "sourceId": "Nativa.pe@SD"
+    },
+    {
+      "id": "tvperu-nativa-satipo",
+      "slug": "nativa-satipo",
+      "name": "Nativa TV Satipo",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/ScCAgGB.png",
+      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/nativachanchamayoSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1240,
+      "sourceId": "NativaTVSatipo.pe@SD"
+    },
+    {
+      "id": "tvperu-nzk-tv",
+      "slug": "nzk-tv",
+      "name": "NZK Televisión",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/IqsB6VR.jpeg",
+      "url": "https://eu1.servers10.com:8081/8258/index.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1250,
+      "sourceId": "NZKTelevision.pe@SD"
+    },
+    {
+      "id": "tvperu-onda-digital",
+      "slug": "onda-digital",
+      "name": "Onda Digital",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/3R2emx7.jpg",
+      "url": "https://tv.ondadigital.pe/ondadigital/index.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1260,
+      "sourceId": "ONDADIGITAL.pe@SD"
+    },
+    {
+      "id": "tvperu-ozono-tv",
+      "slug": "ozono-tv",
+      "name": "Ozono TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/Wkdibpv.png",
+      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/ozonotv/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1270,
+      "sourceId": "OzonoTV.pe@SD"
+    },
+    {
+      "id": "tvperu-piura-tv",
+      "slug": "piura-tv",
+      "name": "Piura TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/KnJAqbd.png",
+      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/piuratvSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1280,
+      "sourceId": "PiuraTV.pe@SD"
+    },
+    {
+      "id": "tvperu-planea-tv",
+      "slug": "planea-tv",
+      "name": "Planea TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/EoLhvBN.png",
+      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/planeatvSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1290,
+      "sourceId": "PlaneaTV.pe@SD"
+    },
+    {
+      "id": "tvperu-qollasuyo-tv",
+      "slug": "qollasuyo-tv",
+      "name": "Qollasuyo TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/6bi7fGB.jpeg",
+      "url": "https://live-evg5.tv360.bitel.com.pe/bitel/qollasuyotv/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1300,
+      "sourceId": "QollasuyoTV.pe@SD"
+    },
+    {
+      "id": "tvperu-radio-tv-oriente",
+      "slug": "radio-tv-oriente",
+      "name": "Radio TV Oriente",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/iHaFLHX.png",
+      "url": "https://live.obslivestream.com/tvoriente/index.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1310,
+      "sourceId": "RadioTVOriente.pe@SD"
+    },
+    {
+      "id": "tvperu-region-tv-callao",
+      "slug": "region-tv-callao",
+      "name": "Región TV Callao",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/I4grcqk.png",
+      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/regiontvSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1320,
+      "sourceId": "RegionTVCallao.pe@SD"
+    },
+    {
+      "id": "tvperu-rtp-peru",
+      "slug": "rtp-peru",
+      "name": "RTP Perú",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/nHMqAHn.jpeg",
+      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/rtp/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1330,
+      "sourceId": "RTP.pe@SD"
+    },
+    {
+      "id": "tvperu-sol-tv",
+      "slug": "sol-tv",
+      "name": "Sol TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/GtNkuAc.png",
+      "url": "https://5790d294af2dc.streamlock.net/streamtv/streamtv/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1340,
+      "sourceId": "SolTV.pe@SD"
+    },
+    {
+      "id": "tvperu-studio-pasco-tv",
+      "slug": "studio-pasco-tv",
+      "name": "Studio Pasco TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/zgyNuVE.jpeg",
+      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/studiopasco/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1350,
+      "sourceId": "StudioPascoTV.pe@SD"
+    },
+    {
+      "id": "tvperu-sullana-tv",
+      "slug": "sullana-tv",
+      "name": "Sullana TV",
+      "kind": "regional",
+      "quality": "1080p",
+      "logo": "https://i.imgur.com/BOqtK0a.png",
+      "url": "https://mundial.cpustream.com:8081/sullanatv/video.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1360,
+      "sourceId": "SullanaTV.pe@SD"
+    },
+    {
+      "id": "tvperu-super-canal",
+      "slug": "super-canal",
+      "name": "Super Canal",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/eotfCMd.png",
+      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/supercanalSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1370,
+      "sourceId": "SuperCanal.pe@SD"
+    },
+    {
+      "id": "tvperu-teleselva",
+      "slug": "teleselva",
+      "name": "Teleselva",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/cu7hTn8.png",
+      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/teleselva/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1380,
+      "sourceId": "Teleselva.pe@SD"
+    },
+    {
+      "id": "tvperu-telesystem-tv",
+      "slug": "telesystem-tv",
+      "name": "Telesystem TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/CI4CNgL.jpeg",
+      "url": "https://live-evg5.tv360.bitel.com.pe/bitel/telesystemSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1390,
+      "sourceId": "TelesystemTV.pe@SD"
+    },
+    {
+      "id": "tvperu-television-tarapoto",
+      "slug": "television-tarapoto",
+      "name": "Televisión Tarapoto",
+      "kind": "regional",
+      "quality": "1080p",
+      "logo": "https://i.imgur.com/Dzen7sh.png",
+      "url": "http://45.5.57.58:8000/play/a038/index.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1400,
+      "sourceId": "TelevisionTarapoto.pe@SD"
+    },
+    {
+      "id": "tvperu-teve-empresa",
+      "slug": "teve-empresa",
+      "name": "Teve Empresa",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/04/07/02/1775503150878/c34840061c94_480_270.png",
+      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/tvempresaSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1410,
+      "sourceId": "TeveEmpresa.pe@SD"
+    },
+    {
+      "id": "tvperu-tevesur",
+      "slug": "tevesur",
+      "name": "Tevesur",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/LcZ2Hhd.jpeg",
+      "url": "https://live-evg11.tv360.bitel.com.pe/bitel/tevesurSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1420,
+      "sourceId": "Tevesur.pe@SD"
+    },
+    {
+      "id": "tvperu-tv-mar",
+      "slug": "tv-mar",
+      "name": "TV MAR",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/VXvbNjT.png",
+      "url": "https://live-evg11.tv360.bitel.com.pe/bitel/tvmarSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1430,
+      "sourceId": "TVMAR.pe@SD"
+    },
+    {
+      "id": "tvperu-tv-max",
+      "slug": "tv-max",
+      "name": "TV MAX",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/JFBpDJ1.jpeg",
+      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/nexSRT_TRA/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1440,
+      "sourceId": "TVMAX.pe@SD"
+    },
+    {
+      "id": "tvperu-tv-norte-chiclayo",
+      "slug": "tv-norte-chiclayo",
+      "name": "TV Norte Chiclayo",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/0fg6m2L.png",
+      "url": "https://live-evg5.tv360.bitel.com.pe/bitel/tvnorte/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1450,
+      "sourceId": "TVNorteChiclayo.pe@SD"
+    },
+    {
+      "id": "tvperu-tv-plus-chincha",
+      "slug": "tv-plus-chincha",
+      "name": "TV+ Chincha",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/bjQpQsu.jpeg",
+      "url": "https://live-evg11.tv360.bitel.com.pe/bitel/tvchincha/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1460,
+      "sourceId": "TVPlusChincha.pe@SD"
+    },
+    {
+      "id": "tvperu-tvenlinea",
+      "slug": "tvenlinea",
+      "name": "TVenLínea",
+      "kind": "regional",
+      "quality": "1080p",
+      "logo": "https://i.imgur.com/txV8lw0.png",
+      "url": "https://srt.tvdatta.com/tvenlinea/index.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1470,
+      "sourceId": "TVenLinea.pe@SD"
+    },
+    {
+      "id": "tvperu-ucayalina-tv",
+      "slug": "ucayalina-tv",
+      "name": "Ucayalina de Televisión",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/jBhfcqy.png",
+      "url": "https://live-evg11.tv360.bitel.com.pe/bitel/utv/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1480,
+      "sourceId": "UcayalinadeTelevision.pe@SD"
+    },
+    {
+      "id": "tvperu-unicentro-tv",
+      "slug": "unicentro-tv",
+      "name": "Unicentro TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/lhewC3K.png",
+      "url": "https://live-evg11.tv360.bitel.com.pe/bitel/unicentroSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1490,
+      "sourceId": "UnicentroTV.pe@SD"
+    },
+    {
+      "id": "tvperu-unitel-peru",
+      "slug": "unitel-peru",
+      "name": "Unitel Perú",
+      "kind": "regional",
+      "quality": "1080p",
+      "logo": "https://i.imgur.com/F0PWpyc.png",
+      "url": "https://play.agenciastreaming.com:8081/uniteltv/index.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1500,
+      "sourceId": "Unitel.pe@SD"
+    },
+    {
+      "id": "tvperu-uranio-tv",
+      "slug": "uranio-tv",
+      "name": "Uranio TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/EeNpfIr.png",
+      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/uranioyurimaguasSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1510,
+      "sourceId": "UranioTV.pe@SD"
+    },
+    {
+      "id": "tvperu-vision-sur",
+      "slug": "vision-sur",
+      "name": "Visión Sur",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/AbZYWEQ.png",
+      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/visionsur/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1520,
+      "sourceId": "VisionSur.pe@SD"
+    },
+    {
+      "id": "tvperu-viva-tv-yurimaguas",
+      "slug": "viva-tv-yurimaguas",
+      "name": "Viva TV Yurimaguas",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/GkSoxhx.png",
+      "url": "https://live.obslivestream.com/vivatv/index.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1530,
+      "sourceId": "VivaTVYurimaguas.pe@SD"
+    },
+    {
+      "id": "tvperu-vr-canal-21-nasca",
+      "slug": "vr-canal-21-nasca",
+      "name": "VR Canal 21 Nasca",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/rxzz6kD.jpeg",
+      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/nasca/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1540,
+      "sourceId": "VRCanal21Nasca.pe@SD"
+    },
+    {
+      "id": "tvperu-wayra-tv",
+      "slug": "wayra-tv",
+      "name": "Wayra TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/eQLRVFp.png",
+      "url": "https://live-evg11.tv360.bitel.com.pe/bitel/wayratv/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1550,
+      "sourceId": "WayraTV.pe@SD"
+    },
+    {
+      "id": "tvperu-west",
+      "slug": "west",
+      "name": "WEST",
+      "kind": "regional",
+      "quality": "1080p",
+      "logo": "https://aptcperu.org/wp-content/uploads/2026/04/logoMesa-de-trabajo-1-copia-5.png",
+      "url": "https://cablered.iptvperu.tv:1936/cablered/west/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1560,
+      "sourceId": "WEST.pe@SD"
+    },
+    {
+      "id": "tvperu-wtv",
+      "slug": "wtv",
+      "name": "WTV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/V10iVeh.png",
+      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/ncanalSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1570,
+      "sourceId": "Wtv.pe@SD"
+    },
+    {
+      "id": "tvperu-yurimaguas-tv",
+      "slug": "yurimaguas-tv",
+      "name": "Yurimaguas TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/VWC6Pt1.png",
+      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/yurimaguastvSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1580,
+      "sourceId": "YurimaguasTV.pe@SD"
+    },
+    {
+      "id": "tvperu-yurivision",
+      "slug": "yurivision",
+      "name": "Yurivisión",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/VhWuaER.jpeg",
+      "url": "https://live-evg5.tv360.bitel.com.pe/bitel/yurivisionSRT/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1590,
+      "sourceId": "Yurivision.pe@SD"
+    },
+    {
+      "id": "tvperu-zeleve-tv",
+      "slug": "zeleve-tv",
+      "name": "Zeleve TV",
+      "kind": "regional",
+      "quality": "720p",
+      "logo": "https://i.imgur.com/CGWaunJ.jpeg",
+      "url": "https://live-evg11.tv360.bitel.com.pe/bitel/zeleve/playlist.m3u8",
+      "categories": [
+        "regional"
+      ],
+      "priority": 1600,
+      "sourceId": "ZeleveTV.pe@SD"
+    }
+  ]
+}

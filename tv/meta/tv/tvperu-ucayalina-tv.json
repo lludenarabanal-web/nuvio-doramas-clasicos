@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-ucayalina-tv",
+    "type": "tv",
+    "name": "Ucayalina de Televisión",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/ucayalina-tv.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/ucayalina-tv.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/ucayalina-tv.svg",
+    "logo": "https://i.imgur.com/jBhfcqy.png",
+    "description": "Señal en vivo de Ucayalina de Televisión. Señal regional peruana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Regional"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

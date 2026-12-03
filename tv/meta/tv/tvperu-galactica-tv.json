@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-galactica-tv",
+    "type": "tv",
+    "name": "Galáctica TV",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/galactica-tv.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/galactica-tv.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/galactica-tv.svg",
+    "logo": "https://i.imgur.com/byL1zCV.jpeg",
+    "description": "Señal en vivo de Galáctica TV. Música peruana y latinoamericana.",
+    "releaseInfo": "SD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Música"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

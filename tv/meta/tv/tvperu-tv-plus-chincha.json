@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-tv-plus-chincha",
+    "type": "tv",
+    "name": "TV+ Chincha",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-plus-chincha.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-plus-chincha.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-plus-chincha.svg",
+    "logo": "https://i.imgur.com/bjQpQsu.jpeg",
+    "description": "Señal en vivo de TV+ Chincha. Señal regional peruana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Regional"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

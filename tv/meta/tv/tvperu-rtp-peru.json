@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-rtp-peru",
+    "type": "tv",
+    "name": "RTP Perú",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rtp-peru.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rtp-peru.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rtp-peru.svg",
+    "logo": "https://i.imgur.com/nHMqAHn.jpeg",
+    "description": "Señal en vivo de RTP Perú. Señal regional peruana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Regional"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-tvenlinea",
+    "type": "tv",
+    "name": "TVenLínea",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tvenlinea.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tvenlinea.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tvenlinea.svg",
+    "logo": "https://i.imgur.com/txV8lw0.png",
+    "description": "Señal en vivo de TVenLínea. Señal regional peruana.",
+    "releaseInfo": "1080p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Regional"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

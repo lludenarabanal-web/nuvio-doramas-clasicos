@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="TV Perú en Vivo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#1e3a5f"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <circle cx="590" cy="46" r="150" fill="#e11d48" opacity="0.16"/>
+  <circle cx="24" cy="344" r="128" fill="#38bdf8" opacity="0.08"/>
+  <rect x="40" y="34" width="108" height="32" rx="16" fill="#e11d48"/>
+  <circle cx="60" cy="50" r="5" fill="#ffffff"/>
+  <text x="76" y="56" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" letter-spacing="1">EN VIVO</text>
+  <text x="40" y="190" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="800" fill="#ffffff">TV PERÚ</text>
+  <text x="40" y="242" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#e11d48" letter-spacing="4">EN VIVO</text>
+  <text x="40" y="292" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="500" fill="#94a3b8">Canales peruanos en español</text>
+  <rect x="40" y="312" width="76" height="4" rx="2" fill="#e11d48"/>
+</svg>

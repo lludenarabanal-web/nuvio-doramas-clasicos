@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-canal-n",
+    "type": "tv",
+    "name": "Canal N",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-n.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-n.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-n.svg",
+    "logo": "https://i.imgur.com/Xytvw3J.png",
+    "description": "Señal en vivo de Canal N. Noticias y actualidad de Perú.",
+    "releaseInfo": "576p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Noticias"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

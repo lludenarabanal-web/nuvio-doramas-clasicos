@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-rselva-tv",
+    "type": "tv",
+    "name": "RSelva TV",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rselva-tv.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rselva-tv.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rselva-tv.svg",
+    "logo": "https://i.imgur.com/DAK5ZnD.png",
+    "description": "Señal en vivo de RSelva TV. Noticias y actualidad de Perú.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Noticias"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

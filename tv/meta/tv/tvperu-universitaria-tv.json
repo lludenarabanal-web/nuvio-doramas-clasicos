@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-universitaria-tv",
+    "type": "tv",
+    "name": "Universitaria TV",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/universitaria-tv.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/universitaria-tv.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/universitaria-tv.svg",
+    "logo": "https://i.imgur.com/OcDimHX.png",
+    "description": "Señal en vivo de Universitaria TV. Cultura, educación y producción peruana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Cultura"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

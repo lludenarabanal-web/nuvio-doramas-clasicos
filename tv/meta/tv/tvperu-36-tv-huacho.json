@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-36-tv-huacho",
+    "type": "tv",
+    "name": "36 TV Huacho",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/36-tv-huacho.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/36-tv-huacho.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/36-tv-huacho.svg",
+    "logo": "https://i.imgur.com/F4NZM3s.jpeg",
+    "description": "Señal en vivo de 36 TV Huacho. Señal regional peruana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Regional"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

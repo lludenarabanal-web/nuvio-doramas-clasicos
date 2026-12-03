@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-tv-peruanisima",
+    "type": "tv",
+    "name": "TV Peruanísima",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-peruanisima.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-peruanisima.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tv-peruanisima.svg",
+    "logo": "https://i.imgur.com/m50qAVY.png",
+    "description": "Señal en vivo de TV Peruanísima. Música peruana y latinoamericana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Música"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-bethel-tv",
+    "type": "tv",
+    "name": "Bethel TV",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bethel-tv.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bethel-tv.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/bethel-tv.svg",
+    "logo": "https://i.imgur.com/zCVh765.png",
+    "description": "Señal en vivo de Bethel TV. Programación religiosa.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Religioso"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

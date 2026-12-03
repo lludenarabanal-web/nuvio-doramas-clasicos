@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-atlantis-radio-tv",
+    "type": "tv",
+    "name": "Atlantis Radio TV",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/atlantis-radio-tv.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/atlantis-radio-tv.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/atlantis-radio-tv.svg",
+    "logo": "https://i.imgur.com/1eB9roP.png",
+    "description": "Señal en vivo de Atlantis Radio TV. Música peruana y latinoamericana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Música"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}

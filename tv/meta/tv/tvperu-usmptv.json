@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tvperu-usmptv",
+    "type": "tv",
+    "name": "USMP TV",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/usmptv.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/usmptv.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/usmptv.svg",
+    "logo": "https://i.imgur.com/9cmIv3q.png",
+    "description": "Señal en vivo de USMP TV. Cultura, educación y producción peruana.",
+    "releaseInfo": "720p • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Cultura"
+    ],
+    "country": "PE",
+    "language": "es"
+  }
+}
