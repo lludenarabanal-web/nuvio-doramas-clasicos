@@ -34,7 +34,7 @@ En **Perfil → Configuración → Contenido y descubrimiento → Plugins**:
 |---|---|
 | Nuvio Latam+ 2.2.30 | `https://raw.githubusercontent.com/tico%6cibre/Nuvio/%6dain/manifest.json` |
 | Donghua Extensions 1.1.0 | `https://raw.githubusercontent.com/robertozv80/nuvio-donghua/47488915ecdab3fc29464f0086c5d57756bfa30f/manifest.json` |
-| Doramas Clásicos ES 1.2.0 | `https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/66748c2668a6a33dce1c8e78fc0dd71dfbc137f9/manifest.json` |
+| Doramas Clásicos ES 1.2.0 | `https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/2f591c61928b8945697989f459256a3e6d49982e/manifest.json` |
 
 - Activar **Habilitar proveedores de complementos a nivel mundial**.
 - Activar **Proveedores de complementos de grupo por repositorio**.
@@ -45,14 +45,21 @@ En **Perfil → Configuración → Contenido y descubrimiento → Plugins**:
 
 ## 4. Proveedores
 
-Dejar **todos activados** salvo:
+Los interruptores ON/OFF de proveedores son **por perfil** y no se sincronizan
+con la cuenta. En este dispositivo:
 
-- **AnimeD23**: apagado.
-- **AnimeJL**: apagado.
-- **DoramasFlix**: apagado.
-- **PelisSeriesHoy**: aparece deshabilitado por el repositorio.
+- **CoreAngh y SISI**: todo activado salvo **AnimeD23**, **AnimeJL** y
+  **DoramasFlix**. **PelisSeriesHoy** aparece deshabilitado por el repositorio.
+- **DIANA**: conserva un subconjunto curado. Están apagados **AnimeD23**,
+  **AnimeJL**, **7Movies**, **AllCalidad**, **AresHD**, **CineHax**,
+  **CineHax+**, **CineHDPlus**, **DeepFlix** y varios proveedores de Donghua;
+  están activados **DoramasFlix**, **Cuevana**, **DeTodoPeliculas**,
+  **Embed69**, **HDFull**, **AnimeAV1**, **CineCalidad** y varios Donghua.
+  **No cambiar ese subconjunto.**
 
-Los 11 proveedores de Donghua Extensions y los 2 de Doramas Clásicos ES quedan activos.
+Para un dispositivo nuevo, un punto de partida estable es activar todos salvo
+AnimeD23, AnimeJL y DoramasFlix. Los 11 proveedores de Donghua Extensions y los
+2 de Doramas Clásicos ES deben quedar activos.
 
 ## 5. TMDB
 
@@ -134,12 +141,14 @@ En **Perfil → Configuración → Apariencia**:
 
 ## 11. Perfiles
 
-- **CoreAngh**: perfil 1 (no se puede borrar).
-- **DIANA**: perfil 2.
-- **SISI**: perfil 4, creado con **Usar addons principales: OFF** para que
-  tenga su propia lista de 5 addons.
+- **CoreAngh**: perfil 1 (no se puede borrar), avatar Silas.
+- **DIANA**: perfil 2, avatar Iris.
+- **SISI**: perfil 4, avatar Elle, creado con **Usar addons principales: OFF**
+  para que tenga su propia lista de 5 addons.
 
-Los tres perfiles usan la misma configuración de reproductor, audio,
+CoreAngh y DIANA comparten los addons principales (5 complementos, 41
+catálogos). SISI tiene su propia lista, también con 5 complementos y 41
+catálogos. Los tres perfiles usan la misma configuración de reproductor, audio,
 subtítulos, vídeo, TMDB y apariencia. Los interruptores ON/OFF de proveedores
 no se sincronizan entre perfiles: hay que dejarlos como en el paso 4.
 
