@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "adult-rough",
+    "type": "tv",
+    "name": "Rough",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/rough.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/rough.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/rough.svg",
+    "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/rough.svg",
+    "description": "Canal para adultos (+18) en vivo. Rough. Contenido exclusivo para mayores de 18 años.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "+18",
+      "En vivo"
+    ],
+    "language": "es"
+  }
+}

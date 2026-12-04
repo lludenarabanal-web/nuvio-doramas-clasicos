@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "adult-pov",
+    "type": "tv",
+    "name": "POV",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/pov.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/pov.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/pov.svg",
+    "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/pov.svg",
+    "description": "Canal para adultos (+18) en vivo. POV. Contenido exclusivo para mayores de 18 años.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "+18",
+      "En vivo"
+    ],
+    "language": "es"
+  }
+}

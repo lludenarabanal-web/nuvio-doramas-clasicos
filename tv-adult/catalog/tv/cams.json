@@ -1,0 +1,23 @@
+{
+  "metas": [
+    {
+      "id": "adult-live-cams",
+      "type": "tv",
+      "name": "Live Cams",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/live-cams.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/live-cams.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/live-cams.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/live-cams.svg",
+      "description": "Canal para adultos (+18) en vivo. Live Cams. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "adult-compilation",
+    "type": "tv",
+    "name": "Compilation",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/compilation.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/compilation.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/compilation.svg",
+    "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/compilation.svg",
+    "description": "Canal para adultos (+18) en vivo. Compilation. Contenido exclusivo para mayores de 18 años.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "+18",
+      "En vivo"
+    ],
+    "language": "es"
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "generatedAt": "2026-12-04T01:46:39.061Z",
+  "source": "adultiptv.net — canales públicos HLS verificados",
+  "baseUrl": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult",
+  "channels": [
+    {
+      "id": "adult-sunbeach-tv",
+      "slug": "sunbeach-tv",
+      "name": "SunBeach TV",
+      "kind": "adult",
+      "quality": "720p",
+      "url": "https://59ec5453559f0.streamlock.net/mexicotv/smil:miamitvmexico/playlist.m3u8",
+      "categories": [
+        "all",
+        "latina"
+      ],
+      "priority": 10,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-live-cams",
+      "slug": "live-cams",
+      "name": "Live Cams",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/livecams.m3u8",
+      "categories": [
+        "all",
+        "cams"
+      ],
+      "priority": 20,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-milf",
+      "slug": "milf",
+      "name": "MILF",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/milf.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 30,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-big-dick",
+      "slug": "big-dick",
+      "name": "Big Dick",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/bigdick.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 40,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-big-tits",
+      "slug": "big-tits",
+      "name": "Big Tits",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/bigtits.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 50,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-fetish",
+      "slug": "fetish",
+      "name": "Fetish",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/fetish.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 60,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-pornstar",
+      "slug": "pornstar",
+      "name": "Pornstar",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/pornstar.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 70,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-big-ass",
+      "slug": "big-ass",
+      "name": "Big Ass",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/bigass.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 80,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-interracial",
+      "slug": "interracial",
+      "name": "Interracial",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/interracial.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 90,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-latina",
+      "slug": "latina",
+      "name": "Latina",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/latina.m3u8",
+      "categories": [
+        "all",
+        "latina"
+      ],
+      "priority": 100,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-pov",
+      "slug": "pov",
+      "name": "POV",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/pov.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 110,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-blowjob",
+      "slug": "blowjob",
+      "name": "Blowjob",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/blowjob.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 120,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-hardcore",
+      "slug": "hardcore",
+      "name": "Hardcore",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/hardcore.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 130,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-cuckold",
+      "slug": "cuckold",
+      "name": "Cuckold",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/cuckold.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 140,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-threesome",
+      "slug": "threesome",
+      "name": "Threesome",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/threesome.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 150,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-russian",
+      "slug": "russian",
+      "name": "Russian",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/russian.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 160,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-lesbian",
+      "slug": "lesbian",
+      "name": "Lesbian",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/lesbian.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 170,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-rough",
+      "slug": "rough",
+      "name": "Rough",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/rough.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 180,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-gangbang",
+      "slug": "gangbang",
+      "name": "Gangbang",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/gangbang.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 190,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-anal",
+      "slug": "anal",
+      "name": "Anal",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/anal.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 200,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-compilation",
+      "slug": "compilation",
+      "name": "Compilation",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/compilation.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 210,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-brunette",
+      "slug": "brunette",
+      "name": "Brunette",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/brunette.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 220,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-blonde",
+      "slug": "blonde",
+      "name": "Blonde",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/blonde.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 230,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-gay",
+      "slug": "gay",
+      "name": "Gay",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/gay.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 240,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-asian",
+      "slug": "asian",
+      "name": "Asian",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.adultiptv.net/asian.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 250,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-arab",
+      "slug": "arab",
+      "name": "Arab",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.mycamtv.com/arab.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 260,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-ebony",
+      "slug": "ebony",
+      "name": "Ebony",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.mycamtv.com/ebony.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 270,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-white",
+      "slug": "white",
+      "name": "White",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.mycamtv.com/white.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 280,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-squirt",
+      "slug": "squirt",
+      "name": "Squirt",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.mycamtv.com/squirt.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 290,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-skinny",
+      "slug": "skinny",
+      "name": "Skinny",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.mycamtv.com/skinny.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 300,
+      "source": "adultiptv.net"
+    },
+    {
+      "id": "adult-medium",
+      "slug": "medium",
+      "name": "Medium",
+      "kind": "adult",
+      "quality": "HD",
+      "url": "https://live.mycamtv.com/medium.m3u8",
+      "categories": [
+        "all"
+      ],
+      "priority": 310,
+      "source": "adultiptv.net"
+    }
+  ]
+}

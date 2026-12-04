@@ -1,0 +1,593 @@
+{
+  "metas": [
+    {
+      "id": "adult-sunbeach-tv",
+      "type": "tv",
+      "name": "SunBeach TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/sunbeach-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/sunbeach-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/sunbeach-tv.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/sunbeach-tv.svg",
+      "description": "Canal para adultos (+18) en vivo. SunBeach TV. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "720p • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-live-cams",
+      "type": "tv",
+      "name": "Live Cams",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/live-cams.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/live-cams.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/live-cams.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/live-cams.svg",
+      "description": "Canal para adultos (+18) en vivo. Live Cams. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-milf",
+      "type": "tv",
+      "name": "MILF",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/milf.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/milf.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/milf.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/milf.svg",
+      "description": "Canal para adultos (+18) en vivo. MILF. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-big-dick",
+      "type": "tv",
+      "name": "Big Dick",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/big-dick.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/big-dick.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/big-dick.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/big-dick.svg",
+      "description": "Canal para adultos (+18) en vivo. Big Dick. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-big-tits",
+      "type": "tv",
+      "name": "Big Tits",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/big-tits.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/big-tits.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/big-tits.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/big-tits.svg",
+      "description": "Canal para adultos (+18) en vivo. Big Tits. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-fetish",
+      "type": "tv",
+      "name": "Fetish",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/fetish.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/fetish.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/fetish.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/fetish.svg",
+      "description": "Canal para adultos (+18) en vivo. Fetish. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-pornstar",
+      "type": "tv",
+      "name": "Pornstar",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/pornstar.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/pornstar.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/pornstar.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/pornstar.svg",
+      "description": "Canal para adultos (+18) en vivo. Pornstar. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-big-ass",
+      "type": "tv",
+      "name": "Big Ass",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/big-ass.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/big-ass.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/big-ass.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/big-ass.svg",
+      "description": "Canal para adultos (+18) en vivo. Big Ass. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-interracial",
+      "type": "tv",
+      "name": "Interracial",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/interracial.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/interracial.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/interracial.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/interracial.svg",
+      "description": "Canal para adultos (+18) en vivo. Interracial. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-latina",
+      "type": "tv",
+      "name": "Latina",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/latina.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/latina.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/latina.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/latina.svg",
+      "description": "Canal para adultos (+18) en vivo. Latina. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-pov",
+      "type": "tv",
+      "name": "POV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/pov.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/pov.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/pov.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/pov.svg",
+      "description": "Canal para adultos (+18) en vivo. POV. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-blowjob",
+      "type": "tv",
+      "name": "Blowjob",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/blowjob.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/blowjob.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/blowjob.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/blowjob.svg",
+      "description": "Canal para adultos (+18) en vivo. Blowjob. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-hardcore",
+      "type": "tv",
+      "name": "Hardcore",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/hardcore.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/hardcore.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/hardcore.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/hardcore.svg",
+      "description": "Canal para adultos (+18) en vivo. Hardcore. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-cuckold",
+      "type": "tv",
+      "name": "Cuckold",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/cuckold.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/cuckold.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/cuckold.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/cuckold.svg",
+      "description": "Canal para adultos (+18) en vivo. Cuckold. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-threesome",
+      "type": "tv",
+      "name": "Threesome",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/threesome.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/threesome.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/threesome.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/threesome.svg",
+      "description": "Canal para adultos (+18) en vivo. Threesome. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-russian",
+      "type": "tv",
+      "name": "Russian",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/russian.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/russian.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/russian.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/russian.svg",
+      "description": "Canal para adultos (+18) en vivo. Russian. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-lesbian",
+      "type": "tv",
+      "name": "Lesbian",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/lesbian.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/lesbian.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/lesbian.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/lesbian.svg",
+      "description": "Canal para adultos (+18) en vivo. Lesbian. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-rough",
+      "type": "tv",
+      "name": "Rough",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/rough.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/rough.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/rough.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/rough.svg",
+      "description": "Canal para adultos (+18) en vivo. Rough. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-gangbang",
+      "type": "tv",
+      "name": "Gangbang",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/gangbang.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/gangbang.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/gangbang.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/gangbang.svg",
+      "description": "Canal para adultos (+18) en vivo. Gangbang. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-anal",
+      "type": "tv",
+      "name": "Anal",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/anal.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/anal.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/anal.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/anal.svg",
+      "description": "Canal para adultos (+18) en vivo. Anal. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-compilation",
+      "type": "tv",
+      "name": "Compilation",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/compilation.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/compilation.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/compilation.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/compilation.svg",
+      "description": "Canal para adultos (+18) en vivo. Compilation. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-brunette",
+      "type": "tv",
+      "name": "Brunette",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/brunette.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/brunette.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/brunette.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/brunette.svg",
+      "description": "Canal para adultos (+18) en vivo. Brunette. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-blonde",
+      "type": "tv",
+      "name": "Blonde",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/blonde.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/blonde.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/blonde.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/blonde.svg",
+      "description": "Canal para adultos (+18) en vivo. Blonde. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-gay",
+      "type": "tv",
+      "name": "Gay",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/gay.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/gay.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/gay.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/gay.svg",
+      "description": "Canal para adultos (+18) en vivo. Gay. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-asian",
+      "type": "tv",
+      "name": "Asian",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/asian.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/asian.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/asian.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/asian.svg",
+      "description": "Canal para adultos (+18) en vivo. Asian. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-arab",
+      "type": "tv",
+      "name": "Arab",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/arab.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/arab.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/arab.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/arab.svg",
+      "description": "Canal para adultos (+18) en vivo. Arab. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-ebony",
+      "type": "tv",
+      "name": "Ebony",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/ebony.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/ebony.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/ebony.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/ebony.svg",
+      "description": "Canal para adultos (+18) en vivo. Ebony. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-white",
+      "type": "tv",
+      "name": "White",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/white.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/white.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/white.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/white.svg",
+      "description": "Canal para adultos (+18) en vivo. White. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-squirt",
+      "type": "tv",
+      "name": "Squirt",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/squirt.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/squirt.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/squirt.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/squirt.svg",
+      "description": "Canal para adultos (+18) en vivo. Squirt. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-skinny",
+      "type": "tv",
+      "name": "Skinny",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/skinny.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/skinny.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/skinny.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/skinny.svg",
+      "description": "Canal para adultos (+18) en vivo. Skinny. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    },
+    {
+      "id": "adult-medium",
+      "type": "tv",
+      "name": "Medium",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/medium.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/medium.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/medium.svg",
+      "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/medium.svg",
+      "description": "Canal para adultos (+18) en vivo. Medium. Contenido exclusivo para mayores de 18 años.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "+18",
+        "En vivo"
+      ],
+      "language": "es"
+    }
+  ]
+}

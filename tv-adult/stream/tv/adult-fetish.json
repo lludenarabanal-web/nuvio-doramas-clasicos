@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "TV +18 en Vivo",
+      "title": "Fetish • HD",
+      "description": "Señal en vivo para adultos (+18).",
+      "url": "https://live.adultiptv.net/fetish.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}
