@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-star-channel",
+    "type": "tv",
+    "name": "Star Channel",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/star-channel.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/star-channel.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/star-channel.svg",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",
+    "description": "Señal en vivo de Star Channel. Películas y cine en español las 24 horas.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Cine"
+    ],
+    "country": "US",
+    "language": "es"
+  }
+}

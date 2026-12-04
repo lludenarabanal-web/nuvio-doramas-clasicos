@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-claro-cinema",
+    "type": "tv",
+    "name": "Claro Cinema",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/claro-cinema.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/claro-cinema.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/claro-cinema.svg",
+    "logo": "https://i.imgur.com/SOLGQxQ.jpg",
+    "description": "Señal en vivo de Claro Cinema. Películas y cine en español las 24 horas.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Cine"
+    ],
+    "country": "MX",
+    "language": "es"
+  }
+}

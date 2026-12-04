@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-tnt-latinoamerica",
+    "type": "tv",
+    "name": "TNT Latinoamérica",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tnt-latinoamerica.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tnt-latinoamerica.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tnt-latinoamerica.svg",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
+    "description": "Señal en vivo de TNT Latinoamérica. Películas y cine en español las 24 horas.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Cine"
+    ],
+    "country": "US",
+    "language": "es"
+  }
+}

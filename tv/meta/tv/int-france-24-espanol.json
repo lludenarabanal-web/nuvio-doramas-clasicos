@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-france-24-espanol",
+    "type": "tv",
+    "name": "France 24 Español",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/france-24-espanol.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/france-24-espanol.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/france-24-espanol.svg",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
+    "description": "Señal en vivo de France 24 Español. Noticias y actualidad internacional en español.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Noticias"
+    ],
+    "country": "FR",
+    "language": "es"
+  }
+}

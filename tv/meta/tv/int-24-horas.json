@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-24-horas",
+    "type": "tv",
+    "name": "24 Horas",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/24-horas.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/24-horas.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/24-horas.svg",
+    "logo": "https://i.ibb.co/21sXZ3GT/24h.png",
+    "description": "Señal en vivo de 24 Horas. Noticias y actualidad internacional en español.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Noticias"
+    ],
+    "country": "ES",
+    "language": "es"
+  }
+}

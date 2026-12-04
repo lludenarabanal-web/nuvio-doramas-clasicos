@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-cinecanal",
+    "type": "tv",
+    "name": "Cinecanal",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cinecanal.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cinecanal.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cinecanal.svg",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",
+    "description": "Señal en vivo de Cinecanal. Películas y cine en español las 24 horas.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Cine"
+    ],
+    "country": "US",
+    "language": "es"
+  }
+}

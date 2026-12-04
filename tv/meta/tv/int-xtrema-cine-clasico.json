@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-xtrema-cine-clasico",
+    "type": "tv",
+    "name": "Xtrema Cine Clásico",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/xtrema-cine-clasico.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/xtrema-cine-clasico.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/xtrema-cine-clasico.svg",
+    "logo": "https://i.imgur.com/j91M4Yf.png",
+    "description": "Señal en vivo de Xtrema Cine Clásico. Películas y cine en español las 24 horas.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Cine"
+    ],
+    "country": "AR",
+    "language": "es"
+  }
+}

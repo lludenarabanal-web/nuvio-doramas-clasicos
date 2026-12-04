@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-tlnovelas",
+    "type": "tv",
+    "name": "Tlnovelas",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tlnovelas.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tlnovelas.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tlnovelas.svg",
+    "logo": "https://i.imgur.com/Rvm38Mu.png",
+    "description": "Señal en vivo de Tlnovelas. Películas y cine en español las 24 horas.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Cine"
+    ],
+    "country": "MX",
+    "language": "es"
+  }
+}

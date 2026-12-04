@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-runtime-espanol",
+    "type": "tv",
+    "name": "Runtime Español",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/runtime-espanol.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/runtime-espanol.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/runtime-espanol.svg",
+    "logo": "https://i.imgur.com/OMQq19N.png",
+    "description": "Señal en vivo de Runtime Español. Películas y cine en español las 24 horas.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Cine"
+    ],
+    "country": "US",
+    "language": "es"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-euronews-espanol",
+    "type": "tv",
+    "name": "Euronews Español",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/euronews-espanol.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/euronews-espanol.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/euronews-espanol.svg",
+    "logo": "https://i.imgur.com/8t9mdg9.png",
+    "description": "Señal en vivo de Euronews Español. Noticias y actualidad internacional en español.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Noticias"
+    ],
+    "country": "FR",
+    "language": "es"
+  }
+}

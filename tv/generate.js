@@ -14,6 +14,10 @@ const CATALOGS = [
   { id: 'deportes', name: 'Deportes Perú' },
   { id: 'regional', name: 'TV Regional Perú' },
   { id: 'musica', name: 'Música y Cultura Perú' },
+  { id: 'cine-series', name: 'Cine y Series' },
+  { id: 'noticias-int', name: 'Noticias Internacionales' },
+  { id: 'documentales', name: 'Documentales' },
+  { id: 'entretenimiento', name: 'Entretenimiento y Kids' },
 ];
 
 const KIND_LABEL = {
@@ -25,6 +29,13 @@ const KIND_LABEL = {
   infantil: 'Infantil',
   religioso: 'Religioso',
   regional: 'Regional',
+  cine: 'Cine',
+  series: 'Series',
+  'noticias-int': 'Noticias',
+  documentales: 'Documentales',
+  entretenimiento: 'Entretenimiento',
+  anime: 'Anime',
+  kids: 'Kids',
 };
 
 const KIND_DESCRIPTION = {
@@ -36,6 +47,13 @@ const KIND_DESCRIPTION = {
   infantil: 'Programación infantil.',
   religioso: 'Programación religiosa.',
   regional: 'Señal regional peruana.',
+  cine: 'Películas y cine en español las 24 horas.',
+  series: 'Series y novelas en español.',
+  'noticias-int': 'Noticias y actualidad internacional en español.',
+  documentales: 'Documentales, historia, ciencia y naturaleza.',
+  entretenimiento: 'Entretenimiento, música, realities y programación familiar.',
+  anime: 'Anime subtitulado y doblado al español.',
+  kids: 'Programación infantil y familiar.',
 };
 
 const COLORS = {
@@ -47,6 +65,13 @@ const COLORS = {
   infantil: ['#20140b', '#5f3a1e'],
   religioso: ['#12122a', '#3a3a6f'],
   regional: ['#101820', '#2a3a4a'],
+  cine: ['#160b0b', '#5f1e1e'],
+  series: ['#0b121a', '#1e3a5f'],
+  'noticias-int': ['#0b161a', '#1e4a5f'],
+  documentales: ['#0b1a12', '#1e4a3a'],
+  entretenimiento: ['#1a120b', '#5f3a1e'],
+  anime: ['#1a0b1a', '#5f1e5f'],
+  kids: ['#1a1a0b', '#5f5f1e'],
 };
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
@@ -87,9 +112,12 @@ function wrapText(text, maxChars, maxLines = 3) {
   return kept;
 }
 
-function posterSvg(name, kind) {
+function posterSvg(name, kind, region) {
   const [from, to] = COLORS[kind] || COLORS.regional;
   const label = KIND_LABEL[kind] || 'General';
+  const isInt = region === 'int';
+  const header = isInt ? 'TV INTERNACIONAL' : 'TV PERÚ';
+  const footer = isInt ? 'LATAM' : 'PERÚ';
   const lines = wrapText(name, 18, 3);
   const fontSize = lines.length >= 3 ? 38 : lines.length === 2 ? 46 : 52;
   const lineHeight = Math.round(fontSize * 1.18);
@@ -111,16 +139,16 @@ function posterSvg(name, kind) {
   <rect x="40" y="34" width="108" height="32" rx="16" fill="#e11d48"/>
   <circle cx="60" cy="50" r="5" fill="#ffffff"/>
   <text x="76" y="56" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" letter-spacing="1">EN VIVO</text>
-  <text x="40" y="112" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#94a3b8" letter-spacing="3">TV PERÚ</text>
+  <text x="40" y="112" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#94a3b8" letter-spacing="3">${header}</text>
   <text font-family="Arial, Helvetica, sans-serif" font-size="${fontSize}" font-weight="800" fill="#ffffff">${tspans}</text>
   <rect x="40" y="300" width="76" height="4" rx="2" fill="#e11d48"/>
   <text x="40" y="330" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" fill="#cbd5e1">${xmlEscape(label)}</text>
-  <text x="600" y="330" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#e11d48" letter-spacing="2">PERÚ</text>
+  <text x="600" y="330" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#e11d48" letter-spacing="2">${footer}</text>
 </svg>
 `;
 }
 
-const logoSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="TV Perú en Vivo">
+const logoSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="TV en Vivo">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1220"/>
@@ -133,9 +161,9 @@ const logoSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360
   <rect x="40" y="34" width="108" height="32" rx="16" fill="#e11d48"/>
   <circle cx="60" cy="50" r="5" fill="#ffffff"/>
   <text x="76" y="56" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" letter-spacing="1">EN VIVO</text>
-  <text x="40" y="190" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="800" fill="#ffffff">TV PERÚ</text>
-  <text x="40" y="242" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#e11d48" letter-spacing="4">EN VIVO</text>
-  <text x="40" y="292" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="500" fill="#94a3b8">Canales peruanos en español</text>
+  <text x="40" y="190" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="800" fill="#ffffff">TV EN VIVO</text>
+  <text x="40" y="242" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#e11d48" letter-spacing="4">PERÚ + INTERNACIONAL</text>
+  <text x="40" y="292" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="500" fill="#94a3b8">Canales en español, HTTP directo</text>
   <rect x="40" y="312" width="76" height="4" rx="2" fill="#e11d48"/>
 </svg>
 `;
@@ -158,7 +186,7 @@ function metaPreview(channel) {
     runtime: 'En vivo',
     status: 'En vivo',
     genres: ['En vivo', kind],
-    country: 'PE',
+    country: channel.country || 'PE',
     language: 'es',
   };
 }
@@ -213,9 +241,9 @@ cleanGenerated(path.join(ROOT, 'posters'), '.svg');
 
 const manifest = {
   id: 'org.lludenarabanal.tvperu',
-  version: '1.0.0',
-  name: 'TV Perú en Vivo',
-  description: 'Canales peruanos en vivo en español: TV nacional, noticias, deportes, música y señales regionales. HTTP directo, sin P2P.',
+  version: '1.1.0',
+  name: 'TV en Vivo',
+  description: 'TV peruana primero y canales internacionales en español: cine, series, noticias, documentales y entretenimiento. HTTP directo, sin P2P.',
   logo: `${BASE}/assets/logo.svg`,
   types: ['tv'],
   resources: ['catalog', 'meta', 'stream'],
@@ -236,7 +264,7 @@ for (const catalog of CATALOGS) {
 for (const channel of channels) {
   writeJson(path.join(ROOT, 'meta', 'tv', `${channel.id}.json`), metaDetails(channel));
   writeJson(path.join(ROOT, 'stream', 'tv', `${channel.id}.json`), streamResponse(channel));
-  fs.writeFileSync(path.join(ROOT, 'posters', `${channel.slug}.svg`), posterSvg(channel.name, channel.kind));
+  fs.writeFileSync(path.join(ROOT, 'posters', `${channel.slug}.svg`), posterSvg(channel.name, channel.kind, channel.region));
 }
 
 console.log(`manifest y ${channels.length} canales generados en ${ROOT}`);

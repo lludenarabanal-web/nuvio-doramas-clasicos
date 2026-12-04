@@ -1,0 +1,444 @@
+{
+  "metas": [
+    {
+      "id": "int-runtime-espanol",
+      "type": "tv",
+      "name": "Runtime Español",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/runtime-espanol.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/runtime-espanol.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/runtime-espanol.svg",
+      "logo": "https://i.imgur.com/OMQq19N.png",
+      "description": "Señal en vivo de Runtime Español. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-cinecanal",
+      "type": "tv",
+      "name": "Cinecanal",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cinecanal.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cinecanal.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cinecanal.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",
+      "description": "Señal en vivo de Cinecanal. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-tnt-latinoamerica",
+      "type": "tv",
+      "name": "TNT Latinoamérica",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tnt-latinoamerica.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tnt-latinoamerica.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tnt-latinoamerica.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
+      "description": "Señal en vivo de TNT Latinoamérica. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-warner-channel",
+      "type": "tv",
+      "name": "Warner Channel",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/warner-channel.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/warner-channel.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/warner-channel.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png",
+      "description": "Señal en vivo de Warner Channel. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-star-channel",
+      "type": "tv",
+      "name": "Star Channel",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/star-channel.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/star-channel.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/star-channel.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",
+      "description": "Señal en vivo de Star Channel. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-sony-movies",
+      "type": "tv",
+      "name": "Sony Movies",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/sony-movies.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/sony-movies.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/sony-movies.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
+      "description": "Señal en vivo de Sony Movies. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-studio-universal",
+      "type": "tv",
+      "name": "Studio Universal",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/studio-universal.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/studio-universal.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/studio-universal.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png",
+      "description": "Señal en vivo de Studio Universal. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-universal-tv",
+      "type": "tv",
+      "name": "Universal TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/universal-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/universal-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/universal-tv.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png",
+      "description": "Señal en vivo de Universal TV. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-cinemax",
+      "type": "tv",
+      "name": "Cinemax",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cinemax.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cinemax.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cinemax.svg",
+      "logo": "https://i.imgur.com/cZWoJWD.png",
+      "description": "Señal en vivo de Cinemax. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-space",
+      "type": "tv",
+      "name": "Space",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/space.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/space.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/space.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",
+      "description": "Señal en vivo de Space. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "AR",
+      "language": "es"
+    },
+    {
+      "id": "int-xtrema-cine-clasico",
+      "type": "tv",
+      "name": "Xtrema Cine Clásico",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/xtrema-cine-clasico.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/xtrema-cine-clasico.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/xtrema-cine-clasico.svg",
+      "logo": "https://i.imgur.com/j91M4Yf.png",
+      "description": "Señal en vivo de Xtrema Cine Clásico. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "AR",
+      "language": "es"
+    },
+    {
+      "id": "int-cine-latino",
+      "type": "tv",
+      "name": "Cine Latino",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cine-latino.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cine-latino.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cine-latino.svg",
+      "logo": "https://i.imgur.com/2V0R0xT.png",
+      "description": "Señal en vivo de Cine Latino. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "MX",
+      "language": "es"
+    },
+    {
+      "id": "int-maxcine",
+      "type": "tv",
+      "name": "Maxcine",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/maxcine.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/maxcine.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/maxcine.svg",
+      "logo": "https://gia.tv/streams/pptv/208138.png",
+      "description": "Señal en vivo de Maxcine. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-maxcine-comedy",
+      "type": "tv",
+      "name": "Maxcine Comedy",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/maxcine-comedy.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/maxcine-comedy.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/maxcine-comedy.svg",
+      "logo": "https://gia.tv/streams/pptv/208730.png",
+      "description": "Señal en vivo de Maxcine Comedy. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-maxcine-family",
+      "type": "tv",
+      "name": "Maxcine Family",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/maxcine-family.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/maxcine-family.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/maxcine-family.svg",
+      "logo": "https://gia.tv/streams/pptv/208817.png",
+      "description": "Señal en vivo de Maxcine Family. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-mega-cine-tv",
+      "type": "tv",
+      "name": "Mega Cine TV",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/mega-cine-tv.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/mega-cine-tv.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/mega-cine-tv.svg",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2893-294x165-FFFFFF.jpg",
+      "description": "Señal en vivo de Mega Cine TV. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "DO",
+      "language": "es"
+    },
+    {
+      "id": "int-claro-cinema",
+      "type": "tv",
+      "name": "Claro Cinema",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/claro-cinema.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/claro-cinema.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/claro-cinema.svg",
+      "logo": "https://i.imgur.com/SOLGQxQ.jpg",
+      "description": "Señal en vivo de Claro Cinema. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "MX",
+      "language": "es"
+    },
+    {
+      "id": "int-tlnovelas",
+      "type": "tv",
+      "name": "Tlnovelas",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tlnovelas.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tlnovelas.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tlnovelas.svg",
+      "logo": "https://i.imgur.com/Rvm38Mu.png",
+      "description": "Señal en vivo de Tlnovelas. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "MX",
+      "language": "es"
+    },
+    {
+      "id": "int-tve-star",
+      "type": "tv",
+      "name": "TVE Star",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tve-star.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tve-star.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tve-star.svg",
+      "logo": "https://i.ibb.co/j98NY8Mr/starcolor.png",
+      "description": "Señal en vivo de TVE Star. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "ES",
+      "language": "es"
+    },
+    {
+      "id": "int-mega-ficcion",
+      "type": "tv",
+      "name": "Mega Ficción",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/mega-ficcion.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/mega-ficcion.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/mega-ficcion.svg",
+      "logo": "https://i.imgur.com/aQdhJie.png",
+      "description": "Señal en vivo de Mega Ficción. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "CL",
+      "language": "es"
+    },
+    {
+      "id": "int-rcn-novelas",
+      "type": "tv",
+      "name": "RCN Novelas",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rcn-novelas.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rcn-novelas.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/rcn-novelas.svg",
+      "logo": "https://i.imgur.com/9wxdWNQ.png",
+      "description": "Señal en vivo de RCN Novelas. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "CO",
+      "language": "es"
+    },
+    {
+      "id": "int-amc-series",
+      "type": "tv",
+      "name": "AMC Series",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/amc-series.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/amc-series.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/amc-series.svg",
+      "logo": "https://amc-series.s3.amazonaws.com/menu/hbfen1Gom0_k1cyqi7rw4-amc-series-train-w.png",
+      "description": "Señal en vivo de AMC Series. Películas y cine en español las 24 horas.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Cine"
+      ],
+      "country": "US",
+      "language": "es"
+    }
+  ]
+}

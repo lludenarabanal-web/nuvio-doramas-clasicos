@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-disney-channel",
+    "type": "tv",
+    "name": "Disney Channel",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/disney-channel.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/disney-channel.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/disney-channel.svg",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+    "description": "Señal en vivo de Disney Channel. Entretenimiento, música, realities y programación familiar.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Entretenimiento"
+    ],
+    "country": "AR",
+    "language": "es"
+  }
+}

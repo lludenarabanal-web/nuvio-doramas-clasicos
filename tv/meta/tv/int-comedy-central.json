@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-comedy-central",
+    "type": "tv",
+    "name": "Comedy Central",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/comedy-central.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/comedy-central.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/comedy-central.svg",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
+    "description": "Señal en vivo de Comedy Central. Entretenimiento, música, realities y programación familiar.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Entretenimiento"
+    ],
+    "country": "US",
+    "language": "es"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-caracol-internacional",
+    "type": "tv",
+    "name": "Caracol Internacional",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/caracol-internacional.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/caracol-internacional.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/caracol-internacional.svg",
+    "logo": "https://i.imgur.com/h7LWbt5.png",
+    "description": "Señal en vivo de Caracol Internacional. Entretenimiento, música, realities y programación familiar.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Entretenimiento"
+    ],
+    "country": "CO",
+    "language": "es"
+  }
+}

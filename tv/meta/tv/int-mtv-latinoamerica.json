@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-mtv-latinoamerica",
+    "type": "tv",
+    "name": "MTV Latinoamérica",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/mtv-latinoamerica.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/mtv-latinoamerica.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/mtv-latinoamerica.svg",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
+    "description": "Señal en vivo de MTV Latinoamérica. Entretenimiento, música, realities y programación familiar.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Entretenimiento"
+    ],
+    "country": "US",
+    "language": "es"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "int-discovery-channel",
+      "type": "tv",
+      "name": "Discovery Channel",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/discovery-channel.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/discovery-channel.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/discovery-channel.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+      "description": "Señal en vivo de Discovery Channel. Documentales, historia, ciencia y naturaleza.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Documentales"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-discovery-science",
+      "type": "tv",
+      "name": "Discovery Science",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/discovery-science.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/discovery-science.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/discovery-science.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png",
+      "description": "Señal en vivo de Discovery Science. Documentales, historia, ciencia y naturaleza.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Documentales"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-discovery-world",
+      "type": "tv",
+      "name": "Discovery World",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/discovery-world.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/discovery-world.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/discovery-world.svg",
+      "logo": "https://i.imgur.com/yNFmUkE.png",
+      "description": "Señal en vivo de Discovery World. Documentales, historia, ciencia y naturaleza.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Documentales"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-history",
+      "type": "tv",
+      "name": "History",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/history.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/history.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/history.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
+      "description": "Señal en vivo de History. Documentales, historia, ciencia y naturaleza.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Documentales"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-history-2",
+      "type": "tv",
+      "name": "History 2",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/history-2.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/history-2.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/history-2.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png",
+      "description": "Señal en vivo de History 2. Documentales, historia, ciencia y naturaleza.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Documentales"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-historia",
+      "type": "tv",
+      "name": "Historia",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/historia.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/historia.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/historia.svg",
+      "logo": "https://i.imgur.com/VUy8xIG.png",
+      "description": "Señal en vivo de Historia. Documentales, historia, ciencia y naturaleza.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Documentales"
+      ],
+      "country": "ES",
+      "language": "es"
+    },
+    {
+      "id": "int-national-geographic",
+      "type": "tv",
+      "name": "National Geographic",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/national-geographic.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/national-geographic.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/national-geographic.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+      "description": "Señal en vivo de National Geographic. Documentales, historia, ciencia y naturaleza.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Documentales"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-investigation-discovery",
+      "type": "tv",
+      "name": "Investigation Discovery",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/investigation-discovery.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/investigation-discovery.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/investigation-discovery.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+      "description": "Señal en vivo de Investigation Discovery. Documentales, historia, ciencia y naturaleza.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Documentales"
+      ],
+      "country": "US",
+      "language": "es"
+    }
+  ]
+}

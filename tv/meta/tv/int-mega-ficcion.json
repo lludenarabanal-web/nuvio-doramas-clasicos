@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-mega-ficcion",
+    "type": "tv",
+    "name": "Mega Ficción",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/mega-ficcion.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/mega-ficcion.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/mega-ficcion.svg",
+    "logo": "https://i.imgur.com/aQdhJie.png",
+    "description": "Señal en vivo de Mega Ficción. Películas y cine en español las 24 horas.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Cine"
+    ],
+    "country": "CL",
+    "language": "es"
+  }
+}

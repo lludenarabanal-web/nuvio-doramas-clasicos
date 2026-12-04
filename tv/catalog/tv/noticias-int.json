@@ -1,0 +1,184 @@
+{
+  "metas": [
+    {
+      "id": "int-cnn-en-espanol",
+      "type": "tv",
+      "name": "CNN en Español",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cnn-en-espanol.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cnn-en-espanol.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cnn-en-espanol.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png",
+      "description": "Señal en vivo de CNN en Español. Noticias y actualidad internacional en español.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Noticias"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-cnn-international-latinoamerica",
+      "type": "tv",
+      "name": "CNN International Latinoamérica",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cnn-international-latinoamerica.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cnn-international-latinoamerica.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/cnn-international-latinoamerica.svg",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png",
+      "description": "Señal en vivo de CNN International Latinoamérica. Noticias y actualidad internacional en español.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Noticias"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-dw-espanol",
+      "type": "tv",
+      "name": "DW Español",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/dw-espanol.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/dw-espanol.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/dw-espanol.svg",
+      "logo": "https://i.imgur.com/8MRNFb9.png",
+      "description": "Señal en vivo de DW Español. Noticias y actualidad internacional en español.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Noticias"
+      ],
+      "country": "DE",
+      "language": "es"
+    },
+    {
+      "id": "int-france-24-espanol",
+      "type": "tv",
+      "name": "France 24 Español",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/france-24-espanol.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/france-24-espanol.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/france-24-espanol.svg",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
+      "description": "Señal en vivo de France 24 Español. Noticias y actualidad internacional en español.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Noticias"
+      ],
+      "country": "FR",
+      "language": "es"
+    },
+    {
+      "id": "int-euronews-espanol",
+      "type": "tv",
+      "name": "Euronews Español",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/euronews-espanol.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/euronews-espanol.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/euronews-espanol.svg",
+      "logo": "https://i.imgur.com/8t9mdg9.png",
+      "description": "Señal en vivo de Euronews Español. Noticias y actualidad internacional en español.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Noticias"
+      ],
+      "country": "FR",
+      "language": "es"
+    },
+    {
+      "id": "int-ntn24",
+      "type": "tv",
+      "name": "NTN24",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/ntn24.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/ntn24.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/ntn24.svg",
+      "logo": "https://i.imgur.com/UoKmSAP.png",
+      "description": "Señal en vivo de NTN24. Noticias y actualidad internacional en español.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Noticias"
+      ],
+      "country": "CO",
+      "language": "es"
+    },
+    {
+      "id": "int-meganoticias-ahora",
+      "type": "tv",
+      "name": "Meganoticias Ahora",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/meganoticias-ahora.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/meganoticias-ahora.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/meganoticias-ahora.svg",
+      "logo": "https://i.imgur.com/JCVEqTc.png",
+      "description": "Señal en vivo de Meganoticias Ahora. Noticias y actualidad internacional en español.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Noticias"
+      ],
+      "country": "CL",
+      "language": "es"
+    },
+    {
+      "id": "int-24-horas",
+      "type": "tv",
+      "name": "24 Horas",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/24-horas.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/24-horas.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/24-horas.svg",
+      "logo": "https://i.ibb.co/21sXZ3GT/24h.png",
+      "description": "Señal en vivo de 24 Horas. Noticias y actualidad internacional en español.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Noticias"
+      ],
+      "country": "ES",
+      "language": "es"
+    },
+    {
+      "id": "int-canal-sur-noticias",
+      "type": "tv",
+      "name": "Canal Sur Noticias",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-sur-noticias.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-sur-noticias.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-sur-noticias.svg",
+      "logo": "https://i.imgur.com/A3JscwS.png",
+      "description": "Señal en vivo de Canal Sur Noticias. Noticias y actualidad internacional en español.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Noticias"
+      ],
+      "country": "ES",
+      "language": "es"
+    }
+  ]
+}

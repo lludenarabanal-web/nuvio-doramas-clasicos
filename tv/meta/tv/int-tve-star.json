@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-tve-star",
+    "type": "tv",
+    "name": "TVE Star",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tve-star.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tve-star.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/tve-star.svg",
+    "logo": "https://i.ibb.co/j98NY8Mr/starcolor.png",
+    "description": "Señal en vivo de TVE Star. Películas y cine en español las 24 horas.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Cine"
+    ],
+    "country": "ES",
+    "language": "es"
+  }
+}

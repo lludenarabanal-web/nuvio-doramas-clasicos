@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-max-anime",
+    "type": "tv",
+    "name": "MAX Anime",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/max-anime.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/max-anime.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/max-anime.svg",
+    "logo": "https://i.imgur.com/Oj3hEBh.jpg",
+    "description": "Señal en vivo de MAX Anime. Entretenimiento, música, realities y programación familiar.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Entretenimiento"
+    ],
+    "country": "VE",
+    "language": "es"
+  }
+}

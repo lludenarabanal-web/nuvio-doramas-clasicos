@@ -1,8 +1,8 @@
 {
   "id": "org.lludenarabanal.tvperu",
-  "version": "1.0.0",
-  "name": "TV Perú en Vivo",
-  "description": "Canales peruanos en vivo en español: TV nacional, noticias, deportes, música y señales regionales. HTTP directo, sin P2P.",
+  "version": "1.1.0",
+  "name": "TV en Vivo",
+  "description": "TV peruana primero y canales internacionales en español: cine, series, noticias, documentales y entretenimiento. HTTP directo, sin P2P.",
   "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/assets/logo.svg",
   "types": [
     "tv"
@@ -37,6 +37,26 @@
       "type": "tv",
       "id": "musica",
       "name": "Música y Cultura Perú"
+    },
+    {
+      "type": "tv",
+      "id": "cine-series",
+      "name": "Cine y Series"
+    },
+    {
+      "type": "tv",
+      "id": "noticias-int",
+      "name": "Noticias Internacionales"
+    },
+    {
+      "type": "tv",
+      "id": "documentales",
+      "name": "Documentales"
+    },
+    {
+      "type": "tv",
+      "id": "entretenimiento",
+      "name": "Entretenimiento y Kids"
     }
   ],
   "behaviorHints": {

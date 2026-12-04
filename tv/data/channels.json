@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04T01:02:53.233Z",
   "source": "iptv-org/iptv — pe.m3u (canales verificados)",
   "baseUrl": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv",
   "channels": [
@@ -1468,6 +1468,790 @@
       ],
       "priority": 1600,
       "sourceId": "ZeleveTV.pe@SD"
+    },
+    {
+      "id": "int-runtime-espanol",
+      "slug": "runtime-espanol",
+      "name": "Runtime Español",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://i.imgur.com/OMQq19N.png",
+      "url": "https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1110,
+      "sourceId": "RuntimeEspanol.us@SD",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-cinecanal",
+      "slug": "cinecanal",
+      "name": "Cinecanal",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",
+      "url": "http://15.204.246.24:8080/CinecanalHD/index.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1112,
+      "sourceId": "Cinecanal.us@Panregional",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-tnt-latinoamerica",
+      "slug": "tnt-latinoamerica",
+      "name": "TNT Latinoamérica",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
+      "url": "http://45.171.64.30:6060/play/a03i/index.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1113,
+      "sourceId": "TNTLatinAmerica.us@Center",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-warner-channel",
+      "slug": "warner-channel",
+      "name": "Warner Channel",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png",
+      "url": "https://cdnbarinas.tvzamora.com/warner/index.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1114,
+      "sourceId": "WarnerChannel.us@Panregional",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-star-channel",
+      "slug": "star-channel",
+      "name": "Star Channel",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",
+      "url": "http://15.204.246.24:8080/STARCHANNELHD/index.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1115,
+      "sourceId": "StarChannelLatinAmerica.us@Panregional",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-sony-movies",
+      "slug": "sony-movies",
+      "name": "Sony Movies",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
+      "url": "http://15.204.246.24:8080/SonyMoviesHD/index.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1116,
+      "sourceId": "SonyMoviesLatinAmerica.us@SD",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-studio-universal",
+      "slug": "studio-universal",
+      "name": "Studio Universal",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png",
+      "url": "http://15.204.246.24:8080/StudioUniversalHD/index.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1117,
+      "sourceId": "StudioUniversalLatinAmerica.us@Panregional",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-universal-tv",
+      "slug": "universal-tv",
+      "name": "Universal TV",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png",
+      "url": "http://15.204.246.24:8080/UniversalHD/index.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1118,
+      "sourceId": "UniversalTVLatinAmerica.us@Panregional",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-cinemax",
+      "slug": "cinemax",
+      "name": "Cinemax",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://i.imgur.com/cZWoJWD.png",
+      "url": "https://streaming.onnethn.com/CINEMAX/playlist.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1119,
+      "sourceId": "CinemaxLatinAmerica.us@SD",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-space",
+      "slug": "space",
+      "name": "Space",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",
+      "url": "http://45.171.64.30:6060/play/a04n/index.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1122,
+      "sourceId": "Space.ar@Panregional",
+      "region": "int",
+      "country": "AR"
+    },
+    {
+      "id": "int-xtrema-cine-clasico",
+      "slug": "xtrema-cine-clasico",
+      "name": "Xtrema Cine Clásico",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://i.imgur.com/j91M4Yf.png",
+      "url": "https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1123,
+      "sourceId": "XtremaCineClasico.ar@SD",
+      "region": "int",
+      "country": "AR"
+    },
+    {
+      "id": "int-cine-latino",
+      "slug": "cine-latino",
+      "name": "Cine Latino",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://i.imgur.com/2V0R0xT.png",
+      "url": "http://168.196.127.137:6001/play/a08o/index.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1124,
+      "sourceId": "CineLatino.mx@SD",
+      "region": "int",
+      "country": "MX"
+    },
+    {
+      "id": "int-maxcine",
+      "slug": "maxcine",
+      "name": "Maxcine",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://gia.tv/streams/pptv/208138.png",
+      "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208138/playlist.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1127,
+      "sourceId": "Maxcine.us@HD",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-maxcine-comedy",
+      "slug": "maxcine-comedy",
+      "name": "Maxcine Comedy",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://gia.tv/streams/pptv/208730.png",
+      "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1128,
+      "sourceId": "MaxcineComedy.us@HD",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-maxcine-family",
+      "slug": "maxcine-family",
+      "name": "Maxcine Family",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://gia.tv/streams/pptv/208817.png",
+      "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1129,
+      "sourceId": "MaxcineFamily.us@HD",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-mega-cine-tv",
+      "slug": "mega-cine-tv",
+      "name": "Mega Cine TV",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2893-294x165-FFFFFF.jpg",
+      "url": "https://cnn.hostlagarto.com/megacinetv/playlist.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1130,
+      "sourceId": "MegaCineTV.do@HD",
+      "region": "int",
+      "country": "DO"
+    },
+    {
+      "id": "int-claro-cinema",
+      "slug": "claro-cinema",
+      "name": "Claro Cinema",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://i.imgur.com/SOLGQxQ.jpg",
+      "url": "http://45.171.64.30:6060/play/a039/index.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1132,
+      "sourceId": "ClaroCinema.mx@SD",
+      "region": "int",
+      "country": "MX"
+    },
+    {
+      "id": "int-tlnovelas",
+      "slug": "tlnovelas",
+      "name": "Tlnovelas",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://i.imgur.com/Rvm38Mu.png",
+      "url": "http://138.121.15.230:9002/TELENOVELAS/index.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1211,
+      "sourceId": "TlnovelasLatinAmerica.mx@SD",
+      "region": "int",
+      "country": "MX"
+    },
+    {
+      "id": "int-tve-star",
+      "slug": "tve-star",
+      "name": "TVE Star",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://i.ibb.co/j98NY8Mr/starcolor.png",
+      "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1213,
+      "sourceId": "TVEStar.es@SD",
+      "region": "int",
+      "country": "ES"
+    },
+    {
+      "id": "int-mega-ficcion",
+      "slug": "mega-ficcion",
+      "name": "Mega Ficción",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://i.imgur.com/aQdhJie.png",
+      "url": "http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1214,
+      "sourceId": "MegaFiccion.cl@SD",
+      "region": "int",
+      "country": "CL"
+    },
+    {
+      "id": "int-rcn-novelas",
+      "slug": "rcn-novelas",
+      "name": "RCN Novelas",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://i.imgur.com/9wxdWNQ.png",
+      "url": "https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1215,
+      "sourceId": "RCNNovelas.co@SD",
+      "region": "int",
+      "country": "CO"
+    },
+    {
+      "id": "int-amc-series",
+      "slug": "amc-series",
+      "name": "AMC Series",
+      "kind": "cine",
+      "quality": "HD",
+      "logo": "https://amc-series.s3.amazonaws.com/menu/hbfen1Gom0_k1cyqi7rw4-amc-series-train-w.png",
+      "url": "http://45.171.64.30:6060/play/a005/index.m3u8",
+      "categories": [
+        "cine-series"
+      ],
+      "priority": 1216,
+      "sourceId": "AMCSeriesLatinAmerica.us@Panregional",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-cnn-en-espanol",
+      "slug": "cnn-en-espanol",
+      "name": "CNN en Español",
+      "kind": "noticias-int",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png",
+      "url": "https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8",
+      "categories": [
+        "noticias-int"
+      ],
+      "priority": 1300,
+      "sourceId": "CNNenEspanol.us@SD",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-cnn-international-latinoamerica",
+      "slug": "cnn-international-latinoamerica",
+      "name": "CNN International Latinoamérica",
+      "kind": "noticias-int",
+      "quality": "HD",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png",
+      "url": "http://168.228.44.241:9997/play/a073/index.m3u8",
+      "categories": [
+        "noticias-int"
+      ],
+      "priority": 1301,
+      "sourceId": "CNNInternational.us@LatinAmerica",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-dw-espanol",
+      "slug": "dw-espanol",
+      "name": "DW Español",
+      "kind": "noticias-int",
+      "quality": "HD",
+      "logo": "https://i.imgur.com/8MRNFb9.png",
+      "url": "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8",
+      "categories": [
+        "noticias-int"
+      ],
+      "priority": 1302,
+      "sourceId": "DW.de@Espanol",
+      "region": "int",
+      "country": "DE"
+    },
+    {
+      "id": "int-france-24-espanol",
+      "slug": "france-24-espanol",
+      "name": "France 24 Español",
+      "kind": "noticias-int",
+      "quality": "HD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
+      "url": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8",
+      "categories": [
+        "noticias-int"
+      ],
+      "priority": 1303,
+      "sourceId": "France24.fr@Spanish",
+      "region": "int",
+      "country": "FR"
+    },
+    {
+      "id": "int-euronews-espanol",
+      "slug": "euronews-espanol",
+      "name": "Euronews Español",
+      "kind": "noticias-int",
+      "quality": "HD",
+      "logo": "https://i.imgur.com/8t9mdg9.png",
+      "url": "https://iptv.bitred.cl/euronews/index.m3u8",
+      "categories": [
+        "noticias-int"
+      ],
+      "priority": 1304,
+      "sourceId": "EuronewsSpanish.fr@SD",
+      "region": "int",
+      "country": "FR"
+    },
+    {
+      "id": "int-ntn24",
+      "slug": "ntn24",
+      "name": "NTN24",
+      "kind": "noticias-int",
+      "quality": "HD",
+      "logo": "https://i.imgur.com/UoKmSAP.png",
+      "url": "https://stream1.bitred.cl/ntn24/index.m3u8",
+      "categories": [
+        "noticias-int"
+      ],
+      "priority": 1305,
+      "sourceId": "NTN24.co@SD",
+      "region": "int",
+      "country": "CO"
+    },
+    {
+      "id": "int-meganoticias-ahora",
+      "slug": "meganoticias-ahora",
+      "name": "Meganoticias Ahora",
+      "kind": "noticias-int",
+      "quality": "HD",
+      "logo": "https://i.imgur.com/JCVEqTc.png",
+      "url": "http://15.204.196.147:22880/MEGANOTICIA-MEGAMEDIA-EE.UU-PROVEEDOR/video.m3u8",
+      "categories": [
+        "noticias-int"
+      ],
+      "priority": 1309,
+      "sourceId": "MeganoticiasAhora.cl@SD",
+      "region": "int",
+      "country": "CL"
+    },
+    {
+      "id": "int-24-horas",
+      "slug": "24-horas",
+      "name": "24 Horas",
+      "kind": "noticias-int",
+      "quality": "HD",
+      "logo": "https://i.ibb.co/21sXZ3GT/24h.png",
+      "url": "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8",
+      "categories": [
+        "noticias-int"
+      ],
+      "priority": 1310,
+      "sourceId": "24Horas.es@SD",
+      "region": "int",
+      "country": "ES"
+    },
+    {
+      "id": "int-canal-sur-noticias",
+      "slug": "canal-sur-noticias",
+      "name": "Canal Sur Noticias",
+      "kind": "noticias-int",
+      "quality": "HD",
+      "logo": "https://i.imgur.com/A3JscwS.png",
+      "url": "https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8",
+      "categories": [
+        "noticias-int"
+      ],
+      "priority": 1311,
+      "sourceId": "CanalSurNoticias.es@SD",
+      "region": "int",
+      "country": "ES"
+    },
+    {
+      "id": "int-discovery-channel",
+      "slug": "discovery-channel",
+      "name": "Discovery Channel",
+      "kind": "documentales",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+      "url": "http://45.171.64.30:6060/play/a032/index.m3u8",
+      "categories": [
+        "documentales"
+      ],
+      "priority": 1403,
+      "sourceId": "DiscoveryChannelLatinAmerica.us@Panregional",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-discovery-science",
+      "slug": "discovery-science",
+      "name": "Discovery Science",
+      "kind": "documentales",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png",
+      "url": "https://cdnbarinas.tvzamora.com/dscience/index.m3u8",
+      "categories": [
+        "documentales"
+      ],
+      "priority": 1404,
+      "sourceId": "DiscoveryScienceLatinAmerica.us@SD",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-discovery-world",
+      "slug": "discovery-world",
+      "name": "Discovery World",
+      "kind": "documentales",
+      "quality": "HD",
+      "logo": "https://i.imgur.com/yNFmUkE.png",
+      "url": "http://168.196.127.137:6001/play/a097/index.m3u8",
+      "categories": [
+        "documentales"
+      ],
+      "priority": 1405,
+      "sourceId": "DiscoveryWorld.us@LatinAmerica",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-history",
+      "slug": "history",
+      "name": "History",
+      "kind": "documentales",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
+      "url": "http://15.204.246.24:8080/HistoryHD/index.m3u8",
+      "categories": [
+        "documentales"
+      ],
+      "priority": 1406,
+      "sourceId": "HistoryLatinAmerica.us@Panregional",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-history-2",
+      "slug": "history-2",
+      "name": "History 2",
+      "kind": "documentales",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png",
+      "url": "http://138.121.15.230:9002/HISTORY-2/index.m3u8",
+      "categories": [
+        "documentales"
+      ],
+      "priority": 1407,
+      "sourceId": "History2LatinAmerica.us@Panregional",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-historia",
+      "slug": "historia",
+      "name": "Historia",
+      "kind": "documentales",
+      "quality": "HD",
+      "logo": "https://i.imgur.com/VUy8xIG.png",
+      "url": "https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8",
+      "categories": [
+        "documentales"
+      ],
+      "priority": 1408,
+      "sourceId": "Historia.es@SD",
+      "region": "int",
+      "country": "ES"
+    },
+    {
+      "id": "int-national-geographic",
+      "slug": "national-geographic",
+      "name": "National Geographic",
+      "kind": "documentales",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+      "url": "http://15.204.246.24:8080/NatGeoHD/index.m3u8",
+      "categories": [
+        "documentales"
+      ],
+      "priority": 1411,
+      "sourceId": "NationalGeographicLatinAmerica.us@Panregional",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-investigation-discovery",
+      "slug": "investigation-discovery",
+      "name": "Investigation Discovery",
+      "kind": "documentales",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8",
+      "categories": [
+        "documentales"
+      ],
+      "priority": 1412,
+      "sourceId": "InvestigationDiscoveryLatinAmerica.us@South",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-mtv-latinoamerica",
+      "slug": "mtv-latinoamerica",
+      "name": "MTV Latinoamérica",
+      "kind": "entretenimiento",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
+      "url": "http://15.204.246.24:8080/MTVHD/index.m3u8",
+      "categories": [
+        "entretenimiento"
+      ],
+      "priority": 1500,
+      "sourceId": "MTVLatinAmerica.us@Panregional",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-comedy-central",
+      "slug": "comedy-central",
+      "name": "Comedy Central",
+      "kind": "entretenimiento",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
+      "url": "http://190.93.224.42/COMEDY-CENTRAL/index.m3u8",
+      "categories": [
+        "entretenimiento"
+      ],
+      "priority": 1501,
+      "sourceId": "ComedyCentralLatinAmerica.us@Panregional",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-fx",
+      "slug": "fx",
+      "name": "FX",
+      "kind": "entretenimiento",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
+      "url": "http://15.204.246.24:8080/FXHD/index.m3u8",
+      "categories": [
+        "entretenimiento"
+      ],
+      "priority": 1502,
+      "sourceId": "FXLatinAmerica.us@Panregional",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-univision",
+      "slug": "univision",
+      "name": "Univision",
+      "kind": "entretenimiento",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",
+      "url": "http://138.121.15.230:9002/UNIVISION/index.m3u8",
+      "categories": [
+        "entretenimiento"
+      ],
+      "priority": 1504,
+      "sourceId": "UnivisionLatinAmerica.mx@Panregional",
+      "region": "int",
+      "country": "MX"
+    },
+    {
+      "id": "int-caracol-internacional",
+      "slug": "caracol-internacional",
+      "name": "Caracol Internacional",
+      "kind": "entretenimiento",
+      "quality": "HD",
+      "logo": "https://i.imgur.com/h7LWbt5.png",
+      "url": "http://45.5.117.57:8200/play/a0e9/index.m3u8",
+      "categories": [
+        "entretenimiento"
+      ],
+      "priority": 1505,
+      "sourceId": "CaracolInternacional.co@SD",
+      "region": "int",
+      "country": "CO"
+    },
+    {
+      "id": "int-antena-3-internacional",
+      "slug": "antena-3-internacional",
+      "name": "Antena 3 Internacional",
+      "kind": "entretenimiento",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/8/83/Antena3Internacional2025.png",
+      "url": "http://138.59.177.78:9999/play/a08q/index.m3u8",
+      "categories": [
+        "entretenimiento"
+      ],
+      "priority": 1507,
+      "sourceId": "Antena3Internacional.es@SD",
+      "region": "int",
+      "country": "ES"
+    },
+    {
+      "id": "int-el-trece-internacional",
+      "slug": "el-trece-internacional",
+      "name": "El Trece Internacional",
+      "kind": "entretenimiento",
+      "quality": "HD",
+      "logo": "https://i.imgur.com/Vo6prbh.png",
+      "url": "https://cdnbarinas.tvzamora.com/eltrece/index.m3u8",
+      "categories": [
+        "entretenimiento"
+      ],
+      "priority": 1509,
+      "sourceId": "ElTreceInternacionalLatinAmerica.ar@SD",
+      "region": "int",
+      "country": "AR"
+    },
+    {
+      "id": "int-disney-channel",
+      "slug": "disney-channel",
+      "name": "Disney Channel",
+      "kind": "entretenimiento",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "url": "http://15.204.246.24:8080/DisneyHD/index.m3u8",
+      "categories": [
+        "entretenimiento"
+      ],
+      "priority": 1521,
+      "sourceId": "DisneyChannelLatinAmerica.ar@Panregional",
+      "region": "int",
+      "country": "AR"
+    },
+    {
+      "id": "int-discovery-kids",
+      "slug": "discovery-kids",
+      "name": "Discovery Kids",
+      "kind": "entretenimiento",
+      "quality": "HD",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
+      "url": "http://181.224.200.5:2277/play/a00o/index.m3u8",
+      "categories": [
+        "entretenimiento"
+      ],
+      "priority": 1524,
+      "sourceId": "DiscoveryKidsLatinAmerica.us@Panregional",
+      "region": "int",
+      "country": "US"
+    },
+    {
+      "id": "int-max-anime",
+      "slug": "max-anime",
+      "name": "MAX Anime",
+      "kind": "entretenimiento",
+      "quality": "HD",
+      "logo": "https://i.imgur.com/Oj3hEBh.jpg",
+      "url": "https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8",
+      "categories": [
+        "entretenimiento"
+      ],
+      "priority": 1526,
+      "sourceId": "MAXAnime.ve@SD",
+      "region": "int",
+      "country": "VE"
     }
   ]
 }

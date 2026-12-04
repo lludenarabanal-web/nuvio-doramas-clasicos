@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-canal-sur-noticias",
+    "type": "tv",
+    "name": "Canal Sur Noticias",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-sur-noticias.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-sur-noticias.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/canal-sur-noticias.svg",
+    "logo": "https://i.imgur.com/A3JscwS.png",
+    "description": "Señal en vivo de Canal Sur Noticias. Noticias y actualidad internacional en español.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Noticias"
+    ],
+    "country": "ES",
+    "language": "es"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-el-trece-internacional",
+    "type": "tv",
+    "name": "El Trece Internacional",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/el-trece-internacional.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/el-trece-internacional.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/el-trece-internacional.svg",
+    "logo": "https://i.imgur.com/Vo6prbh.png",
+    "description": "Señal en vivo de El Trece Internacional. Entretenimiento, música, realities y programación familiar.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Entretenimiento"
+    ],
+    "country": "AR",
+    "language": "es"
+  }
+}

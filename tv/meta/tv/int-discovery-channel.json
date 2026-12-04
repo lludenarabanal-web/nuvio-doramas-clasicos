@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-discovery-channel",
+    "type": "tv",
+    "name": "Discovery Channel",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/discovery-channel.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/discovery-channel.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/discovery-channel.svg",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+    "description": "Señal en vivo de Discovery Channel. Documentales, historia, ciencia y naturaleza.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Documentales"
+    ],
+    "country": "US",
+    "language": "es"
+  }
+}

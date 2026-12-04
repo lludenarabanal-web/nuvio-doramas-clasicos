@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-dw-espanol",
+    "type": "tv",
+    "name": "DW Español",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/dw-espanol.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/dw-espanol.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/dw-espanol.svg",
+    "logo": "https://i.imgur.com/8MRNFb9.png",
+    "description": "Señal en vivo de DW Español. Noticias y actualidad internacional en español.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Noticias"
+    ],
+    "country": "DE",
+    "language": "es"
+  }
+}

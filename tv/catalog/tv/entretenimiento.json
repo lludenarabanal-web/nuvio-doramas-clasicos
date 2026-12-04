@@ -1,0 +1,204 @@
+{
+  "metas": [
+    {
+      "id": "int-mtv-latinoamerica",
+      "type": "tv",
+      "name": "MTV Latinoamérica",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/mtv-latinoamerica.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/mtv-latinoamerica.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/mtv-latinoamerica.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
+      "description": "Señal en vivo de MTV Latinoamérica. Entretenimiento, música, realities y programación familiar.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Entretenimiento"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-comedy-central",
+      "type": "tv",
+      "name": "Comedy Central",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/comedy-central.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/comedy-central.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/comedy-central.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
+      "description": "Señal en vivo de Comedy Central. Entretenimiento, música, realities y programación familiar.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Entretenimiento"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-fx",
+      "type": "tv",
+      "name": "FX",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/fx.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/fx.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/fx.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
+      "description": "Señal en vivo de FX. Entretenimiento, música, realities y programación familiar.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Entretenimiento"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-univision",
+      "type": "tv",
+      "name": "Univision",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/univision.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/univision.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/univision.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",
+      "description": "Señal en vivo de Univision. Entretenimiento, música, realities y programación familiar.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Entretenimiento"
+      ],
+      "country": "MX",
+      "language": "es"
+    },
+    {
+      "id": "int-caracol-internacional",
+      "type": "tv",
+      "name": "Caracol Internacional",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/caracol-internacional.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/caracol-internacional.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/caracol-internacional.svg",
+      "logo": "https://i.imgur.com/h7LWbt5.png",
+      "description": "Señal en vivo de Caracol Internacional. Entretenimiento, música, realities y programación familiar.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Entretenimiento"
+      ],
+      "country": "CO",
+      "language": "es"
+    },
+    {
+      "id": "int-antena-3-internacional",
+      "type": "tv",
+      "name": "Antena 3 Internacional",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/antena-3-internacional.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/antena-3-internacional.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/antena-3-internacional.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/8/83/Antena3Internacional2025.png",
+      "description": "Señal en vivo de Antena 3 Internacional. Entretenimiento, música, realities y programación familiar.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Entretenimiento"
+      ],
+      "country": "ES",
+      "language": "es"
+    },
+    {
+      "id": "int-el-trece-internacional",
+      "type": "tv",
+      "name": "El Trece Internacional",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/el-trece-internacional.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/el-trece-internacional.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/el-trece-internacional.svg",
+      "logo": "https://i.imgur.com/Vo6prbh.png",
+      "description": "Señal en vivo de El Trece Internacional. Entretenimiento, música, realities y programación familiar.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Entretenimiento"
+      ],
+      "country": "AR",
+      "language": "es"
+    },
+    {
+      "id": "int-disney-channel",
+      "type": "tv",
+      "name": "Disney Channel",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/disney-channel.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/disney-channel.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/disney-channel.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "description": "Señal en vivo de Disney Channel. Entretenimiento, música, realities y programación familiar.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Entretenimiento"
+      ],
+      "country": "AR",
+      "language": "es"
+    },
+    {
+      "id": "int-discovery-kids",
+      "type": "tv",
+      "name": "Discovery Kids",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/discovery-kids.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/discovery-kids.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/discovery-kids.svg",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
+      "description": "Señal en vivo de Discovery Kids. Entretenimiento, música, realities y programación familiar.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Entretenimiento"
+      ],
+      "country": "US",
+      "language": "es"
+    },
+    {
+      "id": "int-max-anime",
+      "type": "tv",
+      "name": "MAX Anime",
+      "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/max-anime.svg",
+      "posterShape": "landscape",
+      "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/max-anime.svg",
+      "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/max-anime.svg",
+      "logo": "https://i.imgur.com/Oj3hEBh.jpg",
+      "description": "Señal en vivo de MAX Anime. Entretenimiento, música, realities y programación familiar.",
+      "releaseInfo": "HD • En vivo",
+      "runtime": "En vivo",
+      "status": "En vivo",
+      "genres": [
+        "En vivo",
+        "Entretenimiento"
+      ],
+      "country": "VE",
+      "language": "es"
+    }
+  ]
+}

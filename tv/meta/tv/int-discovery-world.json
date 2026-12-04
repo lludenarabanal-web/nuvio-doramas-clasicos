@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-discovery-world",
+    "type": "tv",
+    "name": "Discovery World",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/discovery-world.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/discovery-world.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/discovery-world.svg",
+    "logo": "https://i.imgur.com/yNFmUkE.png",
+    "description": "Señal en vivo de Discovery World. Documentales, historia, ciencia y naturaleza.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Documentales"
+    ],
+    "country": "US",
+    "language": "es"
+  }
+}

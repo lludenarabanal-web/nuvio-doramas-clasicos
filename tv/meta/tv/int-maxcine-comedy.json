@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-maxcine-comedy",
+    "type": "tv",
+    "name": "Maxcine Comedy",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/maxcine-comedy.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/maxcine-comedy.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/maxcine-comedy.svg",
+    "logo": "https://gia.tv/streams/pptv/208730.png",
+    "description": "Señal en vivo de Maxcine Comedy. Películas y cine en español las 24 horas.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Cine"
+    ],
+    "country": "US",
+    "language": "es"
+  }
+}

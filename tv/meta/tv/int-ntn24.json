@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-ntn24",
+    "type": "tv",
+    "name": "NTN24",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/ntn24.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/ntn24.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/ntn24.svg",
+    "logo": "https://i.imgur.com/UoKmSAP.png",
+    "description": "Señal en vivo de NTN24. Noticias y actualidad internacional en español.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Noticias"
+    ],
+    "country": "CO",
+    "language": "es"
+  }
+}

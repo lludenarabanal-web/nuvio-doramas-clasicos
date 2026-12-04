@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "int-investigation-discovery",
+    "type": "tv",
+    "name": "Investigation Discovery",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/investigation-discovery.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/investigation-discovery.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/posters/investigation-discovery.svg",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+    "description": "Señal en vivo de Investigation Discovery. Documentales, historia, ciencia y naturaleza.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "En vivo",
+      "Documentales"
+    ],
+    "country": "US",
+    "language": "es"
+  }
+}
