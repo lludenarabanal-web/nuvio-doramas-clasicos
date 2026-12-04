@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "adult-asia-live-2",
+    "type": "tv",
+    "name": "Asia Live 2",
+    "poster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/asia-live-2.svg",
+    "posterShape": "landscape",
+    "landscapePoster": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/asia-live-2.svg",
+    "background": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/asia-live-2.svg",
+    "logo": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult/posters/asia-live-2.svg",
+    "description": "Canal para adultos (+18) en vivo. Asia Live 2. Contenido exclusivo para mayores de 18 años.",
+    "releaseInfo": "HD • En vivo",
+    "runtime": "En vivo",
+    "status": "En vivo",
+    "genres": [
+      "+18",
+      "En vivo"
+    ],
+    "language": "es"
+  }
+}

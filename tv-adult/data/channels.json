@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T01:46:39.061Z",
+  "generatedAt": "2026-12-04T01:58:08.708Z",
   "source": "adultiptv.net — canales públicos HLS verificados",
   "baseUrl": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/adult-v1/tv-adult",
   "channels": [
@@ -306,30 +306,32 @@
       "source": "adultiptv.net"
     },
     {
-      "id": "adult-gay",
-      "slug": "gay",
-      "name": "Gay",
+      "id": "adult-asian",
+      "slug": "asian",
+      "name": "Asia Live",
       "kind": "adult",
       "quality": "HD",
-      "url": "https://live.adultiptv.net/gay.m3u8",
+      "url": "https://live.adultiptv.net/asian.m3u8",
       "categories": [
-        "all"
+        "all",
+        "asian"
       ],
       "priority": 240,
       "source": "adultiptv.net"
     },
     {
-      "id": "adult-asian",
-      "slug": "asian",
-      "name": "Asian",
+      "id": "adult-asia-live-2",
+      "slug": "asia-live-2",
+      "name": "Asia Live 2",
       "kind": "adult",
       "quality": "HD",
-      "url": "https://live.adultiptv.net/asian.m3u8",
+      "url": "https://live.mycamtv.com/japanese.m3u8",
       "categories": [
-        "all"
+        "all",
+        "asian"
       ],
       "priority": 250,
-      "source": "adultiptv.net"
+      "source": "mycamtv.com"
     },
     {
       "id": "adult-arab",

@@ -2,9 +2,9 @@
   "streams": [
     {
       "name": "TV +18 en Vivo",
-      "title": "Gay • HD",
+      "title": "Asia Live 2 • HD",
       "description": "Señal en vivo para adultos (+18).",
-      "url": "https://live.adultiptv.net/gay.m3u8",
+      "url": "https://live.mycamtv.com/japanese.m3u8",
       "behaviorHints": {
         "notWebReady": true,
         "proxyHeaders": {

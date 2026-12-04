@@ -2,7 +2,7 @@
   "streams": [
     {
       "name": "TV +18 en Vivo",
-      "title": "Asian • HD",
+      "title": "Asia Live • HD",
       "description": "Señal en vivo para adultos (+18).",
       "url": "https://live.adultiptv.net/asian.m3u8",
       "behaviorHints": {

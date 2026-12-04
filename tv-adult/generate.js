@@ -11,12 +11,14 @@ if (!BASE) throw new Error('Falta baseUrl en data/channels.json');
 const CATALOGS = [
   { id: 'all', name: 'Canales +18 en Vivo' },
   { id: 'latina', name: 'Latina +18' },
+  { id: 'asian', name: 'Asiáticos +18' },
   { id: 'cams', name: 'Cámaras en Vivo +18' },
 ];
 
 const COLORS = {
   adult: ['#16070d', '#4a1024'],
   latina: ['#1a0b12', '#5f1e2a'],
+  asian: ['#0b1517', '#174a4a'],
   cams: ['#0b121a', '#1e3a5f'],
 };
 
@@ -60,8 +62,9 @@ function wrapText(text, maxChars, maxLines = 3) {
 
 function posterSvg(channel) {
   const isLatina = channel.categories.includes('latina');
+  const isAsian = channel.categories.includes('asian');
   const isCams = channel.categories.includes('cams');
-  const palette = isCams ? COLORS.cams : isLatina ? COLORS.latina : COLORS.adult;
+  const palette = isCams ? COLORS.cams : isAsian ? COLORS.asian : isLatina ? COLORS.latina : COLORS.adult;
   const [from, to] = palette;
   const lines = wrapText(channel.name, 18, 3);
   const fontSize = lines.length >= 3 ? 38 : lines.length === 2 ? 46 : 52;
@@ -87,7 +90,7 @@ function posterSvg(channel) {
   <text x="40" y="112" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#94a3b8" letter-spacing="3">TV PARA ADULTOS</text>
   <text font-family="Arial, Helvetica, sans-serif" font-size="${fontSize}" font-weight="800" fill="#ffffff">${tspans}</text>
   <rect x="40" y="300" width="76" height="4" rx="2" fill="#e11d48"/>
-  <text x="40" y="330" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" fill="#cbd5e1">${isCams ? 'Cámaras en vivo' : isLatina ? 'Latina' : 'Canal +18'}</text>
+  <text x="40" y="330" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" fill="#cbd5e1">${isCams ? 'Cámaras en vivo' : isAsian ? 'Asiáticos' : isLatina ? 'Latina' : 'Canal +18'}</text>
   <text x="600" y="330" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#e11d48" letter-spacing="2">SOLO ADULTOS</text>
 </svg>
 `;
@@ -183,9 +186,9 @@ cleanGenerated(path.join(ROOT, 'posters'), '.svg');
 
 const manifest = {
   id: 'org.lludenarabanal.tvadult',
-  version: '1.0.0',
+  version: '1.1.0',
   name: 'TV +18 en Vivo',
-  description: 'Canales para adultos (+18) en vivo por HTTP directo: categorías latinas, internacionales y cámaras en vivo. Solo para mayores de edad.',
+  description: 'Canales para adultos (+18) en vivo por HTTP directo: latinos, asiáticos, internacionales y cámaras en vivo. No requiere audio en español. Solo para mayores de edad.',
   logo: `${BASE}/assets/logo.svg`,
   types: ['tv'],
   resources: ['catalog', 'meta', 'stream'],
