@@ -43,6 +43,11 @@ En **Perfil → Configuración → Contenido y descubrimiento → Plugins**:
 - Activar **Proveedores de complementos de grupo por repositorio**.
 - Resultado: **3 repositorios, 46 proveedores**.
 
+> Los repositorios son **por perfil**: la misma URL debe instalarse en CoreAngh,
+> DIANA y SISI. Actualizar o reinstalar en un perfil **no** actualiza los demás.
+> Antes de tocar **Instalar repositorio de complementos**, oculta el teclado
+> (botón Atrás); si Gboard sigue visible, el toque escribe dígitos en la URL.
+
 > La URL de Nuvio Latam+ va codificada (`%6c` = `l`, `%6d` = `m`) para que
 > Gboard no cambie "ticolibre/main" al escribirla.
 
