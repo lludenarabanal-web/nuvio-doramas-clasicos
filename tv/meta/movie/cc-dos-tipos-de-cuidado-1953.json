@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "cc-dos-tipos-de-cuidado-1953",
+    "type": "movie",
+    "name": "Dos tipos de cuidado",
+    "poster": "https://image.tmdb.org/t/p/w500/syNdsQL5kSFAlaiaNBV0Kb1dJ7r.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/7UCuHP7UXMwRCoFd5j56dvLnDP6.jpg",
+    "description": "Dos amigos rancheros están enamorados de dos jovencitas del pueblo. Pedro ama a María, hermana de Jorge, quien está enamorado de Rosario, la hija de un abonero árabe. Jorge tiene que irse del pueblo y al regresar un año después encuentra a Pedro casado con Rosario. Despechado, Jorge trata de arruinar a su ex-amigo y rival sin sospechar que todo el embrollo es producto de la nobleza de Pedro.",
+    "releaseInfo": "1953",
+    "genres": [
+      "Comedia",
+      "Música",
+      "Romance"
+    ],
+    "language": "es",
+    "runtime": "111 min",
+    "country": "MX",
+    "imdbRating": "8.5"
+  }
+}

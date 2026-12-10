@@ -1,0 +1,34 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "360p · Español",
+      "description": "99 min · 316 MB · HTTP directo",
+      "url": "https://archive.org/download/ElInocenteSunpex/El%20Inocente.mp4",
+      "quality": "360p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    },
+    {
+      "name": "Internet Archive",
+      "title": "720p · Español",
+      "description": "102 min · 583 MB · HTTP directo",
+      "url": "https://archive.org/download/el-inocente-pedro-infante-cine-mexicano-en-hd-hd/4562-La%20Habitacion%20Azul%20(2002)%20DVDRip%20Lat%20ar%20v.mp4",
+      "quality": "720p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

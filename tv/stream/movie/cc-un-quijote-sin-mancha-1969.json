@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "720p · Español",
+      "description": "111 min · 1514 MB · HTTP directo",
+      "url": "https://archive.org/download/un-quijote-sin-mancha-1969/Un%20Quijote%20sin%20mancha%20(%201969).ia.mp4",
+      "quality": "720p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

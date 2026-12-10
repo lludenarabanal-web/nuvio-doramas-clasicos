@@ -8,6 +8,13 @@ const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'channels.json')
 const BASE = String(data.baseUrl || '').replace(/\/+$/, '');
 if (!BASE) throw new Error('Falta baseUrl en data/channels.json');
 
+const MOVIES_FILE = path.join(ROOT, 'data', 'movies.json');
+const movieData = fs.existsSync(MOVIES_FILE)
+  ? JSON.parse(fs.readFileSync(MOVIES_FILE, 'utf8'))
+  : { catalogs: [], movies: [] };
+const MOVIE_CATALOGS = movieData.catalogs || [];
+const MOVIES = movieData.movies || [];
+
 const CATALOGS = [
   { id: 'peru', name: 'TV Perú en Vivo' },
   { id: 'noticias', name: 'Noticias Perú' },
@@ -216,6 +223,51 @@ function streamResponse(channel) {
   };
 }
 
+function movieMeta(movie) {
+  const releaseInfo = movie.year ? String(movie.year) : '';
+  const runtime = movie.runtime ? `${movie.runtime} min` : '';
+  const meta = {
+    id: movie.id,
+    type: 'movie',
+    name: movie.title,
+    poster: movie.poster,
+    posterShape: 'poster',
+    background: movie.background || movie.poster,
+    description: movie.description || `${movie.title} (${movie.year}). Película clásica con audio en español, HTTP directo desde Internet Archive.`,
+    releaseInfo,
+    genres: movie.genres && movie.genres.length ? movie.genres : ['Clásico'],
+    language: 'es',
+  };
+  if (runtime) meta.runtime = runtime;
+  if (movie.country) meta.country = movie.country;
+  if (movie.rating) meta.imdbRating = String(movie.rating);
+  return meta;
+}
+
+function movieStreams(movie) {
+  return {
+    streams: (movie.sources || []).map((source) => ({
+      name: 'Internet Archive',
+      title: `${source.quality} · ${source.title || movie.language || 'Español'}`,
+      description: [
+        source.duration ? `${source.duration} min` : '',
+        source.sizeMB ? `${source.sizeMB} MB` : '',
+        'HTTP directo',
+      ].filter(Boolean).join(' · '),
+      url: source.url,
+      quality: source.quality,
+      behaviorHints: {
+        notWebReady: true,
+        proxyHeaders: {
+          request: {
+            'User-Agent': UA,
+          },
+        },
+      },
+    })),
+  };
+}
+
 function writeJson(file, value) {
   fs.writeFileSync(file, JSON.stringify(value, null, 2) + '\n');
 }
@@ -231,23 +283,29 @@ const channels = data.channels
   .slice()
   .sort((a, b) => a.priority - b.priority || a.name.localeCompare(b.name, 'es'));
 
-for (const dir of ['catalog/tv', 'meta/tv', 'stream/tv', 'posters']) {
+for (const dir of ['catalog/tv', 'meta/tv', 'stream/tv', 'catalog/movie', 'meta/movie', 'stream/movie', 'posters']) {
   fs.mkdirSync(path.join(ROOT, dir), { recursive: true });
 }
 cleanGenerated(path.join(ROOT, 'catalog/tv'), '.json');
 cleanGenerated(path.join(ROOT, 'meta/tv'), '.json');
 cleanGenerated(path.join(ROOT, 'stream/tv'), '.json');
+cleanGenerated(path.join(ROOT, 'catalog/movie'), '.json');
+cleanGenerated(path.join(ROOT, 'meta/movie'), '.json');
+cleanGenerated(path.join(ROOT, 'stream/movie'), '.json');
 cleanGenerated(path.join(ROOT, 'posters'), '.svg');
 
 const manifest = {
   id: 'org.lludenarabanal.tvperu',
-  version: '1.1.0',
-  name: 'TV en Vivo',
-  description: 'TV peruana primero y canales internacionales en español: cine, series, noticias, documentales y entretenimiento. HTTP directo, sin P2P.',
+  version: '1.2.0',
+  name: 'TV y Cine en Vivo',
+  description: 'TV peruana e internacional en vivo, y cine clásico mexicano e internacional en español. HTTP directo, sin P2P.',
   logo: `${BASE}/assets/logo.svg`,
-  types: ['tv'],
+  types: MOVIES.length ? ['tv', 'movie'] : ['tv'],
   resources: ['catalog', 'meta', 'stream'],
-  catalogs: CATALOGS.map((catalog) => ({ type: 'tv', id: catalog.id, name: catalog.name })),
+  catalogs: [
+    ...CATALOGS.map((catalog) => ({ type: 'tv', id: catalog.id, name: catalog.name })),
+    ...MOVIE_CATALOGS.map((catalog) => ({ type: 'movie', id: catalog.id, name: catalog.name })),
+  ],
   behaviorHints: { adult: false },
 };
 writeJson(path.join(ROOT, 'manifest.json'), manifest);
@@ -261,10 +319,23 @@ for (const catalog of CATALOGS) {
   console.log(`catálogo ${catalog.id}: ${items.length} canales`);
 }
 
+for (const catalog of MOVIE_CATALOGS) {
+  const items = MOVIES
+    .filter((movie) => movie.catalog === catalog.id)
+    .map(movieMeta);
+  writeJson(path.join(ROOT, 'catalog', 'movie', `${catalog.id}.json`), { metas: items });
+  console.log(`catálogo ${catalog.id}: ${items.length} películas`);
+}
+
 for (const channel of channels) {
   writeJson(path.join(ROOT, 'meta', 'tv', `${channel.id}.json`), metaDetails(channel));
   writeJson(path.join(ROOT, 'stream', 'tv', `${channel.id}.json`), streamResponse(channel));
   fs.writeFileSync(path.join(ROOT, 'posters', `${channel.slug}.svg`), posterSvg(channel.name, channel.kind, channel.region));
 }
 
-console.log(`manifest y ${channels.length} canales generados en ${ROOT}`);
+for (const movie of MOVIES) {
+  writeJson(path.join(ROOT, 'meta', 'movie', `${movie.id}.json`), { meta: movieMeta(movie) });
+  writeJson(path.join(ROOT, 'stream', 'movie', `${movie.id}.json`), movieStreams(movie));
+}
+
+console.log(`manifest, ${channels.length} canales y ${MOVIES.length} películas generados en ${ROOT}`);

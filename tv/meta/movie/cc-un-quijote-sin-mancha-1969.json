@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-un-quijote-sin-mancha-1969",
+    "type": "movie",
+    "name": "Un Quijote sin mancha",
+    "poster": "https://image.tmdb.org/t/p/w500/fH8sscMwy7qNAL4FC1t5sN8FUP4.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/4hMrwgZAaO3PTCGkuJFj10OdVdU.jpg",
+    "description": "Un abogado que trata de fijar problemas de todo el mundo, en cambio causa problemas, que siempre terminan en situaciones graciosas.",
+    "releaseInfo": "1969",
+    "genres": [
+      "Comedia"
+    ],
+    "language": "es",
+    "runtime": "100 min",
+    "country": "MX",
+    "imdbRating": "7.2"
+  }
+}

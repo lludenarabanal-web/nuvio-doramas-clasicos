@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "480p · VOSE (subtítulos en español)",
+      "description": "77 min · 460 MB · HTTP directo",
+      "url": "https://archive.org/download/elgabinetedeldoctorcaligari1920vose/El%20Gabinete%20del%20Doctor%20Caligari%20(1920)%20VOSE.mp4",
+      "quality": "480p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

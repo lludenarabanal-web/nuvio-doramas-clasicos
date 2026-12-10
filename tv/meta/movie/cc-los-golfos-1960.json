@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-los-golfos-1960",
+    "type": "movie",
+    "name": "Los golfos",
+    "poster": "https://image.tmdb.org/t/p/w500/j5r2H4KqokTowdqR2hF2NC6pSEO.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/oOKt0b5BBYZmCekNiIK23PMMklk.jpg",
+    "description": "Un grupo de amigos que sobreviven penosamente en los arrabales de Madrid cometen pequeños delitos con el propósito de financiar el debut como torero de uno de ellos.",
+    "releaseInfo": "1960",
+    "genres": [
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "83 min",
+    "country": "ES",
+    "imdbRating": "6.4"
+  }
+}

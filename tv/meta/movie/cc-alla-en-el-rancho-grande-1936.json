@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "cc-alla-en-el-rancho-grande-1936",
+    "type": "movie",
+    "name": "Allá en el Rancho Grande",
+    "poster": "https://image.tmdb.org/t/p/w500/5n4UGrxTKLdXXZAnW2lOxRmUo2M.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/cD5nuNa1VHa6osEej9LJ1VnTIny.jpg",
+    "description": "Historia del romance entre el caporal de una hacienda y una joven huérfana a la cual también pretende el dueño de la hacienda",
+    "releaseInfo": "1936",
+    "genres": [
+      "Comedia",
+      "Música",
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "95 min",
+    "country": "MX",
+    "imdbRating": "6"
+  }
+}

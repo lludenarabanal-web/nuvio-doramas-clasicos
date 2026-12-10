@@ -1,0 +1,824 @@
+{
+  "metas": [
+    {
+      "id": "cc-ahi-esta-el-detalle-1940",
+      "type": "movie",
+      "name": "Ahí está el detalle",
+      "poster": "https://image.tmdb.org/t/p/w500/AjD4TxqHiDxO6SYdWfPeS0ZVkVd.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/uO3SbVLMJDltwD7tPFeXUHvzUP5.jpg",
+      "description": "La confusión entre el perro \"Bobby\" y un gángster del mismo nombre desencadena una serie de enredos entre un celoso marido, su nerviosa esposa, una pícara criada, una esposa abandonada con ocho hijos y el singular Cantinflas.",
+      "releaseInfo": "1940",
+      "genres": [
+        "Comedia"
+      ],
+      "language": "es",
+      "runtime": "112 min",
+      "country": "MX",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "cc-nosotros-los-pobres-1948",
+      "type": "movie",
+      "name": "Nosotros los pobres",
+      "poster": "https://image.tmdb.org/t/p/w500/ApnG8a3kNHyOUhuUjs2Zt2i24wC.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/qxncAxaSl8LztlPXUQXxawBgTrh.jpg",
+      "description": "El humilde carpintero Pepe \"El Toro\" vive las alegrías y sinsabores de la pobreza junto a su hija Chachita, su madre paralítica y su novia Celia \"La Chorreada\". Ayudados por un pintoresco grupo de vecinos y amigos, Pepe y su familia librarán una ardua batalla contra la injusticia cuando él es acusado de un asesinato que no cometió.",
+      "releaseInfo": "1948",
+      "genres": [
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "128 min",
+      "country": "MX",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "cc-ustedes-los-ricos-1948",
+      "type": "movie",
+      "name": "Ustedes los ricos",
+      "poster": "https://image.tmdb.org/t/p/w500/vgqiN2tYYvYN1pCH1CntrJ5pQ92.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/rQbnmkATRS9AIHx4zkwuMi7ioUE.jpg",
+      "description": "Pepe se encuentra con Manuel, el verdadero padre de Chachita, el cual la atrae hacia su casa con dinero y amenazando a Pepe. El Tuerto escapa de prisión y, en venganza con Pepe, causa una explosión en donde muere El Torito, hijo de Pepe, y Manuel, al salvar a Chachita de las llamas.",
+      "releaseInfo": "1948",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "language": "es",
+      "runtime": "125 min",
+      "country": "MX",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "cc-pepe-el-toro-1953",
+      "type": "movie",
+      "name": "Pepe El Toro",
+      "poster": "https://image.tmdb.org/t/p/w500/vsJRIFfCFBo4aesXTcv8QRGIC5B.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/zpBrbGFamyqyawXbMjlcXFKbnXo.jpg",
+      "description": "La vida sencilla y los valores de lealtad y solidaridad de la gente humilde en el ambiente del boxeo profesional, son la trama de esta película, donde Pepe el Toro muestra el esfuerzo y las tragedias que se viven en esta profesión.",
+      "releaseInfo": "1953",
+      "genres": [
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "120 min",
+      "country": "MX",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "cc-los-tres-garcia-1947",
+      "type": "movie",
+      "name": "Los tres García",
+      "poster": "https://image.tmdb.org/t/p/w500/maNjNWwVJdG3dBf3XEJeCLJ1Ryr.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/lHadWN9AM8EovBAGsH73rOpY4q0.jpg",
+      "description": "En el pueblo de San Luis de la Paz viven Luis Antonio (Pedro Infante), José Luis (Abel Salazar) y Luis Manuel (Víctor Manuel Mendoza) García, tres primos pendencieros que únicamente entran en orden cuando su abuela, la enérgica doña Luisa (Sara García), los agarra a bastonazos. La llegada de Lupita Smith (Marga López), prima de los muchachos nacida en los Estados Unidos, desata la competencia entre ellos por conquistar a su rubia pariente. Además, una venganza familiar enfrenta a los García con los temibles primos López.",
+      "releaseInfo": "1947",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "language": "es",
+      "runtime": "118 min",
+      "country": "MX",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "cc-vuelven-los-garcia-1947",
+      "type": "movie",
+      "name": "Vuelven los García",
+      "poster": "https://image.tmdb.org/t/p/w500/wD8Teoqz0hMzthl31psTT1EKfrd.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/sRNAtRJcM6cicH8gentPsXVt279.jpg",
+      "description": "Dos familias resentidas, dos jóvenes que se aman. Deberán elegir entre el honor de su apellido, la lealtad entre primos y el amor que nace en sus corazones. Historia llena de dolor, suspenso y amor.",
+      "releaseInfo": "1947",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "language": "es",
+      "runtime": "113 min",
+      "country": "MX",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "cc-dos-tipos-de-cuidado-1953",
+      "type": "movie",
+      "name": "Dos tipos de cuidado",
+      "poster": "https://image.tmdb.org/t/p/w500/syNdsQL5kSFAlaiaNBV0Kb1dJ7r.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/7UCuHP7UXMwRCoFd5j56dvLnDP6.jpg",
+      "description": "Dos amigos rancheros están enamorados de dos jovencitas del pueblo. Pedro ama a María, hermana de Jorge, quien está enamorado de Rosario, la hija de un abonero árabe. Jorge tiene que irse del pueblo y al regresar un año después encuentra a Pedro casado con Rosario. Despechado, Jorge trata de arruinar a su ex-amigo y rival sin sospechar que todo el embrollo es producto de la nobleza de Pedro.",
+      "releaseInfo": "1953",
+      "genres": [
+        "Comedia",
+        "Música",
+        "Romance"
+      ],
+      "language": "es",
+      "runtime": "111 min",
+      "country": "MX",
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "cc-el-rey-del-barrio-1950",
+      "type": "movie",
+      "name": "El rey del barrio",
+      "poster": "https://image.tmdb.org/t/p/w500/7UFaB1yqgQBAS4o7hXHojfVNqyX.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/ghJPRcW7cnWnPGkomW8vEgAOXYP.jpg",
+      "description": "Un ferrocarrilero de buen corazón y desinteresado lleva una vida sorprendente en paralelo: es líder de una banda de ladrones y es experto en el arte del disfraz. Es hábil con las manos y es irresistible para las mujeres. Sin embargo, su vida se vuelve aún más complicada cuando Nena, una mujer excéntrica y adinerada, se enamora perdidamente de él y quiere casarse.",
+      "releaseInfo": "1950",
+      "genres": [
+        "Comedia",
+        "Crimen"
+      ],
+      "language": "es",
+      "runtime": "98 min",
+      "country": "MX",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "cc-calabacitas-tiernas-1949",
+      "type": "movie",
+      "name": "Calabacitas Tiernas",
+      "poster": "https://image.tmdb.org/t/p/w500/7GLtooRW6rk15DWvSgzrwQAt3s6.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/j9P2Ih4aMmaEPc0hOBRA5e2aLNR.jpg",
+      "description": "Accidentalmente, Tin Tan se relaciona con un pícaro empresario arruinado que lo hace pasar por sí mismo para evitar dar la cara ante sus acreedores. En su nueva personalidad, Tin Tan monta un espectáculo musical con hermosas chicas.",
+      "releaseInfo": "1949",
+      "genres": [
+        "Comedia"
+      ],
+      "language": "es",
+      "runtime": "101 min",
+      "country": "MX",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "cc-el-portero-1950",
+      "type": "movie",
+      "name": "El Portero",
+      "poster": "https://image.tmdb.org/t/p/w500/eK4yWDnNCDUIRkSbufSlcmRF98W.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/2kTDOKW5mEqPbKKTJUkjr85dFvz.jpg",
+      "description": "El portero de un popular edificio es un hombre muy generoso, siempre dispuesto a ayudar a todo el mundo. Esta enamorado de María Rosa, una joven inválida y hace lo imposible hasta conseguir que la operen y recupere la movilidad; pero la joven esta enamorada de un apuesto teniente.",
+      "releaseInfo": "1950",
+      "genres": [
+        "Comedia"
+      ],
+      "language": "es",
+      "runtime": "113 min",
+      "country": "MX",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "cc-si-yo-fuera-diputado-1952",
+      "type": "movie",
+      "name": "Si yo fuera diputado",
+      "poster": "https://image.tmdb.org/t/p/w500/qh9FQJxmPKCXSmJkll7bhd8TBzx.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/oNAf3P2qxcQp02AmcZJvOiHNMsI.jpg",
+      "description": "Cantinflas es un singular barbero (peluquero en otras zonas de Latinoamérica), quien intercambia con un anciano vecino de profesión abogado, lecciones de leyes a cambio de cortes de cabello y rasuradas. Éste le propone asesoramiento para defender en los tribunales a los desfavorecidos del barrio. Su éxito le procura los votos de diputado, ya que el otro candidato, don Próculo, no es aceptado por nadie más que por sus propios guardaespaldas. Don Próculo hará uso de cuanta artimaña conozca para ganar las elecciones por la Diputación, y también por el cariño de \"Sarita\"",
+      "releaseInfo": "1952",
+      "genres": [
+        "Comedia"
+      ],
+      "language": "es",
+      "runtime": "95 min",
+      "country": "MX",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "cc-el-profe-1971",
+      "type": "movie",
+      "name": "El Profe",
+      "poster": "https://image.tmdb.org/t/p/w500/9UJIzv7raCVIcZMuUfsvkgXW6lW.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/3wGH8zyy8mZTJbklkjI3iyncomW.jpg",
+      "description": "Cantinflas es un profesor enviado a una pequeña ciudad en el medio de la nada, en donde pide una escuela para poder enseñar. Acaba de darle la mano a la ciudad. Cuando llega llega a conocer a los líderes corruptos que a través de la película tratan de hacerle salir. A pesar de que está siendo acosado se puede ver lo mucho que se preocupa por los niños y sus circunstancias. Él se ocupa de los problemas mediante el uso de sus comentarios hilarantes.",
+      "releaseInfo": "1971",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Familia"
+      ],
+      "language": "es",
+      "runtime": "117 min",
+      "country": "MX",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "cc-vamonos-con-pancho-villa-1936",
+      "type": "movie",
+      "name": "¡Vámonos con Pancho Villa!",
+      "poster": "https://image.tmdb.org/t/p/w500/dRGfPAvdAOdOvYCr6Rqw4V91073.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/dfS4SsJdyhZpfucy7xv8VSWDhx.jpg",
+      "description": "Los Leones de San Pablo, seis valientes campesinos, decidieron unirse al ejército de Pancho Villa para ayudar a poner fin al sufrimiento en su comunidad durante la Revolución Mexicana de 1910. Juntos, soportarán las tragedias y dificultades de una guerra civil.",
+      "releaseInfo": "1936",
+      "genres": [
+        "Bélica",
+        "Aventura",
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "92 min",
+      "country": "MX",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "cc-alla-en-el-rancho-grande-1936",
+      "type": "movie",
+      "name": "Allá en el Rancho Grande",
+      "poster": "https://image.tmdb.org/t/p/w500/5n4UGrxTKLdXXZAnW2lOxRmUo2M.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/cD5nuNa1VHa6osEej9LJ1VnTIny.jpg",
+      "description": "Historia del romance entre el caporal de una hacienda y una joven huérfana a la cual también pretende el dueño de la hacienda",
+      "releaseInfo": "1936",
+      "genres": [
+        "Comedia",
+        "Música",
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "95 min",
+      "country": "MX",
+      "imdbRating": "6"
+    },
+    {
+      "id": "cc-rio-escondido-1948",
+      "type": "movie",
+      "name": "Río escondido",
+      "poster": "https://image.tmdb.org/t/p/w500/mYTBLf8YaAYVQLfIS38A4TaMhxx.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/6NmVVIvESy76dbF6w5xKNPju1rz.jpg",
+      "description": "El presidente ordena a la maestra rural Rosaura ir a trabajar al pueblo de Río Escondido donde se enfrentará con diferentes obstáculos que querrán impedir que cumpla su trabajo. El cacique la pretende y comienza a verse envuelta en muchos problemas pero su único objetivo será cumplir con la encomienda impuesta por el presidente.",
+      "releaseInfo": "1948",
+      "genres": [
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "110 min",
+      "country": "MX",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "cc-enamorada-1946",
+      "type": "movie",
+      "name": "Enamorada",
+      "poster": "https://image.tmdb.org/t/p/w500/z5sBg8hIvXz1zi6aPsP1Jbyetm4.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/w9u18uS6xaSxmJuMl5K7fUXijUK.jpg",
+      "description": "Durante la Revolución Mexicana, un general se enamora de la hija de un aristócrata en la ciudad que está ocupando.",
+      "releaseInfo": "1946",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Bélica"
+      ],
+      "language": "es",
+      "runtime": "99 min",
+      "country": "MX",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "cc-salon-mexico-1949",
+      "type": "movie",
+      "name": "Salón México",
+      "poster": "https://image.tmdb.org/t/p/w500/kuxCD96B8kcDfMup0Js8GAfDmoX.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/z8ETCWfqkEmqO7lg6bq3vZ6gXUZ.jpg",
+      "description": "Mercedes trabaja como cabaretera en el \"Salón México\" para sostener los estudios de Beatriz, su hermana menor, en un exclusivo colegio de señoritas. Beatriz no sospecha a qué se dedica Mercedes y sueña con casarse con Roberto, un joven piloto del Escuadrón 201, hijo de la directora del colegio. Los problemas se presentan cuando Mercedes y Paco, su explotador, ganan un concurso de danzón. Paco se niega a compartir el premio y Mercedes, desesperada, roba el dinero mientras él duerme.",
+      "releaseInfo": "1949",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "language": "es",
+      "runtime": "91 min",
+      "country": "MX",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "cc-los-olvidados-1950",
+      "type": "movie",
+      "name": "Los olvidados",
+      "poster": "https://image.tmdb.org/t/p/w500/s4Gmh7Vld8NgLI8oZNufbpGD1kV.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/5jewDz5RxdarX45djYc8kjGa5Ia.jpg",
+      "description": "Un grupo de delincuentes juveniles vive una vida violenta en los infectos barrios bajos de Ciudad de México; entre ellos Pedro, cuya moralidad es gradualmente corrompida y destruida por los demás.",
+      "releaseInfo": "1950",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "language": "es",
+      "runtime": "82 min",
+      "country": "MX",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "cc-el-compadre-mendoza-1934",
+      "type": "movie",
+      "name": "El compadre Mendoza",
+      "poster": "https://image.tmdb.org/t/p/w500/b56SuoyQWualtXkHmrVN6HROZiD.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/9gaXGopE4uZMq2CHyCZE2UbdK8o.jpg",
+      "description": "En plena Revolución Mexicana, el terrateniente Mendoza se las ingenia para quedar bien tanto con el gobierno como con el grupo revolucionario. Para el primero, es partidario de Huerta. Para el segundo, partidario de Zapata. Según la preferencia política de quien lo visite en su hacienda, manda poner los retratos de Huerta o de Zapata, y organiza una fiesta en honor de sus visitantes. No obstante, el tiempo pasa y la situación se vuelve insostenible. ¿Por quién tomará partido?",
+      "releaseInfo": "1934",
+      "genres": [
+        "Drama",
+        "Bélica"
+      ],
+      "language": "es",
+      "runtime": "85 min",
+      "country": "MX",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "cc-los-tres-huastecos-1948",
+      "type": "movie",
+      "name": "Los tres huastecos",
+      "poster": "https://image.tmdb.org/t/p/w500/3mdmuXkzFciadj9Amy9ejamcDwp.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/ugFxOPHgjY5Q7cRt2UYCi46r7Dt.jpg",
+      "description": "En tres pueblos de la huasteca potosina viven unos trillizos, que fueron separados años atrás: los hermanos Andrade. El de Tamaulipas es dueño de una cantina y padre de una niña a la que ha criado como un macho. Es ateo y pendenciero. De él se dice que es un famoso bandido. El que se estableció en San Luís Potosí es un sacerdote de mucho carácter. El que vive en Veracruz es un capitán del ejército, encargado de atrapar al \"Coyote\", un famoso bandido. Los enredos no se hacen esperar, debido a que las sensaciones de uno afectan a los otros dos. Además por su asombroso parecido, la gente los confunde, ya sea por accidente o intencionalmente a fin de desenmascarar al \"Coyote\" que hábilmente ha inculpado a uno de los Andrade.",
+      "releaseInfo": "1948",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "120 min",
+      "country": "MX",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "cc-el-gavilan-pollero-1951",
+      "type": "movie",
+      "name": "El gavilán pollero",
+      "poster": "https://image.tmdb.org/t/p/w500/2QE06nrMmwS6pnNszBEDIzrzVZR.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w500/2QE06nrMmwS6pnNszBEDIzrzVZR.jpg",
+      "description": "Pedro Infante interpreta a Jose, un vagabundo empedernido, cuya novia de muchos años, Antonia (Lilia Prado), se ve envuelta en sus jugarretas. Cuando ella se cansa del mujeriego de José, toma todas sus ganancias de una carrera de caballos arreglada y lo abandona. Jose se roba el caballo y escapa, y se conoce con Luis (Antonio Badu), quien es un mal hablado, borracho y jugador y con quien establecerá una amistad sellada por un pacto de sangre.",
+      "releaseInfo": "1951",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "language": "es",
+      "runtime": "103 min",
+      "country": "MX",
+      "imdbRating": "8"
+    },
+    {
+      "id": "cc-soy-charro-de-levita-1949",
+      "type": "movie",
+      "name": "Soy Charro de Levita",
+      "poster": "https://image.tmdb.org/t/p/w500/e7IEpKXE7728vfHyDULN1mGv4lq.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/AhPIkWbYelD0ToAoIUQFBFvCILS.jpg",
+      "description": "Tin Tan y Marcelo ayudan a Carmelita a conseguir trabajo en una carpa. Al llegar a un pueblo se encuentran con Enrique, el padre del hijo de Carmelita, a quien quieren casar con Leonor, hija del presidente municipal. Pero Tin Tan pide la mano de éste para Carmelita, motivo por el que se desatará un escándalo.",
+      "releaseInfo": "1949",
+      "genres": [
+        "Comedia"
+      ],
+      "language": "es",
+      "runtime": "110 min",
+      "country": "MX",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "cc-la-oveja-negra-1949",
+      "type": "movie",
+      "name": "La oveja negra",
+      "poster": "https://image.tmdb.org/t/p/w500/d1nM621cd0MOd32H8rU6cVpO3G2.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/srVQjBjJCvoDqjXBUAfYz28WII8.jpg",
+      "description": "En un pueblo del norte, la familia Treviño trata de sobrellevar la irresponsabilidad de don Cruz, el padre, quien es un cúmulo de defectos a diferencia de su hijo Silvano, un joven bondadoso e incapaz de juzgar a su progenitor. Los desatinos de don Cruz lo conducirán inevitablemente a un terrible enfrentamiento con su hijo por un puesto público y por una mujer.",
+      "releaseInfo": "1949",
+      "genres": [
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "104 min",
+      "country": "MX",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "cc-el-seminarista-1949",
+      "type": "movie",
+      "name": "El seminarista",
+      "poster": "https://image.tmdb.org/t/p/w500/xTTvCp0czor6QQ6omLVDkHG03S4.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/mK08YAxQC4BMEDXdmKadAqoWWw9.jpg",
+      "description": "Miguel es seminarista junto con su amigo Toño, van a visitar al tío de Toño quien es un mujeriego y parrandero, el cual reta a Miguel de ser poco hombre. Miguel consigue trabajo enseñando en una escuela de señoritas donde es muy asediado. Finalmente, después de muchas tentaciones, Miguel deja el sacerdocio para casarse y Toño se vuelve sacerdote.",
+      "releaseInfo": "1949",
+      "genres": [
+        "Comedia"
+      ],
+      "language": "es",
+      "runtime": "91 min",
+      "country": "MX",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "cc-la-familia-perez-1949",
+      "type": "movie",
+      "name": "La familia Pérez",
+      "poster": "https://image.tmdb.org/t/p/w500/yMijpFGHehAi7OAnqBwsOhUaPPk.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w500/yMijpFGHehAi7OAnqBwsOhUaPPk.jpg",
+      "description": "Gumaro Pérez debe cumplir todos los caprichos de su esposa, quien se jura dama de sociedad aun cuando los Pérez no son una familia adinerada. Para no quedar mal con su esposa, Gumaro pide un préstamo, pero cuando lo recibe, todos sus compañeros de trabajo se lo quitan ya que a todos les debe dinero Ahora Gumero deberá fingir que sí tiene ese préstamo antes de que su esposa se entere de todo.",
+      "releaseInfo": "1949",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "93 min",
+      "country": "MX",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "cc-el-mago-1949",
+      "type": "movie",
+      "name": "El Mago",
+      "poster": "https://image.tmdb.org/t/p/w500/sjE66tZ9QFfTh65yH98ciFOSBUp.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/5YET9m7TTrKyc5bxG9lzSo29buk.jpg",
+      "description": "Cantinflas es esta vez, un clarividente que ve lo que le ocurrirá a las personas en el futuro y lo que ya les pasó. Pero esta vez no puede ver lo que le está por suceder, cuando le piden que se haga pasar por un príncipe oriental. Muchos y poderosos enemigos intentarán dar muerte al supuesto príncipe.",
+      "releaseInfo": "1949",
+      "genres": [
+        "Comedia"
+      ],
+      "language": "es",
+      "runtime": "100 min",
+      "country": "MX",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "cc-yo-baile-con-don-porfirio-1942",
+      "type": "movie",
+      "name": "Yo bailé con Don Porfirio",
+      "poster": "https://image.tmdb.org/t/p/w500/iLC96jrzV0yQoMou2glH2JH7zwv.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/knRETeqcGYTaZfneX1UovoOjPEv.jpg",
+      "description": "Comedia ligera en la que Mapy Cortés y Joaquín Pardavé unen sus talentos, escrita y dirigida por Gilberto Martínez Solares. Aborda la vida de un par de gemelas provenientes de una familia provinciana que emigra a la ciudad; ahí una de ellas comienza a trabajar en un teatro de revista y ocasionalmente es confundida con su hermana, lo que ocasiona problemas con sus respectivos novios.",
+      "releaseInfo": "1942",
+      "genres": [
+        "Comedia",
+        "Música"
+      ],
+      "language": "es",
+      "runtime": "102 min",
+      "country": "MX",
+      "imdbRating": "6"
+    },
+    {
+      "id": "cc-distinto-amanecer-1943",
+      "type": "movie",
+      "name": "Distinto Amanecer",
+      "poster": "https://image.tmdb.org/t/p/w500/xyjl5HmVBNDVPXXQYxpCvWPYCoM.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/yK9IOCPK20cNuQKOEdr8TVJZO8o.jpg",
+      "description": "Octavio intente demostrar que el líder sindical fue asesinado por órdenes del gobernador. Julieta, una compañera de la universidad, ayudará a Octavio a huir de la policía que lo persigue para arrestarlo.",
+      "releaseInfo": "1943",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Suspense"
+      ],
+      "language": "es",
+      "runtime": "90 min",
+      "country": "MX",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "cc-el-esqueleto-de-la-senora-morales-1960",
+      "type": "movie",
+      "name": "El esqueleto de la señora Morales",
+      "poster": "https://image.tmdb.org/t/p/w500/tiEk8dT46cK2KVFxITIqm0kT3iD.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/yNhbxY6IM3ewszPFZjAdoOH7BUt.jpg",
+      "description": "Clásico del cine mexicano que sigue la historia de un taxidermista que decide esconder el cadáver de su esposa en su propia casa. La trama se desarrolla en una serie de situaciones cómicas y absurdas mientras el protagonista lucha por mantener su secreto.",
+      "releaseInfo": "1960",
+      "genres": [
+        "Comedia",
+        "Crimen",
+        "Terror"
+      ],
+      "language": "es",
+      "runtime": "84 min",
+      "country": "MX",
+      "imdbRating": "8"
+    },
+    {
+      "id": "cc-macario-1960",
+      "type": "movie",
+      "name": "Macario",
+      "poster": "https://image.tmdb.org/t/p/w500/xX9JGtsnXQAR7e1fWkr7zBuQUHN.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/6SKhqqAPrJyPz9Cx1N1jaOBqV0a.jpg",
+      "description": "Un humilde campesino y leñador llamado Macario vive obsesionado por la pobreza que sufre y el temor a la muerte. Debido a la precaria situación al borde de inanición que viven él y su familia comienza a anhelar poder disfrutar de un banquete sin tener que compartirlo con nadie.  En su obstinación decide dejar de comer hasta encontrar un guajolote que él pueda comer solo. Su preocupada mujer le ayuda robando un guajolote y Macario sale a la soledad del bosque para comerlo a escondidas de sus hijos.  En el bosque se encuentra con el diablo, Dios y la Muerte, con quienes debe decidir si les comparte o no de su alimento.",
+      "releaseInfo": "1960",
+      "genres": [
+        "Drama",
+        "Fantasía"
+      ],
+      "language": "es",
+      "runtime": "91 min",
+      "country": "MX",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "cc-hasta-el-viento-tiene-miedo-1968",
+      "type": "movie",
+      "name": "Hasta el viento tiene miedo",
+      "poster": "https://image.tmdb.org/t/p/w500/mhHaWBFoXhDtdQznZIdx5ZoxZLz.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/xC8gdQutqAOmIp048c5reM986jB.jpg",
+      "description": "En un exclusivo internado femenino de dura disciplina y férreo control, Claudia y su grupo de amigas quedan castigadas durante las vacaciones en las instalaciones. Claudia pasa las noches con pesadillas donde un fantasma la atormenta, y a pesar de que incluso la subdirectora de la escuela, la señorita Lucía insiste a la directora, la severa y cruel señorita Bernarda que las alumnas corren peligro, ella insiste en mantener a las alumnas en la escuela, provocando una tragedia.",
+      "releaseInfo": "1968",
+      "genres": [
+        "Misterio",
+        "Terror",
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "88 min",
+      "country": "MX",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "cc-el-libro-de-piedra-1969",
+      "type": "movie",
+      "name": "El libro de piedra",
+      "poster": "https://image.tmdb.org/t/p/w500/jfx0gPzmECyZg1z39wl6MR74Ke1.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/c9QSAjnkMX9KocxexKJp3njQ4qc.jpg",
+      "description": "A petición del acaudalado Eugenio Ruvalcaba, la institutriz Julia Septién es contratada para hacerse cargo de la educación de la pequeña Silvia, hija de Eugenio y de su difunta esposa. La niña se comporta de una manera extraña y afirma jugar con Hugo, la estatua de piedra de un niño leyendo un libro que adorna los jardines de la mansión. Lo que al principio parece un simple juego de la imaginación infantil, se va transformando hasta convertirse en una macabra obsesión...",
+      "releaseInfo": "1969",
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "language": "es",
+      "runtime": "99 min",
+      "country": "MX",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "cc-ensayo-de-un-crimen-1955",
+      "type": "movie",
+      "name": "Ensayo de un crimen",
+      "poster": "https://image.tmdb.org/t/p/w500/dT5gYM1usXWmxfbcD68JBjxKZpH.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/lgNnEQCRGVibL8NYW5pKZFwdQLI.jpg",
+      "description": "Archibaldo de la Cruz ha visto en su infancia morir a su institutriz, alcanzada por una bala perdida, mientras él se escondía en el ropero de su madre. Ya adulto, la muerte de varias mujeres cercanas a él hacen que Archibaldo crea que es un asesino. Su único argumento es que él deseó todas esas muertes y que las mujeres terminaron siendo asesinadas. Interrogado por un juez, Archibaldo desvela su vida y las razones por las que piensa que debe ser juzgado. Desde su particular punto de vista, él es el verdadero culpable de todos esos crímenes.",
+      "releaseInfo": "1955",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Crimen"
+      ],
+      "language": "es",
+      "runtime": "89 min",
+      "country": "MX",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "cc-los-caifanes-1967",
+      "type": "movie",
+      "name": "Los Caifanes",
+      "poster": "https://image.tmdb.org/t/p/w500/5bqviDmyeRntL5kAMNFjEN7Fkyw.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/s8InPXG9h4ZqjAXDdiBpASDpNvo.jpg",
+      "description": "Una pareja a punto de casarse se mezcla con una pandilla de matones en este drama criminal de rutina que subraya la disparidad socioeconómica en la cultura mexicana. La pareja de clase alta viaja junto con forasteros que van de discoteca y recurren a pequeños robos. Después de su aventura, la pareja se pregunta si son adecuados el uno para el otro.",
+      "releaseInfo": "1967",
+      "genres": [
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "95 min",
+      "country": "MX",
+      "imdbRating": "8"
+    },
+    {
+      "id": "cc-la-negra-angustias-1950",
+      "type": "movie",
+      "name": "La negra Angustias",
+      "poster": "https://image.tmdb.org/t/p/w500/ku4oyqQpHvpQF9FqLdXmXS3vxwX.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/r5jTD3P1HMh4DkMyJUKIA6xLPBU.jpg",
+      "description": "La pastora Angustias vive con Crescencia, pero un día su padre se la lleva a un pueblo. Un hombre intenta violarla, ella lo mata y huye. El Picao también quiere abusar de ella y huye con El Huitlacoche. Se hace coronela y apresa al Picao, pero en un tiroteo muere El Huitlacoche y ella se vuelve más aguerrida.",
+      "releaseInfo": "1950",
+      "genres": [
+        "Bélica",
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "82 min",
+      "country": "MX",
+      "imdbRating": "4.9"
+    },
+    {
+      "id": "cc-la-risa-de-la-ciudad-1963",
+      "type": "movie",
+      "name": "La risa de la ciudad",
+      "poster": "https://archive.org/services/img/larisadelaciudad1963gilbertogazcon",
+      "posterShape": "poster",
+      "background": "https://archive.org/services/img/larisadelaciudad1963gilbertogazcon",
+      "description": "Un grupo de marginados vive ilegalmente en un terreno y sus miembros trabajan de criqueros, cantantes y carteristas. Los habitantes se mudan a un conjunto habitacional, debido a un incendio y ahí aprenden nuevos oficios.",
+      "releaseInfo": "1963",
+      "genres": [
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "104 min",
+      "country": "MX",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "cc-el-bolero-de-raquel-1957",
+      "type": "movie",
+      "name": "El bolero de Raquel",
+      "poster": "https://image.tmdb.org/t/p/w500/iwN9u3lpPZvThBFTnXUyxnCYQBa.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/qWamz8Y88lRkTtjZiywQpDBjeDb.jpg",
+      "description": "Cuenta un episodio de la vida de un bolero de amable corazón que se convierte accidentalmente en tutor de un huérfano, pero sin embargo, pasa todo su tiempo y esfuerzo por el bien del niño.",
+      "releaseInfo": "1957",
+      "genres": [
+        "Comedia"
+      ],
+      "language": "es",
+      "runtime": "101 min",
+      "country": "MX",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "cc-el-analfabeto-1961",
+      "type": "movie",
+      "name": "El analfabeto",
+      "poster": "https://image.tmdb.org/t/p/w500/sooOWMEc2YxZmYiMfRLifHhefy4.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/7MyvalERw8gPAZLvuIzp7YSlO7t.jpg",
+      "description": "Inocencio Prieto y Calvo recibe una carta diciéndole que es el heredero de la fortuna de su tío de dos millones de pesos. Al no ser capaz de leer, no tiene idea de quién envió la carta o su contenido. Así que él va a la farmacia porque el farmacéutico puede leer la carta a él. Pero mientras espera ser ayudado ve que una niña puede leer. Él calcula que tiene que ser capaz de descubrir el contenido de la carta por sí mismo y decide que va a guardar la carta y ir a la escuela, y esperar a leer la carta por su cuenta.",
+      "releaseInfo": "1961",
+      "genres": [
+        "Comedia"
+      ],
+      "language": "es",
+      "runtime": "128 min",
+      "country": "MX",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "cc-el-padrecito-1964",
+      "type": "movie",
+      "name": "El padrecito",
+      "poster": "https://image.tmdb.org/t/p/w500/6JFwd5sPetqxOvVc64idZftcSA6.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/9AGFKROeShI8JtO4xLro6HlyVQm.jpg",
+      "description": "El sacerdote padre Sebastián es asignado a una parroquia de San Jerónimo el Alto, donde no es bien recibido por la comunidad, particularmente por el sacerdote residente Padre Damián. El recién llegado poco a poco gana la confianza de la gente a través del humor, pero con firmeza capta sus corazones por salvar la fiesta de la ciudad por la lucha contra un toro cuando el torero contratado no se muestra.",
+      "releaseInfo": "1964",
+      "genres": [
+        "Comedia"
+      ],
+      "language": "es",
+      "runtime": "130 min",
+      "country": "MX",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "cc-su-excelencia-1967",
+      "type": "movie",
+      "name": "Su Excelencia",
+      "poster": "https://image.tmdb.org/t/p/w500/tk8siRaXDF8YRdS1zBD2S4c2O1Z.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/8Bwag72rklgGnGmNfoomkK1kGHg.jpg",
+      "description": "Lopitos, que es horriblemente ineficaz, pero rápido de ingenio, está invitado (a causa de la superstición del actual embajador alrededor de 13 sentado a una comida) a un banquete con la asistencia de los embajadores de ambas superpotencias. Después de la noticia de una serie de golpes de estado en Los Cocos llega durante toda la comida, Lopitos se convierte en el embajador oficial. En una cumbre de líderes mundiales, los representantes de las dos superpotencias del mundo cortejan las lealtades de los diplomáticos del tercer mundo para inclinar el equilibrio del poder global en su favor. El último diplomático que permaneció sin alineación, Lopitos en lugar harangues las superpotencias por violar los derechos de los países en desarrollo a la libre determinación, hablando con ellos con su punto de vista como un ciudadano no como embajador porque organizó su fallecimiento como embajador un día antes de su discurso.",
+      "releaseInfo": "1967",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "134 min",
+      "country": "MX",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "cc-un-quijote-sin-mancha-1969",
+      "type": "movie",
+      "name": "Un Quijote sin mancha",
+      "poster": "https://image.tmdb.org/t/p/w500/fH8sscMwy7qNAL4FC1t5sN8FUP4.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/4hMrwgZAaO3PTCGkuJFj10OdVdU.jpg",
+      "description": "Un abogado que trata de fijar problemas de todo el mundo, en cambio causa problemas, que siempre terminan en situaciones graciosas.",
+      "releaseInfo": "1969",
+      "genres": [
+        "Comedia"
+      ],
+      "language": "es",
+      "runtime": "100 min",
+      "country": "MX",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "cc-el-barrendero-1982",
+      "type": "movie",
+      "name": "El barrendero",
+      "poster": "https://image.tmdb.org/t/p/w500/nRi5BXDpBRKFhHQYUKvUGS3Y5D0.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/osiVla253BJvRXWWuzdkoW55BL0.jpg",
+      "description": "Un alegre barrendero,  baila mientras recolecta basura, y las criadas del vecindario se ponen celosas porque invita a otra mujer.",
+      "releaseInfo": "1982",
+      "genres": [
+        "Comedia"
+      ],
+      "language": "es",
+      "runtime": "113 min",
+      "country": "MX",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "cc-conserje-en-condominio-1974",
+      "type": "movie",
+      "name": "Conserje en Condominio",
+      "poster": "https://image.tmdb.org/t/p/w500/7Sqt5XWnT9PJh5YNS0eupTg3nKO.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/yhb064cdjAAG89HAO7Me6HEsHXs.jpg",
+      "description": "Después de leer en el periódico, Úrsulo corre a buscar empleo. Es el puesto de vigilante de un edificio de apartamentos de lujo habitado por personas más heterogéneas: el modelo profesional, el espiritualista, hippies y todos se vuelven a él para resolver sus problemas. Pero alguien en el edificio, secuestró a una persona importante y Úrsulo se convierte en un investigador privado.",
+      "releaseInfo": "1974",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "118 min",
+      "country": "MX",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "cc-escuela-de-rateros-1958",
+      "type": "movie",
+      "name": "Escuela de rateros",
+      "poster": "https://image.tmdb.org/t/p/w500/ink49nv7Rj90ttbIi7dOPm1zvvi.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/lUWy6JIs3HF8m9VGVvZN20Ol773.jpg",
+      "description": "Un ladrón de joyas quiere obligar a su examigo y cómplice Victor, quien ahora es un actor y violinista en cometer un robo juntos.",
+      "releaseInfo": "1958",
+      "genres": [
+        "Comedia",
+        "Crimen"
+      ],
+      "language": "es",
+      "runtime": "95 min",
+      "country": "MX",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "cc-tizoc-1957",
+      "type": "movie",
+      "name": "Tizoc",
+      "poster": "https://image.tmdb.org/t/p/w500/ljEXzxsLSe6Lrs4HDmcpZU1zluX.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/A1olW7VVLM5TTaRNUenN3UjMoF5.jpg",
+      "description": "La historia de un indio que da la vida por amor a una mujer blanca, confundiéndola por su belleza con la Vírgen María, luchando contra la sociedad, los prejuicios y la raza. El cree que ella se va a casar con él cuando ella le regala su pañuelo, costumbre dentro de su pueblo indio.",
+      "releaseInfo": "1957",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "language": "es",
+      "runtime": "1 min",
+      "country": "MX",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "cc-el-inocente-1956",
+      "type": "movie",
+      "name": "El inocente",
+      "poster": "https://image.tmdb.org/t/p/w500/8UyuXUT4ybcxQFdb7cTmFcBWmGJ.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/9chLVCUCyezoJr2kLNwRM47IhOo.jpg",
+      "description": "Después de una pelea con su novio en la víspera de Año Nuevo, Mané conduce su automóvil desde la ciudad de México a Cuernavaca para visitar a sus padres en su casa de campo. El auto se descompone en la carretera y Mané tiene que pedir ayuda.\r El mecánico Cruci llega y, después de probar el auto, le ofrece a Mané un paseo en su motocicleta. De vuelta en la casa de Mané, ella lo invita a tomar unas copas para celebrar la víspera de Año Nuevo, se emborrachan y, a la mañana siguiente, llegan los padres de Mané y los encuentran durmiendo juntos.  Sin saber lo que pasó, Mane y Cruci se ven obligados a casarse contra su voluntad.",
+      "releaseInfo": "1956",
+      "genres": [
+        "Comedia",
+        "Música",
+        "Romance"
+      ],
+      "language": "es",
+      "runtime": "99 min",
+      "country": "MX",
+      "imdbRating": "7.1"
+    }
+  ]
+}

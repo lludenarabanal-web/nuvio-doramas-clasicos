@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "720p · Español",
+      "description": "93 min · 1964 MB · HTTP directo",
+      "url": "https://archive.org/download/la-ciudad-no-es-para-mi-hd/La%20ciudad%20no%20es%20para%20m%C3%AD%20HD.mp4",
+      "quality": "720p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

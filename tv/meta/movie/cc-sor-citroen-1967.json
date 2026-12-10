@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-sor-citroen-1967",
+    "type": "movie",
+    "name": "Sor Citroen",
+    "poster": "https://image.tmdb.org/t/p/w500/onCW28gMja6xGCJLwzbqJtxSUXH.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/23CnZOVFQRwe0vflKYiBOif5YKg.jpg",
+    "description": "Madrid, España. Cuando una comunidad religiosa que regenta un orfanato compra un coche, la vivaracha e intrépida hermana Tomasa acepta la tarea de ponerse al volante.",
+    "releaseInfo": "1967",
+    "genres": [
+      "Comedia"
+    ],
+    "language": "es",
+    "runtime": "84 min",
+    "country": "ES",
+    "imdbRating": "6.2"
+  }
+}

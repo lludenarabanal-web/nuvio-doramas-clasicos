@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-la-ciudad-no-es-para-mi-1966",
+    "type": "movie",
+    "name": "La ciudad no es para mí",
+    "poster": "https://image.tmdb.org/t/p/w500/72PHgoS36On1BCowkff4DeTYdw2.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/yykBTeS8oaPg0M3NkUaajDPeQ06.jpg",
+    "description": "Un viudo de pueblo se va a vivir a la ciudad con su hijo, un médico famoso y su familia, pero no puede adaptarse al ambiente en que éstos se desenvuelven. Eduardo Fajardo, Francisco Martínez Soria, Doris Coll, Cristina Galbó, José Sacristán. Dirigida por Pedro Lazaga.",
+    "releaseInfo": "1966",
+    "genres": [
+      "Comedia"
+    ],
+    "language": "es",
+    "runtime": "92 min",
+    "country": "ES",
+    "imdbRating": "6.3"
+  }
+}

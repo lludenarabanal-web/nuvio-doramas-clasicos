@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "720p · Español",
+      "description": "94 min · 420 MB · HTTP directo",
+      "url": "https://archive.org/download/los-caifanes-1967/Pelicula%20Completa%20-%20Los%20Caifanes%20(1967)%20HD%20720p.mp4",
+      "quality": "720p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

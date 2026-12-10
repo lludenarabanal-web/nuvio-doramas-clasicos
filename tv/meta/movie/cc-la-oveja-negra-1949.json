@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-la-oveja-negra-1949",
+    "type": "movie",
+    "name": "La oveja negra",
+    "poster": "https://image.tmdb.org/t/p/w500/d1nM621cd0MOd32H8rU6cVpO3G2.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/srVQjBjJCvoDqjXBUAfYz28WII8.jpg",
+    "description": "En un pueblo del norte, la familia Treviño trata de sobrellevar la irresponsabilidad de don Cruz, el padre, quien es un cúmulo de defectos a diferencia de su hijo Silvano, un joven bondadoso e incapaz de juzgar a su progenitor. Los desatinos de don Cruz lo conducirán inevitablemente a un terrible enfrentamiento con su hijo por un puesto público y por una mujer.",
+    "releaseInfo": "1949",
+    "genres": [
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "104 min",
+    "country": "MX",
+    "imdbRating": "7.8"
+  }
+}

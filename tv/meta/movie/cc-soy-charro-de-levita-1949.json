@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-soy-charro-de-levita-1949",
+    "type": "movie",
+    "name": "Soy Charro de Levita",
+    "poster": "https://image.tmdb.org/t/p/w500/e7IEpKXE7728vfHyDULN1mGv4lq.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/AhPIkWbYelD0ToAoIUQFBFvCILS.jpg",
+    "description": "Tin Tan y Marcelo ayudan a Carmelita a conseguir trabajo en una carpa. Al llegar a un pueblo se encuentran con Enrique, el padre del hijo de Carmelita, a quien quieren casar con Leonor, hija del presidente municipal. Pero Tin Tan pide la mano de éste para Carmelita, motivo por el que se desatará un escándalo.",
+    "releaseInfo": "1949",
+    "genres": [
+      "Comedia"
+    ],
+    "language": "es",
+    "runtime": "110 min",
+    "country": "MX",
+    "imdbRating": "6.7"
+  }
+}

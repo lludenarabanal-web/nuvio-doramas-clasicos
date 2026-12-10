@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "cc-el-angel-exterminador-1962",
+    "type": "movie",
+    "name": "El ángel exterminador",
+    "poster": "https://image.tmdb.org/t/p/w500/x68Bah39Oe6cQ33BAAVP7YlhCiQ.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/wJ4HyVZsbZRWH7BS3bLZsvO31rZ.jpg",
+    "description": "Después de una cena en la mansión de los Nóbile, los invitados descubren que, por razones inexplicables, no pueden salir del lugar. Al prolongarse la situación durante varios días, la cortesía en el trato deja paso al más primitivo y brutal instinto de supervivencia. Una parábola sobre la descomposición de una clase social encerrada en sí misma.",
+    "releaseInfo": "1962",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Fantasía"
+    ],
+    "language": "es",
+    "runtime": "93 min",
+    "country": "MX",
+    "imdbRating": "7.9"
+  }
+}

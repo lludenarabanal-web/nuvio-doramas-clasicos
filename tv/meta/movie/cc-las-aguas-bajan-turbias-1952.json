@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "cc-las-aguas-bajan-turbias-1952",
+    "type": "movie",
+    "name": "Las aguas bajan turbias",
+    "poster": "https://image.tmdb.org/t/p/w500/sktRpfW4ga69nmnW637ApAwncfL.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/8PwHorTc9fNKDSfi9sEXWqbjvnf.jpg",
+    "description": "Los hermanos Santos y Rufino Peralta se emplean como trabajadores en los yerbatales del Alto Paraná. Allí se encontrarán con condiciones infrahumanas de trabajo y la codicia de los patrones. Además, Santos se enfrentará con un capataz por el amor de Amelia. La rebelión va madurando, al tiempo que se va gestando la formación de un sindicato de trabajadores.",
+    "releaseInfo": "1952",
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "language": "es",
+    "runtime": "92 min",
+    "country": "AR",
+    "imdbRating": "7.6"
+  }
+}

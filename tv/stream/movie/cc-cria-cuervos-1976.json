@@ -1,0 +1,34 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "360p · Español",
+      "description": "109 min · 399 MB · HTTP directo",
+      "url": "https://archive.org/download/cria-cuervos-1976_202610/Cr%C3%ADa%20Cuervos%201976.ia.mp4",
+      "quality": "360p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    },
+    {
+      "name": "Internet Archive",
+      "title": "1080p · Español",
+      "description": "110 min · 2145 MB · HTTP directo",
+      "url": "https://archive.org/download/cria.-cuervos.-1976.-spanish.-1080p.-blu-ray.-h-264.-aac-vxt/Cria.Cuervos.1976.SPANISH.1080p.BluRay.H264.AAC-VXT.ia.mp4",
+      "quality": "1080p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

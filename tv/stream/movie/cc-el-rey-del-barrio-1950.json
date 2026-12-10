@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "720p · Español",
+      "description": "99 min · 405 MB · HTTP directo",
+      "url": "https://archive.org/download/el-rey-del-barrio-1950/El%20Rey%20del%20Barrio%20(1950).mp4",
+      "quality": "720p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

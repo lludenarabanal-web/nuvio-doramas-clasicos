@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "cc-ustedes-los-ricos-1948",
+    "type": "movie",
+    "name": "Ustedes los ricos",
+    "poster": "https://image.tmdb.org/t/p/w500/vgqiN2tYYvYN1pCH1CntrJ5pQ92.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/rQbnmkATRS9AIHx4zkwuMi7ioUE.jpg",
+    "description": "Pepe se encuentra con Manuel, el verdadero padre de Chachita, el cual la atrae hacia su casa con dinero y amenazando a Pepe. El Tuerto escapa de prisión y, en venganza con Pepe, causa una explosión en donde muere El Torito, hijo de Pepe, y Manuel, al salvar a Chachita de las llamas.",
+    "releaseInfo": "1948",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "language": "es",
+    "runtime": "125 min",
+    "country": "MX",
+    "imdbRating": "7.8"
+  }
+}

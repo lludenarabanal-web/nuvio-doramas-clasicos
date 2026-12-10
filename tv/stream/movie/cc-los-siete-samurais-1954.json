@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "1080p · Español",
+      "description": "207 min · 6330 MB · HTTP directo",
+      "url": "https://archive.org/download/los-siete-samurais-1954-espanol/Los%20Siete%20Samurais%20(1954)%20Espa%C3%B1ol.mp4",
+      "quality": "1080p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "1080p · Español",
+      "description": "90 min · 1535 MB · HTTP directo",
+      "url": "https://archive.org/download/hasta-el-viento-tiene-miedo-1968_202503/Hasta%20el%20viento%20tiene%20miedo%20-%20(1968).mp4",
+      "quality": "1080p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

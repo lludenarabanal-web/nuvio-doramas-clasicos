@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "cc-tiempos-modernos-1936",
+    "type": "movie",
+    "name": "Tiempos Modernos",
+    "poster": "https://image.tmdb.org/t/p/w500/f3uOJseH4oPEo0Sq7WyQ6IwMG4l.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/kSlO1pHpwQfPQdgVPr7dJiJNtJ8.jpg",
+    "description": "Extenuado por el frenético ritmo de la cadena de montaje, un obrero metalúrgico acaba perdiendo la razón. Después de recuperarse en un hospital, sale y es encarcelado por participar en una manifestación en la que se encontraba por casualidad. En la cárcel, también sin pretenderlo, ayuda a controlar un motín, gracias a lo cual queda en libertad. Una vez fuera, reemprende la lucha por la supervivencia en compañía de una joven huérfana a la que conoce en la calle.",
+    "releaseInfo": "1936",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "language": "es",
+    "runtime": "87 min",
+    "country": "US",
+    "imdbRating": "8.3"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "360p · Español",
+      "description": "101 min · 600 MB · HTTP directo",
+      "url": "https://archive.org/download/ELBOLERODERAQUEL/EL%20BOLERO%20DE%20RAQUEL.mp4",
+      "quality": "360p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    },
+    {
+      "name": "Internet Archive",
+      "title": "1080p · Español",
+      "description": "102 min · 4487 MB · HTTP directo",
+      "url": "https://archive.org/download/el-bolero-de-raquel-1957/El%20Bolero%20de%20Raquel%201957.ia.mp4",
+      "quality": "1080p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

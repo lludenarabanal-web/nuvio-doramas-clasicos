@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-el-seminarista-1949",
+    "type": "movie",
+    "name": "El seminarista",
+    "poster": "https://image.tmdb.org/t/p/w500/xTTvCp0czor6QQ6omLVDkHG03S4.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/mK08YAxQC4BMEDXdmKadAqoWWw9.jpg",
+    "description": "Miguel es seminarista junto con su amigo Toño, van a visitar al tío de Toño quien es un mujeriego y parrandero, el cual reta a Miguel de ser poco hombre. Miguel consigue trabajo enseñando en una escuela de señoritas donde es muy asediado. Finalmente, después de muchas tentaciones, Miguel deja el sacerdocio para casarse y Toño se vuelve sacerdote.",
+    "releaseInfo": "1949",
+    "genres": [
+      "Comedia"
+    ],
+    "language": "es",
+    "runtime": "91 min",
+    "country": "MX",
+    "imdbRating": "6.3"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "cc-vuelven-los-garcia-1947",
+    "type": "movie",
+    "name": "Vuelven los García",
+    "poster": "https://image.tmdb.org/t/p/w500/wD8Teoqz0hMzthl31psTT1EKfrd.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/sRNAtRJcM6cicH8gentPsXVt279.jpg",
+    "description": "Dos familias resentidas, dos jóvenes que se aman. Deberán elegir entre el honor de su apellido, la lealtad entre primos y el amor que nace en sus corazones. Historia llena de dolor, suspenso y amor.",
+    "releaseInfo": "1947",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "language": "es",
+    "runtime": "113 min",
+    "country": "MX",
+    "imdbRating": "6.6"
+  }
+}

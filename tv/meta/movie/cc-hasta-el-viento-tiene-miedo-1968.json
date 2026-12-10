@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "cc-hasta-el-viento-tiene-miedo-1968",
+    "type": "movie",
+    "name": "Hasta el viento tiene miedo",
+    "poster": "https://image.tmdb.org/t/p/w500/mhHaWBFoXhDtdQznZIdx5ZoxZLz.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/xC8gdQutqAOmIp048c5reM986jB.jpg",
+    "description": "En un exclusivo internado femenino de dura disciplina y férreo control, Claudia y su grupo de amigas quedan castigadas durante las vacaciones en las instalaciones. Claudia pasa las noches con pesadillas donde un fantasma la atormenta, y a pesar de que incluso la subdirectora de la escuela, la señorita Lucía insiste a la directora, la severa y cruel señorita Bernarda que las alumnas corren peligro, ella insiste en mantener a las alumnas en la escuela, provocando una tragedia.",
+    "releaseInfo": "1968",
+    "genres": [
+      "Misterio",
+      "Terror",
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "88 min",
+    "country": "MX",
+    "imdbRating": "7.8"
+  }
+}

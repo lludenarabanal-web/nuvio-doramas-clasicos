@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "cc-el-halcon-maltes-1941",
+    "type": "movie",
+    "name": "El halcón maltés",
+    "poster": "https://image.tmdb.org/t/p/w500/zFs0brybfDHNwpfXQVyjFyam8uw.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/5lMm0MmAviP6DF45nxBVOT9LCwK.jpg",
+    "description": "El detective privado Sam Spade toma un caso que le lleva a conocer a tres excéntricos criminales en busca de una estatuilla de valor incalculable.",
+    "releaseInfo": "1941",
+    "genres": [
+      "Misterio",
+      "Crimen",
+      "Suspense"
+    ],
+    "language": "es",
+    "runtime": "101 min",
+    "country": "US",
+    "imdbRating": "7.7"
+  }
+}

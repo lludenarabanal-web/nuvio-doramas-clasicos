@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "cc-los-tres-huastecos-1948",
+    "type": "movie",
+    "name": "Los tres huastecos",
+    "poster": "https://image.tmdb.org/t/p/w500/3mdmuXkzFciadj9Amy9ejamcDwp.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/ugFxOPHgjY5Q7cRt2UYCi46r7Dt.jpg",
+    "description": "En tres pueblos de la huasteca potosina viven unos trillizos, que fueron separados años atrás: los hermanos Andrade. El de Tamaulipas es dueño de una cantina y padre de una niña a la que ha criado como un macho. Es ateo y pendenciero. De él se dice que es un famoso bandido. El que se estableció en San Luís Potosí es un sacerdote de mucho carácter. El que vive en Veracruz es un capitán del ejército, encargado de atrapar al \"Coyote\", un famoso bandido. Los enredos no se hacen esperar, debido a que las sensaciones de uno afectan a los otros dos. Además por su asombroso parecido, la gente los confunde, ya sea por accidente o intencionalmente a fin de desenmascarar al \"Coyote\" que hábilmente ha inculpado a uno de los Andrade.",
+    "releaseInfo": "1948",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "120 min",
+    "country": "MX",
+    "imdbRating": "8.3"
+  }
+}

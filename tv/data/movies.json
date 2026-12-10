@@ -1,0 +1,2197 @@
+{
+  "baseUrl": "https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv",
+  "catalogs": [
+    {
+      "id": "cine-mexicano",
+      "name": "Cine Mexicano Clásico"
+    },
+    {
+      "id": "cine-mundo",
+      "name": "Clásicos del Mundo"
+    }
+  ],
+  "movies": [
+    {
+      "id": "cc-ahi-esta-el-detalle-1940",
+      "catalog": "cine-mexicano",
+      "title": "Ahí está el detalle",
+      "originalTitle": "Ahí está el detalle",
+      "year": 1940,
+      "tmdbId": 69060,
+      "description": "La confusión entre el perro \"Bobby\" y un gángster del mismo nombre desencadena una serie de enredos entre un celoso marido, su nerviosa esposa, una pícara criada, una esposa abandonada con ocho hijos y el singular Cantinflas.",
+      "poster": "https://image.tmdb.org/t/p/w500/AjD4TxqHiDxO6SYdWfPeS0ZVkVd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uO3SbVLMJDltwD7tPFeXUHvzUP5.jpg",
+      "runtime": 112,
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 8.2,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 109,
+          "sizeMB": 603,
+          "url": "https://archive.org/download/ahiestaeldetalle1940/ah%C3%AD%20est%C3%A1%20el%20detalle.1940.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-nosotros-los-pobres-1948",
+      "catalog": "cine-mexicano",
+      "title": "Nosotros los pobres",
+      "originalTitle": "Nosotros los pobres",
+      "year": 1948,
+      "tmdbId": 53510,
+      "description": "El humilde carpintero Pepe \"El Toro\" vive las alegrías y sinsabores de la pobreza junto a su hija Chachita, su madre paralítica y su novia Celia \"La Chorreada\". Ayudados por un pintoresco grupo de vecinos y amigos, Pepe y su familia librarán una ardua batalla contra la injusticia cuando él es acusado de un asesinato que no cometió.",
+      "poster": "https://image.tmdb.org/t/p/w500/ApnG8a3kNHyOUhuUjs2Zt2i24wC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qxncAxaSl8LztlPXUQXxawBgTrh.jpg",
+      "runtime": 128,
+      "genres": [
+        "Drama"
+      ],
+      "rating": 8.2,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "1080p",
+          "duration": 124,
+          "sizeMB": 1293,
+          "url": "https://archive.org/download/nosotros-los-pobres-1948/Nosotros%20los%20pobres%20(1948).ia.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-ustedes-los-ricos-1948",
+      "catalog": "cine-mexicano",
+      "title": "Ustedes los ricos",
+      "originalTitle": "Ustedes los ricos",
+      "year": 1948,
+      "tmdbId": 30327,
+      "description": "Pepe se encuentra con Manuel, el verdadero padre de Chachita, el cual la atrae hacia su casa con dinero y amenazando a Pepe. El Tuerto escapa de prisión y, en venganza con Pepe, causa una explosión en donde muere El Torito, hijo de Pepe, y Manuel, al salvar a Chachita de las llamas.",
+      "poster": "https://image.tmdb.org/t/p/w500/vgqiN2tYYvYN1pCH1CntrJ5pQ92.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rQbnmkATRS9AIHx4zkwuMi7ioUE.jpg",
+      "runtime": 125,
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "rating": 7.8,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 125,
+          "sizeMB": 746,
+          "url": "https://archive.org/download/Ustedes.Los.Ricos/Ustedes.Los.Ricos.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-pepe-el-toro-1953",
+      "catalog": "cine-mexicano",
+      "title": "Pepe El Toro",
+      "originalTitle": "Pepe El Toro",
+      "year": 1953,
+      "tmdbId": 30324,
+      "description": "La vida sencilla y los valores de lealtad y solidaridad de la gente humilde en el ambiente del boxeo profesional, son la trama de esta película, donde Pepe el Toro muestra el esfuerzo y las tragedias que se viven en esta profesión.",
+      "poster": "https://image.tmdb.org/t/p/w500/vsJRIFfCFBo4aesXTcv8QRGIC5B.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zpBrbGFamyqyawXbMjlcXFKbnXo.jpg",
+      "runtime": 120,
+      "genres": [
+        "Drama"
+      ],
+      "rating": 6.5,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "360p",
+          "duration": 108,
+          "sizeMB": 514,
+          "url": "https://archive.org/download/pepe-el-toro-1953/Pepe%20El%20Toro%20(1953).mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-los-tres-garcia-1947",
+      "catalog": "cine-mexicano",
+      "title": "Los tres García",
+      "originalTitle": "Los tres García",
+      "year": 1947,
+      "tmdbId": 101287,
+      "description": "En el pueblo de San Luis de la Paz viven Luis Antonio (Pedro Infante), José Luis (Abel Salazar) y Luis Manuel (Víctor Manuel Mendoza) García, tres primos pendencieros que únicamente entran en orden cuando su abuela, la enérgica doña Luisa (Sara García), los agarra a bastonazos. La llegada de Lupita Smith (Marga López), prima de los muchachos nacida en los Estados Unidos, desata la competencia entre ellos por conquistar a su rubia pariente. Además, una venganza familiar enfrenta a los García con los temibles primos López.",
+      "poster": "https://image.tmdb.org/t/p/w500/maNjNWwVJdG3dBf3XEJeCLJ1Ryr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lHadWN9AM8EovBAGsH73rOpY4q0.jpg",
+      "runtime": 118,
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "rating": 8.2,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "240p",
+          "duration": 109,
+          "sizeMB": 185,
+          "url": "https://archive.org/download/LosTresGarciaPEDROINFANTE/Los%20Tres%20Garcia%20-%20PEDRO%20INFANTE.mp4"
+        },
+        {
+          "name": "Internet Archive",
+          "title": "Español (colorizado)",
+          "lang": "Español (colorizado)",
+          "quality": "1080p",
+          "duration": 111,
+          "sizeMB": 7045,
+          "url": "https://archive.org/download/los-tres-garcia-1947edition-color/Los%20Tres%20Garcia%20(1947)%7Bedition-COLOR%7D.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-vuelven-los-garcia-1947",
+      "catalog": "cine-mexicano",
+      "title": "Vuelven los García",
+      "originalTitle": "Vuelven los García",
+      "year": 1947,
+      "tmdbId": 101271,
+      "description": "Dos familias resentidas, dos jóvenes que se aman. Deberán elegir entre el honor de su apellido, la lealtad entre primos y el amor que nace en sus corazones. Historia llena de dolor, suspenso y amor.",
+      "poster": "https://image.tmdb.org/t/p/w500/wD8Teoqz0hMzthl31psTT1EKfrd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sRNAtRJcM6cicH8gentPsXVt279.jpg",
+      "runtime": 113,
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "rating": 6.6,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 108,
+          "sizeMB": 642,
+          "url": "https://archive.org/download/pedroinfantevuelvenlosgarcia/Pedro%20Infante%20Vuelven%20Los%20Garcia.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-dos-tipos-de-cuidado-1953",
+      "catalog": "cine-mexicano",
+      "title": "Dos tipos de cuidado",
+      "originalTitle": "Dos tipos de cuidado",
+      "year": 1953,
+      "tmdbId": 120301,
+      "description": "Dos amigos rancheros están enamorados de dos jovencitas del pueblo. Pedro ama a María, hermana de Jorge, quien está enamorado de Rosario, la hija de un abonero árabe. Jorge tiene que irse del pueblo y al regresar un año después encuentra a Pedro casado con Rosario. Despechado, Jorge trata de arruinar a su ex-amigo y rival sin sospechar que todo el embrollo es producto de la nobleza de Pedro.",
+      "poster": "https://image.tmdb.org/t/p/w500/syNdsQL5kSFAlaiaNBV0Kb1dJ7r.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7UCuHP7UXMwRCoFd5j56dvLnDP6.jpg",
+      "runtime": 111,
+      "genres": [
+        "Comedia",
+        "Música",
+        "Romance"
+      ],
+      "rating": 8.5,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 109,
+          "sizeMB": 610,
+          "url": "https://archive.org/download/dos-tipos-de-cuidado-1953edition-60-fps/DOS%20TIPOS%20DE%20CUIDADO(1953)%7Bedition-60FPS%7D.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-rey-del-barrio-1950",
+      "catalog": "cine-mexicano",
+      "title": "El rey del barrio",
+      "originalTitle": "El rey del barrio",
+      "year": 1950,
+      "tmdbId": 118003,
+      "description": "Un ferrocarrilero de buen corazón y desinteresado lleva una vida sorprendente en paralelo: es líder de una banda de ladrones y es experto en el arte del disfraz. Es hábil con las manos y es irresistible para las mujeres. Sin embargo, su vida se vuelve aún más complicada cuando Nena, una mujer excéntrica y adinerada, se enamora perdidamente de él y quiere casarse.",
+      "poster": "https://image.tmdb.org/t/p/w500/7UFaB1yqgQBAS4o7hXHojfVNqyX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ghJPRcW7cnWnPGkomW8vEgAOXYP.jpg",
+      "runtime": 98,
+      "genres": [
+        "Comedia",
+        "Crimen"
+      ],
+      "rating": 8.4,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "720p",
+          "duration": 99,
+          "sizeMB": 405,
+          "url": "https://archive.org/download/el-rey-del-barrio-1950/El%20Rey%20del%20Barrio%20(1950).mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-calabacitas-tiernas-1949",
+      "catalog": "cine-mexicano",
+      "title": "Calabacitas Tiernas",
+      "originalTitle": "Calabacitas Tiernas (¡Ay qué bonitas piernas!)",
+      "year": 1949,
+      "tmdbId": 120300,
+      "description": "Accidentalmente, Tin Tan se relaciona con un pícaro empresario arruinado que lo hace pasar por sí mismo para evitar dar la cara ante sus acreedores. En su nueva personalidad, Tin Tan monta un espectáculo musical con hermosas chicas.",
+      "poster": "https://image.tmdb.org/t/p/w500/7GLtooRW6rk15DWvSgzrwQAt3s6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/j9P2Ih4aMmaEPc0hOBRA5e2aLNR.jpg",
+      "runtime": 101,
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 6.3,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "240p",
+          "duration": 96,
+          "sizeMB": 310,
+          "url": "https://archive.org/download/y-2mate.com-tin-tan-calabacitas-tiernas-1948-360p/y2mate.com%20-%20TIN%20TAN%20%20%20Calabacitas%20Tiernas%201948_360p.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-portero-1950",
+      "catalog": "cine-mexicano",
+      "title": "El Portero",
+      "originalTitle": "El Portero",
+      "year": 1950,
+      "tmdbId": 82778,
+      "description": "El portero de un popular edificio es un hombre muy generoso, siempre dispuesto a ayudar a todo el mundo. Esta enamorado de María Rosa, una joven inválida y hace lo imposible hasta conseguir que la operen y recupere la movilidad; pero la joven esta enamorada de un apuesto teniente.",
+      "poster": "https://image.tmdb.org/t/p/w500/eK4yWDnNCDUIRkSbufSlcmRF98W.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2kTDOKW5mEqPbKKTJUkjr85dFvz.jpg",
+      "runtime": 113,
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 7.8,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "240p",
+          "duration": 112,
+          "sizeMB": 328,
+          "url": "https://archive.org/download/ELPORTERO/EL%20PORTERO.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-si-yo-fuera-diputado-1952",
+      "catalog": "cine-mexicano",
+      "title": "Si yo fuera diputado",
+      "originalTitle": "Si yo fuera diputado",
+      "year": 1952,
+      "tmdbId": 41300,
+      "description": "Cantinflas es un singular barbero (peluquero en otras zonas de Latinoamérica), quien intercambia con un anciano vecino de profesión abogado, lecciones de leyes a cambio de cortes de cabello y rasuradas. Éste le propone asesoramiento para defender en los tribunales a los desfavorecidos del barrio. Su éxito le procura los votos de diputado, ya que el otro candidato, don Próculo, no es aceptado por nadie más que por sus propios guardaespaldas. Don Próculo hará uso de cuanta artimaña conozca para ganar las elecciones por la Diputación, y también por el cariño de \"Sarita\"",
+      "poster": "https://image.tmdb.org/t/p/w500/qh9FQJxmPKCXSmJkll7bhd8TBzx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oNAf3P2qxcQp02AmcZJvOiHNMsI.jpg",
+      "runtime": 95,
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 7.4,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "360p",
+          "duration": 96,
+          "sizeMB": 274,
+          "url": "https://archive.org/download/si-yo-fuera-diputado-1952_202008/Si%20Yo%20Fuera%20Diputado%201952.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-profe-1971",
+      "catalog": "cine-mexicano",
+      "title": "El Profe",
+      "originalTitle": "El profe",
+      "year": 1971,
+      "tmdbId": 45192,
+      "description": "Cantinflas es un profesor enviado a una pequeña ciudad en el medio de la nada, en donde pide una escuela para poder enseñar. Acaba de darle la mano a la ciudad. Cuando llega llega a conocer a los líderes corruptos que a través de la película tratan de hacerle salir. A pesar de que está siendo acosado se puede ver lo mucho que se preocupa por los niños y sus circunstancias. Él se ocupa de los problemas mediante el uso de sus comentarios hilarantes.",
+      "poster": "https://image.tmdb.org/t/p/w500/9UJIzv7raCVIcZMuUfsvkgXW6lW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3wGH8zyy8mZTJbklkjI3iyncomW.jpg",
+      "runtime": 117,
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Familia"
+      ],
+      "rating": 7.9,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 121,
+          "sizeMB": 694,
+          "url": "https://archive.org/download/cantinflas-el-profe-1971/Cantinflas%20El%20profe%20(1971).mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-vamonos-con-pancho-villa-1936",
+      "catalog": "cine-mexicano",
+      "title": "¡Vámonos con Pancho Villa!",
+      "originalTitle": "¡Vámonos con Pancho Villa!",
+      "year": 1936,
+      "tmdbId": 106266,
+      "description": "Los Leones de San Pablo, seis valientes campesinos, decidieron unirse al ejército de Pancho Villa para ayudar a poner fin al sufrimiento en su comunidad durante la Revolución Mexicana de 1910. Juntos, soportarán las tragedias y dificultades de una guerra civil.",
+      "poster": "https://image.tmdb.org/t/p/w500/dRGfPAvdAOdOvYCr6Rqw4V91073.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dfS4SsJdyhZpfucy7xv8VSWDhx.jpg",
+      "runtime": 92,
+      "genres": [
+        "Bélica",
+        "Aventura",
+        "Drama"
+      ],
+      "rating": 6.9,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 87,
+          "sizeMB": 585,
+          "url": "https://archive.org/download/vamonos-con-pancho-villa/Vamonos_con_Pancho_Villa.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-alla-en-el-rancho-grande-1936",
+      "catalog": "cine-mexicano",
+      "title": "Allá en el Rancho Grande",
+      "originalTitle": "Allá en el Rancho Grande",
+      "year": 1936,
+      "tmdbId": 240633,
+      "description": "Historia del romance entre el caporal de una hacienda y una joven huérfana a la cual también pretende el dueño de la hacienda",
+      "poster": "https://image.tmdb.org/t/p/w500/5n4UGrxTKLdXXZAnW2lOxRmUo2M.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cD5nuNa1VHa6osEej9LJ1VnTIny.jpg",
+      "runtime": 95,
+      "genres": [
+        "Comedia",
+        "Música",
+        "Drama"
+      ],
+      "rating": 6,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 99,
+          "sizeMB": 1067,
+          "url": "https://archive.org/download/alla-en-el-rancho-grande/All%C3%A1%20en%20el%20rancho%20grande.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-rio-escondido-1948",
+      "catalog": "cine-mexicano",
+      "title": "Río escondido",
+      "originalTitle": "Río escondido",
+      "year": 1948,
+      "tmdbId": 119793,
+      "description": "El presidente ordena a la maestra rural Rosaura ir a trabajar al pueblo de Río Escondido donde se enfrentará con diferentes obstáculos que querrán impedir que cumpla su trabajo. El cacique la pretende y comienza a verse envuelta en muchos problemas pero su único objetivo será cumplir con la encomienda impuesta por el presidente.",
+      "poster": "https://image.tmdb.org/t/p/w500/mYTBLf8YaAYVQLfIS38A4TaMhxx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6NmVVIvESy76dbF6w5xKNPju1rz.jpg",
+      "runtime": 110,
+      "genres": [
+        "Drama"
+      ],
+      "rating": 6.2,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "360p",
+          "duration": 103,
+          "sizeMB": 173,
+          "url": "https://archive.org/download/rioescondido/pelicula-rio-escondido-con-maria-felix-y-carlos-lopez-moctezuma-cine-de-oro-mexicano-ytmp4.savetube.vip.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-enamorada-1946",
+      "catalog": "cine-mexicano",
+      "title": "Enamorada",
+      "originalTitle": "Enamorada",
+      "year": 1946,
+      "tmdbId": 115301,
+      "description": "Durante la Revolución Mexicana, un general se enamora de la hija de un aristócrata en la ciudad que está ocupando.",
+      "poster": "https://image.tmdb.org/t/p/w500/z5sBg8hIvXz1zi6aPsP1Jbyetm4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/w9u18uS6xaSxmJuMl5K7fUXijUK.jpg",
+      "runtime": 99,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Bélica"
+      ],
+      "rating": 7.8,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "1080p",
+          "duration": 97,
+          "sizeMB": 1230,
+          "url": "https://archive.org/download/enamorada_202604/Enamorada.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-salon-mexico-1949",
+      "catalog": "cine-mexicano",
+      "title": "Salón México",
+      "originalTitle": "Salón México",
+      "year": 1949,
+      "tmdbId": 117457,
+      "description": "Mercedes trabaja como cabaretera en el \"Salón México\" para sostener los estudios de Beatriz, su hermana menor, en un exclusivo colegio de señoritas. Beatriz no sospecha a qué se dedica Mercedes y sueña con casarse con Roberto, un joven piloto del Escuadrón 201, hijo de la directora del colegio. Los problemas se presentan cuando Mercedes y Paco, su explotador, ganan un concurso de danzón. Paco se niega a compartir el premio y Mercedes, desesperada, roba el dinero mientras él duerme.",
+      "poster": "https://image.tmdb.org/t/p/w500/kuxCD96B8kcDfMup0Js8GAfDmoX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z8ETCWfqkEmqO7lg6bq3vZ6gXUZ.jpg",
+      "runtime": 91,
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "rating": 6.6,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "720p",
+          "duration": 91,
+          "sizeMB": 1432,
+          "url": "https://archive.org/download/salon.-mexico.-1949.1080p.-blu-ray.x-264-yts.-lt/Sal%C3%B3n.M%C3%A9xico.1949.1080p.BluRay.x264-%5BYTS.LT%5D.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-los-olvidados-1950",
+      "catalog": "cine-mexicano",
+      "title": "Los olvidados",
+      "originalTitle": "Los olvidados",
+      "year": 1950,
+      "tmdbId": 800,
+      "description": "Un grupo de delincuentes juveniles vive una vida violenta en los infectos barrios bajos de Ciudad de México; entre ellos Pedro, cuya moralidad es gradualmente corrompida y destruida por los demás.",
+      "poster": "https://image.tmdb.org/t/p/w500/s4Gmh7Vld8NgLI8oZNufbpGD1kV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5jewDz5RxdarX45djYc8kjGa5Ia.jpg",
+      "runtime": 82,
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "rating": 8.1,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "720p",
+          "duration": 81,
+          "sizeMB": 1381,
+          "url": "https://archive.org/download/los.-olvidados.-1950.1080p./Los.Olvidados.1950.1080p.BluRay.x264.AAC-%5BYTS.MX%5D.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-compadre-mendoza-1934",
+      "catalog": "cine-mexicano",
+      "title": "El compadre Mendoza",
+      "originalTitle": "El compadre Mendoza",
+      "year": 1934,
+      "tmdbId": 114626,
+      "description": "En plena Revolución Mexicana, el terrateniente Mendoza se las ingenia para quedar bien tanto con el gobierno como con el grupo revolucionario. Para el primero, es partidario de Huerta. Para el segundo, partidario de Zapata. Según la preferencia política de quien lo visite en su hacienda, manda poner los retratos de Huerta o de Zapata, y organiza una fiesta en honor de sus visitantes. No obstante, el tiempo pasa y la situación se vuelve insostenible. ¿Por quién tomará partido?",
+      "poster": "https://image.tmdb.org/t/p/w500/b56SuoyQWualtXkHmrVN6HROZiD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9gaXGopE4uZMq2CHyCZE2UbdK8o.jpg",
+      "runtime": 85,
+      "genres": [
+        "Drama",
+        "Bélica"
+      ],
+      "rating": 6.7,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "360p",
+          "duration": 81,
+          "sizeMB": 486,
+          "url": "https://archive.org/download/ElCompadreMendoza/El%20compadre%20Mendoza.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-los-tres-huastecos-1948",
+      "catalog": "cine-mexicano",
+      "title": "Los tres huastecos",
+      "originalTitle": "Los tres huastecos",
+      "year": 1948,
+      "tmdbId": 30325,
+      "description": "En tres pueblos de la huasteca potosina viven unos trillizos, que fueron separados años atrás: los hermanos Andrade. El de Tamaulipas es dueño de una cantina y padre de una niña a la que ha criado como un macho. Es ateo y pendenciero. De él se dice que es un famoso bandido. El que se estableció en San Luís Potosí es un sacerdote de mucho carácter. El que vive en Veracruz es un capitán del ejército, encargado de atrapar al \"Coyote\", un famoso bandido. Los enredos no se hacen esperar, debido a que las sensaciones de uno afectan a los otros dos. Además por su asombroso parecido, la gente los confunde, ya sea por accidente o intencionalmente a fin de desenmascarar al \"Coyote\" que hábilmente ha inculpado a uno de los Andrade.",
+      "poster": "https://image.tmdb.org/t/p/w500/3mdmuXkzFciadj9Amy9ejamcDwp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ugFxOPHgjY5Q7cRt2UYCi46r7Dt.jpg",
+      "runtime": 120,
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "rating": 8.3,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 119,
+          "sizeMB": 709,
+          "url": "https://archive.org/download/LosTresHuastecos1948/Los%20Tres%20Huastecos%20-%201948.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-gavilan-pollero-1951",
+      "catalog": "cine-mexicano",
+      "title": "El gavilán pollero",
+      "originalTitle": "El gavilán pollero",
+      "year": 1951,
+      "tmdbId": 324146,
+      "description": "Pedro Infante interpreta a Jose, un vagabundo empedernido, cuya novia de muchos años, Antonia (Lilia Prado), se ve envuelta en sus jugarretas. Cuando ella se cansa del mujeriego de José, toma todas sus ganancias de una carrera de caballos arreglada y lo abandona. Jose se roba el caballo y escapa, y se conoce con Luis (Antonio Badu), quien es un mal hablado, borracho y jugador y con quien establecerá una amistad sellada por un pacto de sangre.",
+      "poster": "https://image.tmdb.org/t/p/w500/2QE06nrMmwS6pnNszBEDIzrzVZR.jpg",
+      "background": "https://image.tmdb.org/t/p/w500/2QE06nrMmwS6pnNszBEDIzrzVZR.jpg",
+      "runtime": 103,
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "rating": 8,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "240p",
+          "duration": 103,
+          "sizeMB": 282,
+          "url": "https://archive.org/download/ElGavilanPolleroSun/El%20Gavilan%20Pollero.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-soy-charro-de-levita-1949",
+      "catalog": "cine-mexicano",
+      "title": "Soy Charro de Levita",
+      "originalTitle": "Soy Charro de Levita",
+      "year": 1949,
+      "tmdbId": 149164,
+      "description": "Tin Tan y Marcelo ayudan a Carmelita a conseguir trabajo en una carpa. Al llegar a un pueblo se encuentran con Enrique, el padre del hijo de Carmelita, a quien quieren casar con Leonor, hija del presidente municipal. Pero Tin Tan pide la mano de éste para Carmelita, motivo por el que se desatará un escándalo.",
+      "poster": "https://image.tmdb.org/t/p/w500/e7IEpKXE7728vfHyDULN1mGv4lq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/AhPIkWbYelD0ToAoIUQFBFvCILS.jpg",
+      "runtime": 110,
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 6.7,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "720p",
+          "duration": 105,
+          "sizeMB": 414,
+          "url": "https://archive.org/download/cine.bucanero/Soy%20Charro%20De%20Levita%5B1949%5D720p.ia.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-la-oveja-negra-1949",
+      "catalog": "cine-mexicano",
+      "title": "La oveja negra",
+      "originalTitle": "La oveja negra",
+      "year": 1949,
+      "tmdbId": 30322,
+      "description": "En un pueblo del norte, la familia Treviño trata de sobrellevar la irresponsabilidad de don Cruz, el padre, quien es un cúmulo de defectos a diferencia de su hijo Silvano, un joven bondadoso e incapaz de juzgar a su progenitor. Los desatinos de don Cruz lo conducirán inevitablemente a un terrible enfrentamiento con su hijo por un puesto público y por una mujer.",
+      "poster": "https://image.tmdb.org/t/p/w500/d1nM621cd0MOd32H8rU6cVpO3G2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/srVQjBjJCvoDqjXBUAfYz28WII8.jpg",
+      "runtime": 104,
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.8,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 112,
+          "sizeMB": 665,
+          "url": "https://archive.org/download/LaOvejaNegrasun/La%20Oveja%20Negra.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-seminarista-1949",
+      "catalog": "cine-mexicano",
+      "title": "El seminarista",
+      "originalTitle": "El seminarista",
+      "year": 1949,
+      "tmdbId": 113170,
+      "description": "Miguel es seminarista junto con su amigo Toño, van a visitar al tío de Toño quien es un mujeriego y parrandero, el cual reta a Miguel de ser poco hombre. Miguel consigue trabajo enseñando en una escuela de señoritas donde es muy asediado. Finalmente, después de muchas tentaciones, Miguel deja el sacerdocio para casarse y Toño se vuelve sacerdote.",
+      "poster": "https://image.tmdb.org/t/p/w500/xTTvCp0czor6QQ6omLVDkHG03S4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mK08YAxQC4BMEDXdmKadAqoWWw9.jpg",
+      "runtime": 91,
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 6.3,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "240p",
+          "duration": 92,
+          "sizeMB": 269,
+          "url": "https://archive.org/download/ElSeminarista1949sun/El%20Seminarista%201949.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-la-familia-perez-1949",
+      "catalog": "cine-mexicano",
+      "title": "La familia Pérez",
+      "originalTitle": "La familia Pérez",
+      "year": 1949,
+      "tmdbId": 345806,
+      "description": "Gumaro Pérez debe cumplir todos los caprichos de su esposa, quien se jura dama de sociedad aun cuando los Pérez no son una familia adinerada. Para no quedar mal con su esposa, Gumaro pide un préstamo, pero cuando lo recibe, todos sus compañeros de trabajo se lo quitan ya que a todos les debe dinero Ahora Gumero deberá fingir que sí tiene ese préstamo antes de que su esposa se entere de todo.",
+      "poster": "https://image.tmdb.org/t/p/w500/yMijpFGHehAi7OAnqBwsOhUaPPk.jpg",
+      "background": "https://image.tmdb.org/t/p/w500/yMijpFGHehAi7OAnqBwsOhUaPPk.jpg",
+      "runtime": 93,
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "rating": 6.5,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "240p",
+          "duration": 94,
+          "sizeMB": 250,
+          "url": "https://archive.org/download/LaFamiliaPerez_201709/La%20familia%20Perez.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-mago-1949",
+      "catalog": "cine-mexicano",
+      "title": "El Mago",
+      "originalTitle": "El Mago",
+      "year": 1949,
+      "tmdbId": 41002,
+      "description": "Cantinflas es esta vez, un clarividente que ve lo que le ocurrirá a las personas en el futuro y lo que ya les pasó. Pero esta vez no puede ver lo que le está por suceder, cuando le piden que se haga pasar por un príncipe oriental. Muchos y poderosos enemigos intentarán dar muerte al supuesto príncipe.",
+      "poster": "https://image.tmdb.org/t/p/w500/sjE66tZ9QFfTh65yH98ciFOSBUp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5YET9m7TTrKyc5bxG9lzSo29buk.jpg",
+      "runtime": 100,
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 7.4,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 97,
+          "sizeMB": 578,
+          "url": "https://archive.org/download/el-mago-1949/el-mago-1949.ia.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-yo-baile-con-don-porfirio-1942",
+      "catalog": "cine-mexicano",
+      "title": "Yo bailé con Don Porfirio",
+      "originalTitle": "Yo bailé con Don Porfirio",
+      "year": 1942,
+      "tmdbId": 227685,
+      "description": "Comedia ligera en la que Mapy Cortés y Joaquín Pardavé unen sus talentos, escrita y dirigida por Gilberto Martínez Solares. Aborda la vida de un par de gemelas provenientes de una familia provinciana que emigra a la ciudad; ahí una de ellas comienza a trabajar en un teatro de revista y ocasionalmente es confundida con su hermana, lo que ocasiona problemas con sus respectivos novios.",
+      "poster": "https://image.tmdb.org/t/p/w500/iLC96jrzV0yQoMou2glH2JH7zwv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/knRETeqcGYTaZfneX1UovoOjPEv.jpg",
+      "runtime": 102,
+      "genres": [
+        "Comedia",
+        "Música"
+      ],
+      "rating": 6,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "360p",
+          "duration": 100,
+          "sizeMB": 275,
+          "url": "https://archive.org/download/yo-baile-con-don-porfirio-emiliotuero/YO%20BAILE%20CON%20DON%20PORFIRIO.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-distinto-amanecer-1943",
+      "catalog": "cine-mexicano",
+      "title": "Distinto Amanecer",
+      "originalTitle": "Distinto Amanecer",
+      "year": 1943,
+      "tmdbId": 118011,
+      "description": "Octavio intente demostrar que el líder sindical fue asesinado por órdenes del gobernador. Julieta, una compañera de la universidad, ayudará a Octavio a huir de la policía que lo persigue para arrestarlo.",
+      "poster": "https://image.tmdb.org/t/p/w500/xyjl5HmVBNDVPXXQYxpCvWPYCoM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yK9IOCPK20cNuQKOEdr8TVJZO8o.jpg",
+      "runtime": 90,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Suspense"
+      ],
+      "rating": 6.7,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "720p",
+          "duration": 107,
+          "sizeMB": 2444,
+          "url": "https://archive.org/download/distinto-amanecer-julio-bracho-1943/Distinto%20Amanecer%20(Julio%20Bracho%2C%201943).mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-esqueleto-de-la-senora-morales-1960",
+      "catalog": "cine-mexicano",
+      "title": "El esqueleto de la señora Morales",
+      "originalTitle": "El esqueleto de la señora Morales",
+      "year": 1960,
+      "tmdbId": 118007,
+      "description": "Clásico del cine mexicano que sigue la historia de un taxidermista que decide esconder el cadáver de su esposa en su propia casa. La trama se desarrolla en una serie de situaciones cómicas y absurdas mientras el protagonista lucha por mantener su secreto.",
+      "poster": "https://image.tmdb.org/t/p/w500/tiEk8dT46cK2KVFxITIqm0kT3iD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yNhbxY6IM3ewszPFZjAdoOH7BUt.jpg",
+      "runtime": 84,
+      "genres": [
+        "Comedia",
+        "Crimen",
+        "Terror"
+      ],
+      "rating": 8,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "1080p",
+          "duration": 84,
+          "sizeMB": 1341,
+          "url": "https://archive.org/download/el-esqueleto-de-la-senora-morales_202509/El%20esqueleto%20de%20la%20se%C3%B1ora%20Morales.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-macario-1960",
+      "catalog": "cine-mexicano",
+      "title": "Macario",
+      "originalTitle": "Macario",
+      "year": 1960,
+      "tmdbId": 122019,
+      "description": "Un humilde campesino y leñador llamado Macario vive obsesionado por la pobreza que sufre y el temor a la muerte. Debido a la precaria situación al borde de inanición que viven él y su familia comienza a anhelar poder disfrutar de un banquete sin tener que compartirlo con nadie.  En su obstinación decide dejar de comer hasta encontrar un guajolote que él pueda comer solo. Su preocupada mujer le ayuda robando un guajolote y Macario sale a la soledad del bosque para comerlo a escondidas de sus hijos.  En el bosque se encuentra con el diablo, Dios y la Muerte, con quienes debe decidir si les comparte o no de su alimento.",
+      "poster": "https://image.tmdb.org/t/p/w500/xX9JGtsnXQAR7e1fWkr7zBuQUHN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6SKhqqAPrJyPz9Cx1N1jaOBqV0a.jpg",
+      "runtime": 91,
+      "genres": [
+        "Drama",
+        "Fantasía"
+      ],
+      "rating": 8.7,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "360p",
+          "duration": 91,
+          "sizeMB": 371,
+          "url": "https://archive.org/download/macario-1960/Macario%2B-%2B1960.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-hasta-el-viento-tiene-miedo-1968",
+      "catalog": "cine-mexicano",
+      "title": "Hasta el viento tiene miedo",
+      "originalTitle": "Hasta el viento tiene miedo",
+      "year": 1968,
+      "tmdbId": 68627,
+      "description": "En un exclusivo internado femenino de dura disciplina y férreo control, Claudia y su grupo de amigas quedan castigadas durante las vacaciones en las instalaciones. Claudia pasa las noches con pesadillas donde un fantasma la atormenta, y a pesar de que incluso la subdirectora de la escuela, la señorita Lucía insiste a la directora, la severa y cruel señorita Bernarda que las alumnas corren peligro, ella insiste en mantener a las alumnas en la escuela, provocando una tragedia.",
+      "poster": "https://image.tmdb.org/t/p/w500/mhHaWBFoXhDtdQznZIdx5ZoxZLz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xC8gdQutqAOmIp048c5reM986jB.jpg",
+      "runtime": 88,
+      "genres": [
+        "Misterio",
+        "Terror",
+        "Drama"
+      ],
+      "rating": 7.8,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "1080p",
+          "duration": 90,
+          "sizeMB": 1535,
+          "url": "https://archive.org/download/hasta-el-viento-tiene-miedo-1968_202503/Hasta%20el%20viento%20tiene%20miedo%20-%20(1968).mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-libro-de-piedra-1969",
+      "catalog": "cine-mexicano",
+      "title": "El libro de piedra",
+      "originalTitle": "El libro de piedra",
+      "year": 1969,
+      "tmdbId": 68632,
+      "description": "A petición del acaudalado Eugenio Ruvalcaba, la institutriz Julia Septién es contratada para hacerse cargo de la educación de la pequeña Silvia, hija de Eugenio y de su difunta esposa. La niña se comporta de una manera extraña y afirma jugar con Hugo, la estatua de piedra de un niño leyendo un libro que adorna los jardines de la mansión. Lo que al principio parece un simple juego de la imaginación infantil, se va transformando hasta convertirse en una macabra obsesión...",
+      "poster": "https://image.tmdb.org/t/p/w500/jfx0gPzmECyZg1z39wl6MR74Ke1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/c9QSAjnkMX9KocxexKJp3njQ4qc.jpg",
+      "runtime": 99,
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "rating": 7.8,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 100,
+          "sizeMB": 554,
+          "url": "https://archive.org/download/el-libro-de-piedra-1969-sd/El%20Libro%20De%20Piedra%20(1969)%20SD.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-ensayo-de-un-crimen-1955",
+      "catalog": "cine-mexicano",
+      "title": "Ensayo de un crimen",
+      "originalTitle": "Ensayo de un crimen",
+      "year": 1955,
+      "tmdbId": 37628,
+      "description": "Archibaldo de la Cruz ha visto en su infancia morir a su institutriz, alcanzada por una bala perdida, mientras él se escondía en el ropero de su madre. Ya adulto, la muerte de varias mujeres cercanas a él hacen que Archibaldo crea que es un asesino. Su único argumento es que él deseó todas esas muertes y que las mujeres terminaron siendo asesinadas. Interrogado por un juez, Archibaldo desvela su vida y las razones por las que piensa que debe ser juzgado. Desde su particular punto de vista, él es el verdadero culpable de todos esos crímenes.",
+      "poster": "https://image.tmdb.org/t/p/w500/dT5gYM1usXWmxfbcD68JBjxKZpH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lgNnEQCRGVibL8NYW5pKZFwdQLI.jpg",
+      "runtime": 89,
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Crimen"
+      ],
+      "rating": 7.3,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 86,
+          "sizeMB": 515,
+          "url": "https://archive.org/download/EnsayoDeUnCrimen/Ensayo%20de%20un%20crimen.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-los-caifanes-1967",
+      "catalog": "cine-mexicano",
+      "title": "Los Caifanes",
+      "originalTitle": "Los caifanes",
+      "year": 1967,
+      "tmdbId": 169428,
+      "description": "Una pareja a punto de casarse se mezcla con una pandilla de matones en este drama criminal de rutina que subraya la disparidad socioeconómica en la cultura mexicana. La pareja de clase alta viaja junto con forasteros que van de discoteca y recurren a pequeños robos. Después de su aventura, la pareja se pregunta si son adecuados el uno para el otro.",
+      "poster": "https://image.tmdb.org/t/p/w500/5bqviDmyeRntL5kAMNFjEN7Fkyw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/s8InPXG9h4ZqjAXDdiBpASDpNvo.jpg",
+      "runtime": 95,
+      "genres": [
+        "Drama"
+      ],
+      "rating": 8,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "720p",
+          "duration": 94,
+          "sizeMB": 420,
+          "url": "https://archive.org/download/los-caifanes-1967/Pelicula%20Completa%20-%20Los%20Caifanes%20(1967)%20HD%20720p.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-la-negra-angustias-1950",
+      "catalog": "cine-mexicano",
+      "title": "La negra Angustias",
+      "originalTitle": "La negra Angustias",
+      "year": 1950,
+      "tmdbId": 389644,
+      "description": "La pastora Angustias vive con Crescencia, pero un día su padre se la lleva a un pueblo. Un hombre intenta violarla, ella lo mata y huye. El Picao también quiere abusar de ella y huye con El Huitlacoche. Se hace coronela y apresa al Picao, pero en un tiroteo muere El Huitlacoche y ella se vuelve más aguerrida.",
+      "poster": "https://image.tmdb.org/t/p/w500/ku4oyqQpHvpQF9FqLdXmXS3vxwX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/r5jTD3P1HMh4DkMyJUKIA6xLPBU.jpg",
+      "runtime": 82,
+      "genres": [
+        "Bélica",
+        "Drama"
+      ],
+      "rating": 4.9,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 84,
+          "sizeMB": 502,
+          "url": "https://archive.org/download/la-negra-angustias-matilde-landeta-1949/La%20negra%20Angustias%20(Matilde%20Landeta%2C%201949).mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-la-risa-de-la-ciudad-1963",
+      "catalog": "cine-mexicano",
+      "title": "La risa de la ciudad",
+      "originalTitle": "La risa de la ciudad",
+      "year": 1963,
+      "tmdbId": 367500,
+      "description": "Un grupo de marginados vive ilegalmente en un terreno y sus miembros trabajan de criqueros, cantantes y carteristas. Los habitantes se mudan a un conjunto habitacional, debido a un incendio y ahí aprenden nuevos oficios.",
+      "poster": "https://archive.org/services/img/larisadelaciudad1963gilbertogazcon",
+      "background": "https://archive.org/services/img/larisadelaciudad1963gilbertogazcon",
+      "runtime": 104,
+      "genres": [
+        "Drama"
+      ],
+      "rating": 6.6,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "360p",
+          "duration": 109,
+          "sizeMB": 528,
+          "url": "https://archive.org/download/larisadelaciudad1963gilbertogazcon/La%20risa%20de%20la%20ciudad%201963%2C%20Gilberto%20Gazc%C3%B3n.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-bolero-de-raquel-1957",
+      "catalog": "cine-mexicano",
+      "title": "El bolero de Raquel",
+      "originalTitle": "El bolero de Raquel",
+      "year": 1957,
+      "tmdbId": 40933,
+      "description": "Cuenta un episodio de la vida de un bolero de amable corazón que se convierte accidentalmente en tutor de un huérfano, pero sin embargo, pasa todo su tiempo y esfuerzo por el bien del niño.",
+      "poster": "https://image.tmdb.org/t/p/w500/iwN9u3lpPZvThBFTnXUyxnCYQBa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qWamz8Y88lRkTtjZiywQpDBjeDb.jpg",
+      "runtime": 101,
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 7.4,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "360p",
+          "duration": 101,
+          "sizeMB": 600,
+          "url": "https://archive.org/download/ELBOLERODERAQUEL/EL%20BOLERO%20DE%20RAQUEL.mp4"
+        },
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "1080p",
+          "duration": 102,
+          "sizeMB": 4487,
+          "url": "https://archive.org/download/el-bolero-de-raquel-1957/El%20Bolero%20de%20Raquel%201957.ia.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-analfabeto-1961",
+      "catalog": "cine-mexicano",
+      "title": "El analfabeto",
+      "originalTitle": "El analfabeto",
+      "year": 1961,
+      "tmdbId": 41311,
+      "description": "Inocencio Prieto y Calvo recibe una carta diciéndole que es el heredero de la fortuna de su tío de dos millones de pesos. Al no ser capaz de leer, no tiene idea de quién envió la carta o su contenido. Así que él va a la farmacia porque el farmacéutico puede leer la carta a él. Pero mientras espera ser ayudado ve que una niña puede leer. Él calcula que tiene que ser capaz de descubrir el contenido de la carta por sí mismo y decide que va a guardar la carta y ir a la escuela, y esperar a leer la carta por su cuenta.",
+      "poster": "https://image.tmdb.org/t/p/w500/sooOWMEc2YxZmYiMfRLifHhefy4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7MyvalERw8gPAZLvuIzp7YSlO7t.jpg",
+      "runtime": 128,
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 7.8,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "360p",
+          "duration": 110,
+          "sizeMB": 656,
+          "url": "https://archive.org/download/ELANALFABETO/EL%20ANALFABETO.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-padrecito-1964",
+      "catalog": "cine-mexicano",
+      "title": "El padrecito",
+      "originalTitle": "El padrecito",
+      "year": 1964,
+      "tmdbId": 41308,
+      "description": "El sacerdote padre Sebastián es asignado a una parroquia de San Jerónimo el Alto, donde no es bien recibido por la comunidad, particularmente por el sacerdote residente Padre Damián. El recién llegado poco a poco gana la confianza de la gente a través del humor, pero con firmeza capta sus corazones por salvar la fiesta de la ciudad por la lucha contra un toro cuando el torero contratado no se muestra.",
+      "poster": "https://image.tmdb.org/t/p/w500/6JFwd5sPetqxOvVc64idZftcSA6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9AGFKROeShI8JtO4xLro6HlyVQm.jpg",
+      "runtime": 130,
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 8.2,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 121,
+          "sizeMB": 722,
+          "url": "https://archive.org/download/ElPadrecito_201806/El%20Padrecito.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-su-excelencia-1967",
+      "catalog": "cine-mexicano",
+      "title": "Su Excelencia",
+      "originalTitle": "Su Excelencia",
+      "year": 1967,
+      "tmdbId": 45190,
+      "description": "Lopitos, que es horriblemente ineficaz, pero rápido de ingenio, está invitado (a causa de la superstición del actual embajador alrededor de 13 sentado a una comida) a un banquete con la asistencia de los embajadores de ambas superpotencias. Después de la noticia de una serie de golpes de estado en Los Cocos llega durante toda la comida, Lopitos se convierte en el embajador oficial. En una cumbre de líderes mundiales, los representantes de las dos superpotencias del mundo cortejan las lealtades de los diplomáticos del tercer mundo para inclinar el equilibrio del poder global en su favor. El último diplomático que permaneció sin alineación, Lopitos en lugar harangues las superpotencias por violar los derechos de los países en desarrollo a la libre determinación, hablando con ellos con su punto de vista como un ciudadano no como embajador porque organizó su fallecimiento como embajador un día antes de su discurso.",
+      "poster": "https://image.tmdb.org/t/p/w500/tk8siRaXDF8YRdS1zBD2S4c2O1Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8Bwag72rklgGnGmNfoomkK1kGHg.jpg",
+      "runtime": 134,
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "rating": 8.1,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "360p",
+          "duration": 133,
+          "sizeMB": 791,
+          "url": "https://archive.org/download/su-excelencia/Su%20Excelencia.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-un-quijote-sin-mancha-1969",
+      "catalog": "cine-mexicano",
+      "title": "Un Quijote sin mancha",
+      "originalTitle": "Un Quijote sin mancha",
+      "year": 1969,
+      "tmdbId": 69645,
+      "description": "Un abogado que trata de fijar problemas de todo el mundo, en cambio causa problemas, que siempre terminan en situaciones graciosas.",
+      "poster": "https://image.tmdb.org/t/p/w500/fH8sscMwy7qNAL4FC1t5sN8FUP4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4hMrwgZAaO3PTCGkuJFj10OdVdU.jpg",
+      "runtime": 100,
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 7.2,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "720p",
+          "duration": 111,
+          "sizeMB": 1514,
+          "url": "https://archive.org/download/un-quijote-sin-mancha-1969/Un%20Quijote%20sin%20mancha%20(%201969).ia.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-barrendero-1982",
+      "catalog": "cine-mexicano",
+      "title": "El barrendero",
+      "originalTitle": "El barrendero",
+      "year": 1982,
+      "tmdbId": 45191,
+      "description": "Un alegre barrendero,  baila mientras recolecta basura, y las criadas del vecindario se ponen celosas porque invita a otra mujer.",
+      "poster": "https://image.tmdb.org/t/p/w500/nRi5BXDpBRKFhHQYUKvUGS3Y5D0.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/osiVla253BJvRXWWuzdkoW55BL0.jpg",
+      "runtime": 113,
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 7.8,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 110,
+          "sizeMB": 625,
+          "url": "https://archive.org/download/el-barrendero_202212/el%20barrendero.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-conserje-en-condominio-1974",
+      "catalog": "cine-mexicano",
+      "title": "Conserje en Condominio",
+      "originalTitle": "Conserje en condominio",
+      "year": 1974,
+      "tmdbId": 69045,
+      "description": "Después de leer en el periódico, Úrsulo corre a buscar empleo. Es el puesto de vigilante de un edificio de apartamentos de lujo habitado por personas más heterogéneas: el modelo profesional, el espiritualista, hippies y todos se vuelven a él para resolver sus problemas. Pero alguien en el edificio, secuestró a una persona importante y Úrsulo se convierte en un investigador privado.",
+      "poster": "https://image.tmdb.org/t/p/w500/7Sqt5XWnT9PJh5YNS0eupTg3nKO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yhb064cdjAAG89HAO7Me6HEsHXs.jpg",
+      "runtime": 118,
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "rating": 6.9,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 107,
+          "sizeMB": 602,
+          "url": "https://archive.org/download/conserje-en-condominio/CONSERJE%20EN%20CONDOMINIO.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-escuela-de-rateros-1958",
+      "catalog": "cine-mexicano",
+      "title": "Escuela de rateros",
+      "originalTitle": "Escuela de rateros",
+      "year": 1958,
+      "tmdbId": 257801,
+      "description": "Un ladrón de joyas quiere obligar a su examigo y cómplice Victor, quien ahora es un actor y violinista en cometer un robo juntos.",
+      "poster": "https://image.tmdb.org/t/p/w500/ink49nv7Rj90ttbIi7dOPm1zvvi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lUWy6JIs3HF8m9VGVvZN20Ol773.jpg",
+      "runtime": 95,
+      "genres": [
+        "Comedia",
+        "Crimen"
+      ],
+      "rating": 7.7,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 95,
+          "sizeMB": 517,
+          "url": "https://archive.org/download/escuela-de-rateros-1958/Escuela%20de%20rateros%20(1958)(Latino-Mex).DescargaCineClasico.Net_rhea1.ia.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-tizoc-1957",
+      "catalog": "cine-mexicano",
+      "title": "Tizoc",
+      "originalTitle": "Tizoc",
+      "year": 1957,
+      "tmdbId": 103199,
+      "description": "La historia de un indio que da la vida por amor a una mujer blanca, confundiéndola por su belleza con la Vírgen María, luchando contra la sociedad, los prejuicios y la raza. El cree que ella se va a casar con él cuando ella le regala su pañuelo, costumbre dentro de su pueblo indio.",
+      "poster": "https://image.tmdb.org/t/p/w500/ljEXzxsLSe6Lrs4HDmcpZU1zluX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/A1olW7VVLM5TTaRNUenN3UjMoF5.jpg",
+      "runtime": 1,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "rating": 7.6,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 108,
+          "sizeMB": 648,
+          "url": "https://archive.org/download/tizoc-pelicula-remasterizada-en-hd.-pedro-infante-maria-felix/Tizoc%20Pelicula%20Remasterizada%20En%20HD.%20Pedro%20Infante%2C%20Maria%20Felix.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-inocente-1956",
+      "catalog": "cine-mexicano",
+      "title": "El inocente",
+      "originalTitle": "El inocente",
+      "year": 1956,
+      "tmdbId": 187881,
+      "description": "Después de una pelea con su novio en la víspera de Año Nuevo, Mané conduce su automóvil desde la ciudad de México a Cuernavaca para visitar a sus padres en su casa de campo. El auto se descompone en la carretera y Mané tiene que pedir ayuda.\r El mecánico Cruci llega y, después de probar el auto, le ofrece a Mané un paseo en su motocicleta. De vuelta en la casa de Mané, ella lo invita a tomar unas copas para celebrar la víspera de Año Nuevo, se emborrachan y, a la mañana siguiente, llegan los padres de Mané y los encuentran durmiendo juntos.  Sin saber lo que pasó, Mane y Cruci se ven obligados a casarse contra su voluntad.",
+      "poster": "https://image.tmdb.org/t/p/w500/8UyuXUT4ybcxQFdb7cTmFcBWmGJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9chLVCUCyezoJr2kLNwRM47IhOo.jpg",
+      "runtime": 99,
+      "genres": [
+        "Comedia",
+        "Música",
+        "Romance"
+      ],
+      "rating": 7.1,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "360p",
+          "duration": 99,
+          "sizeMB": 316,
+          "url": "https://archive.org/download/ElInocenteSunpex/El%20Inocente.mp4"
+        },
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "720p",
+          "duration": 102,
+          "sizeMB": 583,
+          "url": "https://archive.org/download/el-inocente-pedro-infante-cine-mexicano-en-hd-hd/4562-La%20Habitacion%20Azul%20(2002)%20DVDRip%20Lat%20ar%20v.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-viridiana-1962",
+      "catalog": "cine-mundo",
+      "title": "Viridiana",
+      "originalTitle": "Viridiana",
+      "year": 1962,
+      "tmdbId": 4497,
+      "description": "Don Jaime (Fernando Rey), un viejo hidalgo español, vive retirado y solitario en su hacienda desde la muerte de su esposa, ocurrida el mismo día de la boda. Un día recibe la visita de su sobrina Viridiana (Silvia Pinal), novicia en un convento, que tiene un gran parecido con su mujer.",
+      "poster": "https://image.tmdb.org/t/p/w500/dcXpg8ELDUZMb8MikPReiwH3lYY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2QGuTuyxwCCER9iwSeONW8BAxce.jpg",
+      "runtime": 90,
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.7,
+      "country": "ES",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 91,
+          "sizeMB": 503,
+          "url": "https://archive.org/download/viridiana_202108/Viridiana.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-angel-exterminador-1962",
+      "catalog": "cine-mundo",
+      "title": "El ángel exterminador",
+      "originalTitle": "El ángel exterminador",
+      "year": 1962,
+      "tmdbId": 29264,
+      "description": "Después de una cena en la mansión de los Nóbile, los invitados descubren que, por razones inexplicables, no pueden salir del lugar. Al prolongarse la situación durante varios días, la cortesía en el trato deja paso al más primitivo y brutal instinto de supervivencia. Una parábola sobre la descomposición de una clase social encerrada en sí misma.",
+      "poster": "https://image.tmdb.org/t/p/w500/x68Bah39Oe6cQ33BAAVP7YlhCiQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wJ4HyVZsbZRWH7BS3bLZsvO31rZ.jpg",
+      "runtime": 93,
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Fantasía"
+      ],
+      "rating": 7.9,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 93,
+          "sizeMB": 281,
+          "url": "https://archive.org/download/elangelexterminadorluisbunuel/El%20Angel%20Exterminador%20-%20Luis%20Bu%C3%B1uel.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-simon-del-desierto-1965",
+      "catalog": "cine-mundo",
+      "title": "Simón del desierto",
+      "originalTitle": "Simón del desierto",
+      "year": 1965,
+      "tmdbId": 36265,
+      "description": "Durante más de seis años, Simón el estilita ha hecho penitencia manteniéndose en pie sobre una columna. Un devoto muy rico le regala una columna mejor, y Simón realiza el milagro de devolverle las manos a un mutilado. Durante varios días, mientras Simón sigue haciendo penitencia, el diablo se le aparece y trata de hacerlo caer en la tentación.",
+      "poster": "https://image.tmdb.org/t/p/w500/dCTLvPK8vcFPEOJJIIkHjlRxkfA.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sm7NapjwKYhIH2GzFEgJkiw9hF1.jpg",
+      "runtime": 45,
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Fantasía"
+      ],
+      "rating": 7.6,
+      "country": "MX",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 46,
+          "sizeMB": 271,
+          "url": "https://archive.org/download/simonofthedesert/Simon%20del%20desierto%20(1965).mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-verdugo-1963",
+      "catalog": "cine-mundo",
+      "title": "El verdugo",
+      "originalTitle": "El verdugo",
+      "year": 1963,
+      "tmdbId": 4498,
+      "description": "José Luis, empleado en una funeraria, está pensando en emigrar a Alemania para convertirse en un buen mecánico. Enamorado de Carmen, hija de Amadeo, un «administrador de justicia» que parece tener soluciones para todo, será sorprendido con ella en la intimidad, por lo que se ven obligados a casarse. Ante la acuciante falta de medios económicos y la necesidad de buscar un piso para fundar el nuevo hogar, Amadeo, que está a punto de jubilarse, convence a José Luis para que solicite la plaza de verdugo que va a dejar vacante, y con la que tendrá derecho a una vivienda. Basta con que José Luis herede la profesión de su suegro. Esa es la única condición que pone el Patronato de la Vivienda. Presionado por la familia, José Luis acepta y, convencido de que jamás ejercerá, se hace verdugo.",
+      "poster": "https://image.tmdb.org/t/p/w500/izUE1KNCIq3bNIyMtxDKLh7WOna.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2Pr7CpHan1PUvXafEjczAimZqP2.jpg",
+      "runtime": 91,
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "rating": 7.6,
+      "country": "ES",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 87,
+          "sizeMB": 494,
+          "url": "https://archive.org/download/el-verdugo-1963-luis-g.-berlanga/El%20Verdugo%201963%20Luis%20G.%20Berlanga.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-muerte-de-un-ciclista-1955",
+      "catalog": "cine-mundo",
+      "title": "Muerte de un ciclista",
+      "originalTitle": "Muerte de un ciclista",
+      "year": 1955,
+      "tmdbId": 72083,
+      "description": "Un profesor de universidad y su amante, una mujer casada de la burguesía, atropellan accidentalemente a un ciclista. Temerorosos de que se descubra el adulterio, deciden ocultar el trágico accidente.  Sin embargo, este accidente pronto despierta la conciencia de él, sobre todo cuando deciden visitar a la familia del ciclista y se dan cuenta de la miseria en la que vive. Mientras Juan revisa sus principios, María José apenas se siente preocupada por lo sucedido, hasta que Rafael Sandoval, un crítico de arte que frecuenta los ambientes de la alta sociedad, comienza a insinuar que sabe algo, aunque no sea cierto. La idílica historia de amor empieza a enfriarse.",
+      "poster": "https://image.tmdb.org/t/p/w500/tEZsQIM6EVujzj3ezXJiaLwt0HI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5uWYbklhgBtr9P90IvhY8g4BgR.jpg",
+      "runtime": 88,
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Suspense"
+      ],
+      "rating": 7.1,
+      "country": "ES",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "360p",
+          "duration": 81,
+          "sizeMB": 480,
+          "url": "https://archive.org/download/pokolenievoseandrzejwajda1955/Muerte%20de%20un%20ciclista%20(Juan%20A.%20Bardem%2C%201955).mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-surcos-1951",
+      "catalog": "cine-mundo",
+      "title": "Surcos",
+      "originalTitle": "Surcos",
+      "year": 1951,
+      "tmdbId": 103937,
+      "description": "En los años 40, finalizado el conflicto de la Guerra Civil Española, una familia abandona el campo y emigra a Madrid con la esperanza de mejorar sus condiciones de vida. Sin embargo, la vida en la ciudad es cruel y está llena de desengaños y penalidades. Manuel, el padre, encuentra trabajo en una fundición, pero no puede soportar el ritmo de trabajo. Pepe, el hijo mayor, se dedica a turbios asuntos relacionados con el estraperlo. Manolo, el hijo menor, encuentra trabajo como chico de los recados, y Tonia, la hermana, empieza a trabajar como asistenta.",
+      "poster": "https://image.tmdb.org/t/p/w500/x5G5Oen4mik64ewaFu7Prnm0meW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oRg2GM5QjypBcsirPJHvCzmgPRx.jpg",
+      "runtime": 104,
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.2,
+      "country": "ES",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 104,
+          "sizeMB": 619,
+          "url": "https://archive.org/download/Surcos_201803/Surcos.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-dios-se-lo-pague-1948",
+      "catalog": "cine-mundo",
+      "title": "Dios se lo pague",
+      "originalTitle": "Dios se lo pague",
+      "year": 1948,
+      "tmdbId": 188353,
+      "description": "Una mujer jugadora, Nancy, que ostenta su elegancia para disimular su pobreza mientras espera que un hombre adinerado aparezca y se ocupe de ella, conversa con el viejo que mendiga en la puerta de un casino. Poco después, un pretendiente rico y misterioso le ofrece una vida de lujos, aunque alejada de las convenciones sociales.",
+      "poster": "https://image.tmdb.org/t/p/w500/2aaxWQ4pVtWpLvHTPS9rUUeu6t0.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yFM1W4Ulz5lu1QeHzvG5bnBaqyP.jpg",
+      "runtime": 120,
+      "genres": [
+        "Drama"
+      ],
+      "rating": 6.8,
+      "country": "AR",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 119,
+          "sizeMB": 692,
+          "url": "https://archive.org/download/dios-se-lo-pague-1948/Dios%20se%20lo%20pague%20(1948).mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-las-aguas-bajan-turbias-1952",
+      "catalog": "cine-mundo",
+      "title": "Las aguas bajan turbias",
+      "originalTitle": "Las aguas bajan turbias",
+      "year": 1952,
+      "tmdbId": 318591,
+      "description": "Los hermanos Santos y Rufino Peralta se emplean como trabajadores en los yerbatales del Alto Paraná. Allí se encontrarán con condiciones infrahumanas de trabajo y la codicia de los patrones. Además, Santos se enfrentará con un capataz por el amor de Amelia. La rebelión va madurando, al tiempo que se va gestando la formación de un sindicato de trabajadores.",
+      "poster": "https://image.tmdb.org/t/p/w500/sktRpfW4ga69nmnW637ApAwncfL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8PwHorTc9fNKDSfi9sEXWqbjvnf.jpg",
+      "runtime": 92,
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "rating": 7.6,
+      "country": "AR",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 82,
+          "sizeMB": 470,
+          "url": "https://archive.org/download/las-aguas-bajan-turbias-1952_202502/Las%20aguas%20bajan%20turbias%20(1952).mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-memorias-del-subdesarrollo-1968",
+      "catalog": "cine-mundo",
+      "title": "Memorias del subdesarrollo",
+      "originalTitle": "Memorias del subdesarrollo",
+      "year": 1968,
+      "tmdbId": 47576,
+      "description": "Que las contradicciones del burgués reflejan las de la sociedad dominada por la burguesía, lo demuestra esta amarga historia, que hubiera sido intrascendente si no hubiera ocurrido en los vertiginosos días de la revolución, cuando todas las contradicciones se pusieron al rojo vivo. La película ofrece un monólogo interior dirigido a la calle. Inspirada en la novela homónima de Edmundo Desnoes.",
+      "poster": "https://image.tmdb.org/t/p/w500/xViL8NUM9E9PXA71cr5BXBlXOfs.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mE58wQKaXb09zjrGrCVjWrkp7Xn.jpg",
+      "runtime": 99,
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.2,
+      "country": "CU",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "360p",
+          "duration": 97,
+          "sizeMB": 577,
+          "url": "https://archive.org/download/MemoriasDelSubdesarrollo/Memorias%20del%20subdesarrollo.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-la-muerte-de-un-burocrata-1966",
+      "catalog": "cine-mundo",
+      "title": "La muerte de un burócrata",
+      "originalTitle": "La muerte de un burócrata",
+      "year": 1966,
+      "tmdbId": 43778,
+      "description": "Es una sátira de la burocracia cubana de la época posterior a la revolución, y de lo enrevesado que puede llegar a ser conseguir cosas aparentemente sencillas.",
+      "poster": "https://image.tmdb.org/t/p/w500/fvyjMrzLJfPoin4s50zuKx4c2Tb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a8kLcUyRNWllXyyazDe2slmLV2B.jpg",
+      "runtime": 84,
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 7.4,
+      "country": "CU",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "360p",
+          "duration": 84,
+          "sizeMB": 316,
+          "url": "https://archive.org/download/la-muerte-de-un-burocrata-1966-pelicula-completa-hd/LA%20MUERTE%20DE%20UN%20BUROCRATA%20(1966)%20Pel%C3%ADcula%20Completa%20HD.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-espiritu-de-la-colmena-1973",
+      "catalog": "cine-mundo",
+      "title": "El espíritu de la colmena",
+      "originalTitle": "El espíritu de la colmena",
+      "year": 1973,
+      "tmdbId": 4495,
+      "description": "A raíz de la Guerra Civil española, Ana, una sensible niña de siete años de una aldea rural española, queda traumatizada después de que un proyeccionista ambulante proyecta una copia del \"Frankenstein\" de James Whale de 1931 para el pueblo. El joven está profundamente perturbado por las escenas en las que el monstruo asesina a la niña y luego es asesinado por los aldeanos. Le pregunta a su hermana sobre las profundidades de la vida y la muerte y le cree a su hermano mayor cuando le dice que el monstruo no está muerto, sino que existe como un espíritu que habita en un granero cercano. Cuando un soldado leal, un fugitivo del ejército victorioso de Franco, se esconde en el granero, Ana pasa de la realidad a un mundo de fantasía propio.",
+      "poster": "https://image.tmdb.org/t/p/w500/ueefcFKn9qoAQqjSWY6H9xjjLU2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4vbL72K9uVaMLhnvmdg1So7kqex.jpg",
+      "runtime": 99,
+      "genres": [
+        "Drama",
+        "Fantasía"
+      ],
+      "rating": 7.6,
+      "country": "ES",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "360p",
+          "duration": 99,
+          "sizeMB": 588,
+          "url": "https://archive.org/download/ElEspirituDeLaColmena/El%20espiritu%20de%20la%20colmena).mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-cria-cuervos-1976",
+      "catalog": "cine-mundo",
+      "title": "Cría cuervos",
+      "originalTitle": "Cría cuervos",
+      "year": 1976,
+      "tmdbId": 51857,
+      "description": "Ana, una niña de ocho años que vive en Madrid con su abuela y sus dos hermanas, llora la muerte de su madre.",
+      "poster": "https://image.tmdb.org/t/p/w500/kbe6KjerFbvXaQvLkwa8KCoUlDJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sc600L1efonWcAm1HDA6WMAAmn0.jpg",
+      "runtime": 105,
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.5,
+      "country": "ES",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "360p",
+          "duration": 109,
+          "sizeMB": 399,
+          "url": "https://archive.org/download/cria-cuervos-1976_202610/Cr%C3%ADa%20Cuervos%201976.ia.mp4"
+        },
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "1080p",
+          "duration": 110,
+          "sizeMB": 2145,
+          "url": "https://archive.org/download/cria.-cuervos.-1976.-spanish.-1080p.-blu-ray.-h-264.-aac-vxt/Cria.Cuervos.1976.SPANISH.1080p.BluRay.H264.AAC-VXT.ia.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-mundo-sigue-1965",
+      "catalog": "cine-mundo",
+      "title": "El mundo sigue",
+      "originalTitle": "El mundo sigue",
+      "year": 1965,
+      "tmdbId": 164283,
+      "description": "Eloísa, una abnegada esposa y madre eficiente, vive en el madrileño barrio de Maravillas con su marido, un violento guardia municipal; su hijo, un santurrón que se pasa la vida estudiando y rezando para expiar los pecados de su familia; y sus dos hijas, obsesionadas con la riqueza, que se profesan mutuamente un odio profundo.",
+      "poster": "https://image.tmdb.org/t/p/w500/kc30bNd44EtN6Wq5qg9o2WbVNSQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4QG8VZpefSmTstnBbISdg44ESqW.jpg",
+      "runtime": 119,
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.3,
+      "country": "ES",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "360p",
+          "duration": 123,
+          "sizeMB": 731,
+          "url": "https://archive.org/download/El.Mundo.Sigue/El.Mundo.Sigue..mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-los-golfos-1960",
+      "catalog": "cine-mundo",
+      "title": "Los golfos",
+      "originalTitle": "Los golfos",
+      "year": 1960,
+      "tmdbId": 198915,
+      "description": "Un grupo de amigos que sobreviven penosamente en los arrabales de Madrid cometen pequeños delitos con el propósito de financiar el debut como torero de uno de ellos.",
+      "poster": "https://image.tmdb.org/t/p/w500/j5r2H4KqokTowdqR2hF2NC6pSEO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oOKt0b5BBYZmCekNiIK23PMMklk.jpg",
+      "runtime": 83,
+      "genres": [
+        "Drama"
+      ],
+      "rating": 6.4,
+      "country": "ES",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "240p",
+          "duration": 76,
+          "sizeMB": 362,
+          "url": "https://archive.org/download/los-golfos/Los%20Golfos.ia.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-la-ciudad-no-es-para-mi-1966",
+      "catalog": "cine-mundo",
+      "title": "La ciudad no es para mí",
+      "originalTitle": "La ciudad no es para mí",
+      "year": 1966,
+      "tmdbId": 86044,
+      "description": "Un viudo de pueblo se va a vivir a la ciudad con su hijo, un médico famoso y su familia, pero no puede adaptarse al ambiente en que éstos se desenvuelven. Eduardo Fajardo, Francisco Martínez Soria, Doris Coll, Cristina Galbó, José Sacristán. Dirigida por Pedro Lazaga.",
+      "poster": "https://image.tmdb.org/t/p/w500/72PHgoS36On1BCowkff4DeTYdw2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yykBTeS8oaPg0M3NkUaajDPeQ06.jpg",
+      "runtime": 92,
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 6.3,
+      "country": "ES",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "720p",
+          "duration": 93,
+          "sizeMB": 1964,
+          "url": "https://archive.org/download/la-ciudad-no-es-para-mi-hd/La%20ciudad%20no%20es%20para%20m%C3%AD%20HD.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-sor-citroen-1967",
+      "catalog": "cine-mundo",
+      "title": "Sor Citroen",
+      "originalTitle": "Sor Citroen",
+      "year": 1967,
+      "tmdbId": 98962,
+      "description": "Madrid, España. Cuando una comunidad religiosa que regenta un orfanato compra un coche, la vivaracha e intrépida hermana Tomasa acepta la tarea de ponerse al volante.",
+      "poster": "https://image.tmdb.org/t/p/w500/onCW28gMja6xGCJLwzbqJtxSUXH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/23CnZOVFQRwe0vflKYiBOif5YKg.jpg",
+      "runtime": 84,
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 6.2,
+      "country": "ES",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "720p",
+          "duration": 84,
+          "sizeMB": 1768,
+          "url": "https://archive.org/download/sor-citroen-hd/Sor%20Citroen%20HD.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-cochecito-1960",
+      "catalog": "cine-mundo",
+      "title": "El cochecito",
+      "originalTitle": "El cochecito",
+      "year": 1960,
+      "tmdbId": 99883,
+      "description": "Don Anselmo, un anciano jubilado, decide comprar un cochecito motorizado para discapacitados ya que todos sus amigos pensionistas tienen uno. Su familia se niega rotundamente a que compre el vehículo, así que don Anselmo decide tomar medidas extremas para lograr su objetivo…",
+      "poster": "https://image.tmdb.org/t/p/w500/jDh5pJ4EnIEwR9JS7DU0Mt47p6P.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mJ6SbrfWwviKF1NGp2z89Px7Zij.jpg",
+      "runtime": 86,
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 6.8,
+      "country": "ES",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "480p",
+          "duration": 86,
+          "sizeMB": 487,
+          "url": "https://archive.org/download/el-cochecito-the-little-coach-1960-wo-tcm-segments/El%20Cochecito%20(The%20Little%20Coach)%20(1960)%20w%3Ao%20TCM%20Segments.ia.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-tiempos-modernos-1936",
+      "catalog": "cine-mundo",
+      "title": "Tiempos Modernos",
+      "originalTitle": "Modern Times",
+      "year": 1936,
+      "tmdbId": 3082,
+      "description": "Extenuado por el frenético ritmo de la cadena de montaje, un obrero metalúrgico acaba perdiendo la razón. Después de recuperarse en un hospital, sale y es encarcelado por participar en una manifestación en la que se encontraba por casualidad. En la cárcel, también sin pretenderlo, ayuda a controlar un motín, gracias a lo cual queda en libertad. Una vez fuera, reemprende la lucha por la supervivencia en compañía de una joven huérfana a la que conoce en la calle.",
+      "poster": "https://image.tmdb.org/t/p/w500/f3uOJseH4oPEo0Sq7WyQ6IwMG4l.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kSlO1pHpwQfPQdgVPr7dJiJNtJ8.jpg",
+      "runtime": 87,
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "rating": 8.3,
+      "country": "US",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "360p",
+          "duration": 83,
+          "sizeMB": 271,
+          "url": "https://archive.org/download/snap-save.io-tiempos-modernos-charles-chaplin-espanol-360p.mp4/SnapSave.io-Tiempos%20Modernos%20Charles%20Chaplin%20Espa%C3%B1ol(360p).mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-los-siete-samurais-1954",
+      "catalog": "cine-mundo",
+      "title": "Los Siete Samuráis",
+      "originalTitle": "七人の侍",
+      "year": 1954,
+      "tmdbId": 346,
+      "description": "Una banda de forajidos atemorizan a los habitantes de un pequeño pueblo, saqueándolos periódicamente sin piedad. Para repeler estos ataques, los aldeanos deciden contratar a mercenarios. Finalmente, consiguen los servicios de 7 guerreros, 7 samurais dispuestos a defenderlos a cambio, tan solo, de cobijo y comida.",
+      "poster": "https://image.tmdb.org/t/p/w500/zr4DkzWIMjaWtj6hlsbN6dnNeTX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
+      "runtime": 207,
+      "genres": [
+        "Acción",
+        "Drama"
+      ],
+      "rating": 8.5,
+      "country": "JP",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "1080p",
+          "duration": 207,
+          "sizeMB": 6330,
+          "url": "https://archive.org/download/los-siete-samurais-1954-espanol/Los%20Siete%20Samurais%20(1954)%20Espa%C3%B1ol.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-tercer-hombre-1949",
+      "catalog": "cine-mundo",
+      "title": "El tercer hombre",
+      "originalTitle": "The Third Man",
+      "year": 1949,
+      "tmdbId": 1092,
+      "description": "Comienzos de la Guerra Fría, en Viena, 1947. El norteamericano Holly Martins, un mediocre escritor de novelas del Oeste, llega a la capital austríaca cuando la ciudad está dividida en cuatro zonas ocupadas por los estados aliados de la II Guerra Mundial. Holly va a visitar a Harry Lime, un amigo de la infancia que le ha prometido trabajo. Pero su llegada coincide con el entierro de Harry, que ha muerto atropellado por un coche en plena calle. El jefe de la policía militar británica le hace saber a Martins que Lime estaba gravemente implicado en el mercado negro. Pero a Martins no le cuadra un detalle: todos dicen haber visto a dos hombres en el lugar del atropello intentando ayudar a Lime, pero un testigo asegura haber visto a un tercer hombre... Adaptación de la novela homónima de Graham Greene.",
+      "poster": "https://image.tmdb.org/t/p/w500/trsJPVYVnZMPhBrFhAx0jPEVrqa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rLLhOCgAjuvlKmjUqVb7P1UAbUI.jpg",
+      "runtime": 105,
+      "genres": [
+        "Suspense",
+        "Misterio"
+      ],
+      "rating": 7.9,
+      "country": "GB",
+      "language": "VOSE (subtítulos en español)",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "VOSE (subtítulos en español)",
+          "lang": "VOSE (subtítulos en español)",
+          "quality": "480p",
+          "duration": 105,
+          "sizeMB": 841,
+          "url": "https://archive.org/download/1949-the-third-man-el-tercer-hombre-carol-reed-vose/1949%20-%20The%20Third%20Man%20-%20El%20tercer%20hombre%20-%20Carol%20Reed%20-%20VOSE.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-ocaso-de-una-vida-1950",
+      "catalog": "cine-mundo",
+      "title": "El ocaso de una vida",
+      "originalTitle": "Sunset Boulevard",
+      "year": 1950,
+      "tmdbId": 599,
+      "description": "Joe Gillis es un joven escritor de segunda fila que, acosado por sus acreedores, se refugia casualmente en la mansión de Norma Desmond, antigua estrella del cine mudo, que vive fuera de la realidad, acompañada únicamente de su fiel criado Max. A partir de ese momento, la actriz pretende que Joe corrija un guión que ella ha escrito y que va a significar su regreso al cine.",
+      "poster": "https://image.tmdb.org/t/p/w500/lVoG8Af1mh9ewRMeAYbRq2djhBJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/p47ihFj4A7EpBjmPHdTj4ipyq1S.jpg",
+      "runtime": 110,
+      "genres": [
+        "Drama"
+      ],
+      "rating": 8.3,
+      "country": "US",
+      "language": "VOSE (subtítulos en español)",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "VOSE (subtítulos en español)",
+          "lang": "VOSE (subtítulos en español)",
+          "quality": "480p",
+          "duration": 110,
+          "sizeMB": 575,
+          "url": "https://archive.org/download/1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder/1950%20-%20Sunset%20Boulevard%20-%20El%20crep%C3%BAsculo%20de%20los%20dioses%20-%20El%20ocaso%20de%20una%20vida%20-%20Billy%20Wilder%20-%20VOSE.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-pacto-de-sangre-1944",
+      "catalog": "cine-mundo",
+      "title": "Pacto de sangre",
+      "originalTitle": "Double Indemnity",
+      "year": 1944,
+      "tmdbId": 996,
+      "description": "En la ciudad de Los Angeles un agente de una compañía de seguros (Fred MacMurray) y una cliente (Bárbara Stanwyck) traman asesinar al marido de esta última para así cobrar un cuantioso y falso seguro de accidentes. Todo se complica cuando entra en acción Barton Keyes (Edward G. Robinson), investigador de la empresa de seguros.",
+      "poster": "https://image.tmdb.org/t/p/w500/4cWPB8zFdJwP9oitsgWH8B4J63F.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/byQdu1nzQLI9t1VeoP1xuQfru3L.jpg",
+      "runtime": 107,
+      "genres": [
+        "Crimen",
+        "Suspense"
+      ],
+      "rating": 8.1,
+      "country": "US",
+      "language": "VOSE (subtítulos en español)",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "VOSE (subtítulos en español)",
+          "lang": "VOSE (subtítulos en español)",
+          "quality": "720p",
+          "duration": 108,
+          "sizeMB": 1863,
+          "url": "https://archive.org/download/1944-double-indemnity-billy-wilder-vose/1944%20-%20Double%20Indemnity%20-%20Billy%20Wilder%20-%20VOSE.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-gabinete-del-dr-caligari-1920",
+      "catalog": "cine-mundo",
+      "title": "El gabinete del Dr. Caligari",
+      "originalTitle": "Das Cabinet des Dr. Caligari",
+      "year": 1920,
+      "tmdbId": 234,
+      "description": "Francis, un joven, recuerda en su memoria las horribles experiencias por las que él y su prometida Jane pasaron recientemente. Francis y su amigo Alan visitan El gabinete del Dr. Caligari, una exhibición donde el misterioso doctor muestra al sonámbulo Cesare, y lo despierta por unos momentos de su sueño de muerte.",
+      "poster": "https://image.tmdb.org/t/p/w500/xehDbRVWuS31FBU73AUIoiVePIe.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sLq72hBx8Xs2IISVsZJqgjOd31b.jpg",
+      "runtime": 76,
+      "genres": [
+        "Drama",
+        "Terror",
+        "Suspense",
+        "Crimen"
+      ],
+      "rating": 7.9,
+      "country": "DE",
+      "language": "VOSE (subtítulos en español)",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "VOSE (subtítulos en español)",
+          "lang": "VOSE (subtítulos en español)",
+          "quality": "480p",
+          "duration": 77,
+          "sizeMB": 460,
+          "url": "https://archive.org/download/elgabinetedeldoctorcaligari1920vose/El%20Gabinete%20del%20Doctor%20Caligari%20(1920)%20VOSE.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-el-halcon-maltes-1941",
+      "catalog": "cine-mundo",
+      "title": "El halcón maltés",
+      "originalTitle": "The Maltese Falcon",
+      "year": 1941,
+      "tmdbId": 963,
+      "description": "El detective privado Sam Spade toma un caso que le lleva a conocer a tres excéntricos criminales en busca de una estatuilla de valor incalculable.",
+      "poster": "https://image.tmdb.org/t/p/w500/zFs0brybfDHNwpfXQVyjFyam8uw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5lMm0MmAviP6DF45nxBVOT9LCwK.jpg",
+      "runtime": 101,
+      "genres": [
+        "Misterio",
+        "Crimen",
+        "Suspense"
+      ],
+      "rating": 7.7,
+      "country": "US",
+      "language": "Castellano",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Castellano",
+          "lang": "Castellano",
+          "quality": "720p",
+          "duration": 96,
+          "sizeMB": 2033,
+          "url": "https://archive.org/download/el-halcon-maltes-hd/El%20halc%C3%B3n%20malt%C3%A9s%20HD.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-metropolis-1927",
+      "catalog": "cine-mundo",
+      "title": "Metrópolis",
+      "originalTitle": "Metropolis",
+      "year": 1927,
+      "tmdbId": 19,
+      "description": "En una megalópolis del año 2000, los obreros están condenados a vivir recluidos en un gueto subterráneo, donde se encuentra el corazón industrial de la ciudad. Sin embargo, incitados por un robot, se rebelan contra la clase dominante y amenazan con destruir la ciudad exterior. Freder (Gustav Frölich), el hijo del soberano de Metrópolis, y María, una muchacha de origen humilde, intentarán evitar la destrucción apelando a los sentimientos y al amor.",
+      "poster": "https://image.tmdb.org/t/p/w500/fCWd45ybxghuvaeSMcBsLFKY6PG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eeMoFKxjjiCi6iep2GEZtSAMYIr.jpg",
+      "runtime": 123,
+      "genres": [
+        "Drama",
+        "Ciencia ficción"
+      ],
+      "rating": 8.1,
+      "country": "DE",
+      "language": "Muda (intertítulos)",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Muda (intertítulos)",
+          "lang": "Muda (intertítulos)",
+          "quality": "360p",
+          "duration": 145,
+          "sizeMB": 250,
+          "url": "https://archive.org/download/metropolis_20251011/Metropolis.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cc-ladron-de-bicicletas-1948",
+      "catalog": "cine-mundo",
+      "title": "Ladrón de bicicletas",
+      "originalTitle": "Ladri di biciclette",
+      "year": 1948,
+      "tmdbId": 5156,
+      "description": "En la Roma de la posguerra, Antonio, un obrero en paro, consigue un sencillo trabajo pegando carteles a condición de que posea una bicicleta. De ese modo, a duras penas consigue comprarse una, pero en su primer día de trabajo se la roban. Es así como comienza toda la aventura de Antonio junto con su hijo Bruno por recuperar su bicicleta mientras su esposa María espera en casa junto con su otro hijo.",
+      "poster": "https://image.tmdb.org/t/p/w500/hjo6BPzCuhUkpSzxElOQ68mydrx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kTUUiKGKrdRhJsCcYT3Ivtfuuzh.jpg",
+      "runtime": 93,
+      "genres": [
+        "Drama"
+      ],
+      "rating": 8.2,
+      "country": "IT",
+      "language": "Español",
+      "sources": [
+        {
+          "name": "Internet Archive",
+          "title": "Español",
+          "lang": "Español",
+          "quality": "240p",
+          "duration": 81,
+          "sizeMB": 179,
+          "url": "https://archive.org/download/el-ladron-de-bicicletas-1948/El%20ladron%20de%20bicicletas%20-%201948.mp4"
+        }
+      ]
+    }
+  ]
+}

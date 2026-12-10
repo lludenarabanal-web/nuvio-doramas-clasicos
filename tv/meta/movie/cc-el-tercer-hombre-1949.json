@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "cc-el-tercer-hombre-1949",
+    "type": "movie",
+    "name": "El tercer hombre",
+    "poster": "https://image.tmdb.org/t/p/w500/trsJPVYVnZMPhBrFhAx0jPEVrqa.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/rLLhOCgAjuvlKmjUqVb7P1UAbUI.jpg",
+    "description": "Comienzos de la Guerra Fría, en Viena, 1947. El norteamericano Holly Martins, un mediocre escritor de novelas del Oeste, llega a la capital austríaca cuando la ciudad está dividida en cuatro zonas ocupadas por los estados aliados de la II Guerra Mundial. Holly va a visitar a Harry Lime, un amigo de la infancia que le ha prometido trabajo. Pero su llegada coincide con el entierro de Harry, que ha muerto atropellado por un coche en plena calle. El jefe de la policía militar británica le hace saber a Martins que Lime estaba gravemente implicado en el mercado negro. Pero a Martins no le cuadra un detalle: todos dicen haber visto a dos hombres en el lugar del atropello intentando ayudar a Lime, pero un testigo asegura haber visto a un tercer hombre... Adaptación de la novela homónima de Graham Greene.",
+    "releaseInfo": "1949",
+    "genres": [
+      "Suspense",
+      "Misterio"
+    ],
+    "language": "es",
+    "runtime": "105 min",
+    "country": "GB",
+    "imdbRating": "7.9"
+  }
+}

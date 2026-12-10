@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "cc-los-olvidados-1950",
+    "type": "movie",
+    "name": "Los olvidados",
+    "poster": "https://image.tmdb.org/t/p/w500/s4Gmh7Vld8NgLI8oZNufbpGD1kV.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/5jewDz5RxdarX45djYc8kjGa5Ia.jpg",
+    "description": "Un grupo de delincuentes juveniles vive una vida violenta en los infectos barrios bajos de Ciudad de México; entre ellos Pedro, cuya moralidad es gradualmente corrompida y destruida por los demás.",
+    "releaseInfo": "1950",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "language": "es",
+    "runtime": "82 min",
+    "country": "MX",
+    "imdbRating": "8.1"
+  }
+}

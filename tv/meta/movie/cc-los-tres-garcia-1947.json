@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "cc-los-tres-garcia-1947",
+    "type": "movie",
+    "name": "Los tres García",
+    "poster": "https://image.tmdb.org/t/p/w500/maNjNWwVJdG3dBf3XEJeCLJ1Ryr.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/lHadWN9AM8EovBAGsH73rOpY4q0.jpg",
+    "description": "En el pueblo de San Luis de la Paz viven Luis Antonio (Pedro Infante), José Luis (Abel Salazar) y Luis Manuel (Víctor Manuel Mendoza) García, tres primos pendencieros que únicamente entran en orden cuando su abuela, la enérgica doña Luisa (Sara García), los agarra a bastonazos. La llegada de Lupita Smith (Marga López), prima de los muchachos nacida en los Estados Unidos, desata la competencia entre ellos por conquistar a su rubia pariente. Además, una venganza familiar enfrenta a los García con los temibles primos López.",
+    "releaseInfo": "1947",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "language": "es",
+    "runtime": "118 min",
+    "country": "MX",
+    "imdbRating": "8.2"
+  }
+}

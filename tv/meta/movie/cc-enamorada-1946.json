@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "cc-enamorada-1946",
+    "type": "movie",
+    "name": "Enamorada",
+    "poster": "https://image.tmdb.org/t/p/w500/z5sBg8hIvXz1zi6aPsP1Jbyetm4.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/w9u18uS6xaSxmJuMl5K7fUXijUK.jpg",
+    "description": "Durante la Revolución Mexicana, un general se enamora de la hija de un aristócrata en la ciudad que está ocupando.",
+    "releaseInfo": "1946",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Bélica"
+    ],
+    "language": "es",
+    "runtime": "99 min",
+    "country": "MX",
+    "imdbRating": "7.8"
+  }
+}

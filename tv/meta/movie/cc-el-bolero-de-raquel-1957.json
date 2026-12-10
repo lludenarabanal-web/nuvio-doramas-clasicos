@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-el-bolero-de-raquel-1957",
+    "type": "movie",
+    "name": "El bolero de Raquel",
+    "poster": "https://image.tmdb.org/t/p/w500/iwN9u3lpPZvThBFTnXUyxnCYQBa.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/qWamz8Y88lRkTtjZiywQpDBjeDb.jpg",
+    "description": "Cuenta un episodio de la vida de un bolero de amable corazón que se convierte accidentalmente en tutor de un huérfano, pero sin embargo, pasa todo su tiempo y esfuerzo por el bien del niño.",
+    "releaseInfo": "1957",
+    "genres": [
+      "Comedia"
+    ],
+    "language": "es",
+    "runtime": "101 min",
+    "country": "MX",
+    "imdbRating": "7.4"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "cc-distinto-amanecer-1943",
+    "type": "movie",
+    "name": "Distinto Amanecer",
+    "poster": "https://image.tmdb.org/t/p/w500/xyjl5HmVBNDVPXXQYxpCvWPYCoM.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/yK9IOCPK20cNuQKOEdr8TVJZO8o.jpg",
+    "description": "Octavio intente demostrar que el líder sindical fue asesinado por órdenes del gobernador. Julieta, una compañera de la universidad, ayudará a Octavio a huir de la policía que lo persigue para arrestarlo.",
+    "releaseInfo": "1943",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Suspense"
+    ],
+    "language": "es",
+    "runtime": "90 min",
+    "country": "MX",
+    "imdbRating": "6.7"
+  }
+}

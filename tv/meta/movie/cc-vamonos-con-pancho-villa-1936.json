@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "cc-vamonos-con-pancho-villa-1936",
+    "type": "movie",
+    "name": "¡Vámonos con Pancho Villa!",
+    "poster": "https://image.tmdb.org/t/p/w500/dRGfPAvdAOdOvYCr6Rqw4V91073.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/dfS4SsJdyhZpfucy7xv8VSWDhx.jpg",
+    "description": "Los Leones de San Pablo, seis valientes campesinos, decidieron unirse al ejército de Pancho Villa para ayudar a poner fin al sufrimiento en su comunidad durante la Revolución Mexicana de 1910. Juntos, soportarán las tragedias y dificultades de una guerra civil.",
+    "releaseInfo": "1936",
+    "genres": [
+      "Bélica",
+      "Aventura",
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "92 min",
+    "country": "MX",
+    "imdbRating": "6.9"
+  }
+}

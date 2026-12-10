@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-el-barrendero-1982",
+    "type": "movie",
+    "name": "El barrendero",
+    "poster": "https://image.tmdb.org/t/p/w500/nRi5BXDpBRKFhHQYUKvUGS3Y5D0.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/osiVla253BJvRXWWuzdkoW55BL0.jpg",
+    "description": "Un alegre barrendero,  baila mientras recolecta basura, y las criadas del vecindario se ponen celosas porque invita a otra mujer.",
+    "releaseInfo": "1982",
+    "genres": [
+      "Comedia"
+    ],
+    "language": "es",
+    "runtime": "113 min",
+    "country": "MX",
+    "imdbRating": "7.8"
+  }
+}

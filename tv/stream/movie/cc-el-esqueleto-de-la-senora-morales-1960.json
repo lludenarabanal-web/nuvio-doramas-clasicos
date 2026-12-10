@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "1080p · Español",
+      "description": "84 min · 1341 MB · HTTP directo",
+      "url": "https://archive.org/download/el-esqueleto-de-la-senora-morales_202509/El%20esqueleto%20de%20la%20se%C3%B1ora%20Morales.mp4",
+      "quality": "1080p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

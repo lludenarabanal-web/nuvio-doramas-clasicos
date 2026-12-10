@@ -1,0 +1,466 @@
+{
+  "metas": [
+    {
+      "id": "cc-viridiana-1962",
+      "type": "movie",
+      "name": "Viridiana",
+      "poster": "https://image.tmdb.org/t/p/w500/dcXpg8ELDUZMb8MikPReiwH3lYY.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/2QGuTuyxwCCER9iwSeONW8BAxce.jpg",
+      "description": "Don Jaime (Fernando Rey), un viejo hidalgo español, vive retirado y solitario en su hacienda desde la muerte de su esposa, ocurrida el mismo día de la boda. Un día recibe la visita de su sobrina Viridiana (Silvia Pinal), novicia en un convento, que tiene un gran parecido con su mujer.",
+      "releaseInfo": "1962",
+      "genres": [
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "90 min",
+      "country": "ES",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "cc-el-angel-exterminador-1962",
+      "type": "movie",
+      "name": "El ángel exterminador",
+      "poster": "https://image.tmdb.org/t/p/w500/x68Bah39Oe6cQ33BAAVP7YlhCiQ.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/wJ4HyVZsbZRWH7BS3bLZsvO31rZ.jpg",
+      "description": "Después de una cena en la mansión de los Nóbile, los invitados descubren que, por razones inexplicables, no pueden salir del lugar. Al prolongarse la situación durante varios días, la cortesía en el trato deja paso al más primitivo y brutal instinto de supervivencia. Una parábola sobre la descomposición de una clase social encerrada en sí misma.",
+      "releaseInfo": "1962",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Fantasía"
+      ],
+      "language": "es",
+      "runtime": "93 min",
+      "country": "MX",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "cc-simon-del-desierto-1965",
+      "type": "movie",
+      "name": "Simón del desierto",
+      "poster": "https://image.tmdb.org/t/p/w500/dCTLvPK8vcFPEOJJIIkHjlRxkfA.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/sm7NapjwKYhIH2GzFEgJkiw9hF1.jpg",
+      "description": "Durante más de seis años, Simón el estilita ha hecho penitencia manteniéndose en pie sobre una columna. Un devoto muy rico le regala una columna mejor, y Simón realiza el milagro de devolverle las manos a un mutilado. Durante varios días, mientras Simón sigue haciendo penitencia, el diablo se le aparece y trata de hacerlo caer en la tentación.",
+      "releaseInfo": "1965",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Fantasía"
+      ],
+      "language": "es",
+      "runtime": "45 min",
+      "country": "MX",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "cc-el-verdugo-1963",
+      "type": "movie",
+      "name": "El verdugo",
+      "poster": "https://image.tmdb.org/t/p/w500/izUE1KNCIq3bNIyMtxDKLh7WOna.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/2Pr7CpHan1PUvXafEjczAimZqP2.jpg",
+      "description": "José Luis, empleado en una funeraria, está pensando en emigrar a Alemania para convertirse en un buen mecánico. Enamorado de Carmen, hija de Amadeo, un «administrador de justicia» que parece tener soluciones para todo, será sorprendido con ella en la intimidad, por lo que se ven obligados a casarse. Ante la acuciante falta de medios económicos y la necesidad de buscar un piso para fundar el nuevo hogar, Amadeo, que está a punto de jubilarse, convence a José Luis para que solicite la plaza de verdugo que va a dejar vacante, y con la que tendrá derecho a una vivienda. Basta con que José Luis herede la profesión de su suegro. Esa es la única condición que pone el Patronato de la Vivienda. Presionado por la familia, José Luis acepta y, convencido de que jamás ejercerá, se hace verdugo.",
+      "releaseInfo": "1963",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "91 min",
+      "country": "ES",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "cc-muerte-de-un-ciclista-1955",
+      "type": "movie",
+      "name": "Muerte de un ciclista",
+      "poster": "https://image.tmdb.org/t/p/w500/tEZsQIM6EVujzj3ezXJiaLwt0HI.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/5uWYbklhgBtr9P90IvhY8g4BgR.jpg",
+      "description": "Un profesor de universidad y su amante, una mujer casada de la burguesía, atropellan accidentalemente a un ciclista. Temerorosos de que se descubra el adulterio, deciden ocultar el trágico accidente.  Sin embargo, este accidente pronto despierta la conciencia de él, sobre todo cuando deciden visitar a la familia del ciclista y se dan cuenta de la miseria en la que vive. Mientras Juan revisa sus principios, María José apenas se siente preocupada por lo sucedido, hasta que Rafael Sandoval, un crítico de arte que frecuenta los ambientes de la alta sociedad, comienza a insinuar que sabe algo, aunque no sea cierto. La idílica historia de amor empieza a enfriarse.",
+      "releaseInfo": "1955",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Suspense"
+      ],
+      "language": "es",
+      "runtime": "88 min",
+      "country": "ES",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "cc-surcos-1951",
+      "type": "movie",
+      "name": "Surcos",
+      "poster": "https://image.tmdb.org/t/p/w500/x5G5Oen4mik64ewaFu7Prnm0meW.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/oRg2GM5QjypBcsirPJHvCzmgPRx.jpg",
+      "description": "En los años 40, finalizado el conflicto de la Guerra Civil Española, una familia abandona el campo y emigra a Madrid con la esperanza de mejorar sus condiciones de vida. Sin embargo, la vida en la ciudad es cruel y está llena de desengaños y penalidades. Manuel, el padre, encuentra trabajo en una fundición, pero no puede soportar el ritmo de trabajo. Pepe, el hijo mayor, se dedica a turbios asuntos relacionados con el estraperlo. Manolo, el hijo menor, encuentra trabajo como chico de los recados, y Tonia, la hermana, empieza a trabajar como asistenta.",
+      "releaseInfo": "1951",
+      "genres": [
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "104 min",
+      "country": "ES",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "cc-dios-se-lo-pague-1948",
+      "type": "movie",
+      "name": "Dios se lo pague",
+      "poster": "https://image.tmdb.org/t/p/w500/2aaxWQ4pVtWpLvHTPS9rUUeu6t0.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/yFM1W4Ulz5lu1QeHzvG5bnBaqyP.jpg",
+      "description": "Una mujer jugadora, Nancy, que ostenta su elegancia para disimular su pobreza mientras espera que un hombre adinerado aparezca y se ocupe de ella, conversa con el viejo que mendiga en la puerta de un casino. Poco después, un pretendiente rico y misterioso le ofrece una vida de lujos, aunque alejada de las convenciones sociales.",
+      "releaseInfo": "1948",
+      "genres": [
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "120 min",
+      "country": "AR",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "cc-las-aguas-bajan-turbias-1952",
+      "type": "movie",
+      "name": "Las aguas bajan turbias",
+      "poster": "https://image.tmdb.org/t/p/w500/sktRpfW4ga69nmnW637ApAwncfL.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/8PwHorTc9fNKDSfi9sEXWqbjvnf.jpg",
+      "description": "Los hermanos Santos y Rufino Peralta se emplean como trabajadores en los yerbatales del Alto Paraná. Allí se encontrarán con condiciones infrahumanas de trabajo y la codicia de los patrones. Además, Santos se enfrentará con un capataz por el amor de Amelia. La rebelión va madurando, al tiempo que se va gestando la formación de un sindicato de trabajadores.",
+      "releaseInfo": "1952",
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "language": "es",
+      "runtime": "92 min",
+      "country": "AR",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "cc-memorias-del-subdesarrollo-1968",
+      "type": "movie",
+      "name": "Memorias del subdesarrollo",
+      "poster": "https://image.tmdb.org/t/p/w500/xViL8NUM9E9PXA71cr5BXBlXOfs.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/mE58wQKaXb09zjrGrCVjWrkp7Xn.jpg",
+      "description": "Que las contradicciones del burgués reflejan las de la sociedad dominada por la burguesía, lo demuestra esta amarga historia, que hubiera sido intrascendente si no hubiera ocurrido en los vertiginosos días de la revolución, cuando todas las contradicciones se pusieron al rojo vivo. La película ofrece un monólogo interior dirigido a la calle. Inspirada en la novela homónima de Edmundo Desnoes.",
+      "releaseInfo": "1968",
+      "genres": [
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "99 min",
+      "country": "CU",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "cc-la-muerte-de-un-burocrata-1966",
+      "type": "movie",
+      "name": "La muerte de un burócrata",
+      "poster": "https://image.tmdb.org/t/p/w500/fvyjMrzLJfPoin4s50zuKx4c2Tb.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/a8kLcUyRNWllXyyazDe2slmLV2B.jpg",
+      "description": "Es una sátira de la burocracia cubana de la época posterior a la revolución, y de lo enrevesado que puede llegar a ser conseguir cosas aparentemente sencillas.",
+      "releaseInfo": "1966",
+      "genres": [
+        "Comedia"
+      ],
+      "language": "es",
+      "runtime": "84 min",
+      "country": "CU",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "cc-el-espiritu-de-la-colmena-1973",
+      "type": "movie",
+      "name": "El espíritu de la colmena",
+      "poster": "https://image.tmdb.org/t/p/w500/ueefcFKn9qoAQqjSWY6H9xjjLU2.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/4vbL72K9uVaMLhnvmdg1So7kqex.jpg",
+      "description": "A raíz de la Guerra Civil española, Ana, una sensible niña de siete años de una aldea rural española, queda traumatizada después de que un proyeccionista ambulante proyecta una copia del \"Frankenstein\" de James Whale de 1931 para el pueblo. El joven está profundamente perturbado por las escenas en las que el monstruo asesina a la niña y luego es asesinado por los aldeanos. Le pregunta a su hermana sobre las profundidades de la vida y la muerte y le cree a su hermano mayor cuando le dice que el monstruo no está muerto, sino que existe como un espíritu que habita en un granero cercano. Cuando un soldado leal, un fugitivo del ejército victorioso de Franco, se esconde en el granero, Ana pasa de la realidad a un mundo de fantasía propio.",
+      "releaseInfo": "1973",
+      "genres": [
+        "Drama",
+        "Fantasía"
+      ],
+      "language": "es",
+      "runtime": "99 min",
+      "country": "ES",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "cc-cria-cuervos-1976",
+      "type": "movie",
+      "name": "Cría cuervos",
+      "poster": "https://image.tmdb.org/t/p/w500/kbe6KjerFbvXaQvLkwa8KCoUlDJ.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/sc600L1efonWcAm1HDA6WMAAmn0.jpg",
+      "description": "Ana, una niña de ocho años que vive en Madrid con su abuela y sus dos hermanas, llora la muerte de su madre.",
+      "releaseInfo": "1976",
+      "genres": [
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "105 min",
+      "country": "ES",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "cc-el-mundo-sigue-1965",
+      "type": "movie",
+      "name": "El mundo sigue",
+      "poster": "https://image.tmdb.org/t/p/w500/kc30bNd44EtN6Wq5qg9o2WbVNSQ.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/4QG8VZpefSmTstnBbISdg44ESqW.jpg",
+      "description": "Eloísa, una abnegada esposa y madre eficiente, vive en el madrileño barrio de Maravillas con su marido, un violento guardia municipal; su hijo, un santurrón que se pasa la vida estudiando y rezando para expiar los pecados de su familia; y sus dos hijas, obsesionadas con la riqueza, que se profesan mutuamente un odio profundo.",
+      "releaseInfo": "1965",
+      "genres": [
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "119 min",
+      "country": "ES",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "cc-los-golfos-1960",
+      "type": "movie",
+      "name": "Los golfos",
+      "poster": "https://image.tmdb.org/t/p/w500/j5r2H4KqokTowdqR2hF2NC6pSEO.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/oOKt0b5BBYZmCekNiIK23PMMklk.jpg",
+      "description": "Un grupo de amigos que sobreviven penosamente en los arrabales de Madrid cometen pequeños delitos con el propósito de financiar el debut como torero de uno de ellos.",
+      "releaseInfo": "1960",
+      "genres": [
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "83 min",
+      "country": "ES",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "cc-la-ciudad-no-es-para-mi-1966",
+      "type": "movie",
+      "name": "La ciudad no es para mí",
+      "poster": "https://image.tmdb.org/t/p/w500/72PHgoS36On1BCowkff4DeTYdw2.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/yykBTeS8oaPg0M3NkUaajDPeQ06.jpg",
+      "description": "Un viudo de pueblo se va a vivir a la ciudad con su hijo, un médico famoso y su familia, pero no puede adaptarse al ambiente en que éstos se desenvuelven. Eduardo Fajardo, Francisco Martínez Soria, Doris Coll, Cristina Galbó, José Sacristán. Dirigida por Pedro Lazaga.",
+      "releaseInfo": "1966",
+      "genres": [
+        "Comedia"
+      ],
+      "language": "es",
+      "runtime": "92 min",
+      "country": "ES",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "cc-sor-citroen-1967",
+      "type": "movie",
+      "name": "Sor Citroen",
+      "poster": "https://image.tmdb.org/t/p/w500/onCW28gMja6xGCJLwzbqJtxSUXH.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/23CnZOVFQRwe0vflKYiBOif5YKg.jpg",
+      "description": "Madrid, España. Cuando una comunidad religiosa que regenta un orfanato compra un coche, la vivaracha e intrépida hermana Tomasa acepta la tarea de ponerse al volante.",
+      "releaseInfo": "1967",
+      "genres": [
+        "Comedia"
+      ],
+      "language": "es",
+      "runtime": "84 min",
+      "country": "ES",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "cc-el-cochecito-1960",
+      "type": "movie",
+      "name": "El cochecito",
+      "poster": "https://image.tmdb.org/t/p/w500/jDh5pJ4EnIEwR9JS7DU0Mt47p6P.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/mJ6SbrfWwviKF1NGp2z89Px7Zij.jpg",
+      "description": "Don Anselmo, un anciano jubilado, decide comprar un cochecito motorizado para discapacitados ya que todos sus amigos pensionistas tienen uno. Su familia se niega rotundamente a que compre el vehículo, así que don Anselmo decide tomar medidas extremas para lograr su objetivo…",
+      "releaseInfo": "1960",
+      "genres": [
+        "Comedia"
+      ],
+      "language": "es",
+      "runtime": "86 min",
+      "country": "ES",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "cc-tiempos-modernos-1936",
+      "type": "movie",
+      "name": "Tiempos Modernos",
+      "poster": "https://image.tmdb.org/t/p/w500/f3uOJseH4oPEo0Sq7WyQ6IwMG4l.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/kSlO1pHpwQfPQdgVPr7dJiJNtJ8.jpg",
+      "description": "Extenuado por el frenético ritmo de la cadena de montaje, un obrero metalúrgico acaba perdiendo la razón. Después de recuperarse en un hospital, sale y es encarcelado por participar en una manifestación en la que se encontraba por casualidad. En la cárcel, también sin pretenderlo, ayuda a controlar un motín, gracias a lo cual queda en libertad. Una vez fuera, reemprende la lucha por la supervivencia en compañía de una joven huérfana a la que conoce en la calle.",
+      "releaseInfo": "1936",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "language": "es",
+      "runtime": "87 min",
+      "country": "US",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "cc-los-siete-samurais-1954",
+      "type": "movie",
+      "name": "Los Siete Samuráis",
+      "poster": "https://image.tmdb.org/t/p/w500/zr4DkzWIMjaWtj6hlsbN6dnNeTX.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
+      "description": "Una banda de forajidos atemorizan a los habitantes de un pequeño pueblo, saqueándolos periódicamente sin piedad. Para repeler estos ataques, los aldeanos deciden contratar a mercenarios. Finalmente, consiguen los servicios de 7 guerreros, 7 samurais dispuestos a defenderlos a cambio, tan solo, de cobijo y comida.",
+      "releaseInfo": "1954",
+      "genres": [
+        "Acción",
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "207 min",
+      "country": "JP",
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "cc-el-tercer-hombre-1949",
+      "type": "movie",
+      "name": "El tercer hombre",
+      "poster": "https://image.tmdb.org/t/p/w500/trsJPVYVnZMPhBrFhAx0jPEVrqa.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/rLLhOCgAjuvlKmjUqVb7P1UAbUI.jpg",
+      "description": "Comienzos de la Guerra Fría, en Viena, 1947. El norteamericano Holly Martins, un mediocre escritor de novelas del Oeste, llega a la capital austríaca cuando la ciudad está dividida en cuatro zonas ocupadas por los estados aliados de la II Guerra Mundial. Holly va a visitar a Harry Lime, un amigo de la infancia que le ha prometido trabajo. Pero su llegada coincide con el entierro de Harry, que ha muerto atropellado por un coche en plena calle. El jefe de la policía militar británica le hace saber a Martins que Lime estaba gravemente implicado en el mercado negro. Pero a Martins no le cuadra un detalle: todos dicen haber visto a dos hombres en el lugar del atropello intentando ayudar a Lime, pero un testigo asegura haber visto a un tercer hombre... Adaptación de la novela homónima de Graham Greene.",
+      "releaseInfo": "1949",
+      "genres": [
+        "Suspense",
+        "Misterio"
+      ],
+      "language": "es",
+      "runtime": "105 min",
+      "country": "GB",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "cc-el-ocaso-de-una-vida-1950",
+      "type": "movie",
+      "name": "El ocaso de una vida",
+      "poster": "https://image.tmdb.org/t/p/w500/lVoG8Af1mh9ewRMeAYbRq2djhBJ.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/p47ihFj4A7EpBjmPHdTj4ipyq1S.jpg",
+      "description": "Joe Gillis es un joven escritor de segunda fila que, acosado por sus acreedores, se refugia casualmente en la mansión de Norma Desmond, antigua estrella del cine mudo, que vive fuera de la realidad, acompañada únicamente de su fiel criado Max. A partir de ese momento, la actriz pretende que Joe corrija un guión que ella ha escrito y que va a significar su regreso al cine.",
+      "releaseInfo": "1950",
+      "genres": [
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "110 min",
+      "country": "US",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "cc-pacto-de-sangre-1944",
+      "type": "movie",
+      "name": "Pacto de sangre",
+      "poster": "https://image.tmdb.org/t/p/w500/4cWPB8zFdJwP9oitsgWH8B4J63F.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/byQdu1nzQLI9t1VeoP1xuQfru3L.jpg",
+      "description": "En la ciudad de Los Angeles un agente de una compañía de seguros (Fred MacMurray) y una cliente (Bárbara Stanwyck) traman asesinar al marido de esta última para así cobrar un cuantioso y falso seguro de accidentes. Todo se complica cuando entra en acción Barton Keyes (Edward G. Robinson), investigador de la empresa de seguros.",
+      "releaseInfo": "1944",
+      "genres": [
+        "Crimen",
+        "Suspense"
+      ],
+      "language": "es",
+      "runtime": "107 min",
+      "country": "US",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "cc-el-gabinete-del-dr-caligari-1920",
+      "type": "movie",
+      "name": "El gabinete del Dr. Caligari",
+      "poster": "https://image.tmdb.org/t/p/w500/xehDbRVWuS31FBU73AUIoiVePIe.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/sLq72hBx8Xs2IISVsZJqgjOd31b.jpg",
+      "description": "Francis, un joven, recuerda en su memoria las horribles experiencias por las que él y su prometida Jane pasaron recientemente. Francis y su amigo Alan visitan El gabinete del Dr. Caligari, una exhibición donde el misterioso doctor muestra al sonámbulo Cesare, y lo despierta por unos momentos de su sueño de muerte.",
+      "releaseInfo": "1920",
+      "genres": [
+        "Drama",
+        "Terror",
+        "Suspense",
+        "Crimen"
+      ],
+      "language": "es",
+      "runtime": "76 min",
+      "country": "DE",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "cc-el-halcon-maltes-1941",
+      "type": "movie",
+      "name": "El halcón maltés",
+      "poster": "https://image.tmdb.org/t/p/w500/zFs0brybfDHNwpfXQVyjFyam8uw.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/5lMm0MmAviP6DF45nxBVOT9LCwK.jpg",
+      "description": "El detective privado Sam Spade toma un caso que le lleva a conocer a tres excéntricos criminales en busca de una estatuilla de valor incalculable.",
+      "releaseInfo": "1941",
+      "genres": [
+        "Misterio",
+        "Crimen",
+        "Suspense"
+      ],
+      "language": "es",
+      "runtime": "101 min",
+      "country": "US",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "cc-metropolis-1927",
+      "type": "movie",
+      "name": "Metrópolis",
+      "poster": "https://image.tmdb.org/t/p/w500/fCWd45ybxghuvaeSMcBsLFKY6PG.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/eeMoFKxjjiCi6iep2GEZtSAMYIr.jpg",
+      "description": "En una megalópolis del año 2000, los obreros están condenados a vivir recluidos en un gueto subterráneo, donde se encuentra el corazón industrial de la ciudad. Sin embargo, incitados por un robot, se rebelan contra la clase dominante y amenazan con destruir la ciudad exterior. Freder (Gustav Frölich), el hijo del soberano de Metrópolis, y María, una muchacha de origen humilde, intentarán evitar la destrucción apelando a los sentimientos y al amor.",
+      "releaseInfo": "1927",
+      "genres": [
+        "Drama",
+        "Ciencia ficción"
+      ],
+      "language": "es",
+      "runtime": "123 min",
+      "country": "DE",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "cc-ladron-de-bicicletas-1948",
+      "type": "movie",
+      "name": "Ladrón de bicicletas",
+      "poster": "https://image.tmdb.org/t/p/w500/hjo6BPzCuhUkpSzxElOQ68mydrx.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/kTUUiKGKrdRhJsCcYT3Ivtfuuzh.jpg",
+      "description": "En la Roma de la posguerra, Antonio, un obrero en paro, consigue un sencillo trabajo pegando carteles a condición de que posea una bicicleta. De ese modo, a duras penas consigue comprarse una, pero en su primer día de trabajo se la roban. Es así como comienza toda la aventura de Antonio junto con su hijo Bruno por recuperar su bicicleta mientras su esposa María espera en casa junto con su otro hijo.",
+      "releaseInfo": "1948",
+      "genres": [
+        "Drama"
+      ],
+      "language": "es",
+      "runtime": "93 min",
+      "country": "IT",
+      "imdbRating": "8.2"
+    }
+  ]
+}

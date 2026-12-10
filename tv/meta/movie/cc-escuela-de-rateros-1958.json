@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "cc-escuela-de-rateros-1958",
+    "type": "movie",
+    "name": "Escuela de rateros",
+    "poster": "https://image.tmdb.org/t/p/w500/ink49nv7Rj90ttbIi7dOPm1zvvi.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/lUWy6JIs3HF8m9VGVvZN20Ol773.jpg",
+    "description": "Un ladrón de joyas quiere obligar a su examigo y cómplice Victor, quien ahora es un actor y violinista en cometer un robo juntos.",
+    "releaseInfo": "1958",
+    "genres": [
+      "Comedia",
+      "Crimen"
+    ],
+    "language": "es",
+    "runtime": "95 min",
+    "country": "MX",
+    "imdbRating": "7.7"
+  }
+}

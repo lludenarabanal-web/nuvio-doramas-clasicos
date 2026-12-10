@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "cc-el-compadre-mendoza-1934",
+    "type": "movie",
+    "name": "El compadre Mendoza",
+    "poster": "https://image.tmdb.org/t/p/w500/b56SuoyQWualtXkHmrVN6HROZiD.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/9gaXGopE4uZMq2CHyCZE2UbdK8o.jpg",
+    "description": "En plena Revolución Mexicana, el terrateniente Mendoza se las ingenia para quedar bien tanto con el gobierno como con el grupo revolucionario. Para el primero, es partidario de Huerta. Para el segundo, partidario de Zapata. Según la preferencia política de quien lo visite en su hacienda, manda poner los retratos de Huerta o de Zapata, y organiza una fiesta en honor de sus visitantes. No obstante, el tiempo pasa y la situación se vuelve insostenible. ¿Por quién tomará partido?",
+    "releaseInfo": "1934",
+    "genres": [
+      "Drama",
+      "Bélica"
+    ],
+    "language": "es",
+    "runtime": "85 min",
+    "country": "MX",
+    "imdbRating": "6.7"
+  }
+}

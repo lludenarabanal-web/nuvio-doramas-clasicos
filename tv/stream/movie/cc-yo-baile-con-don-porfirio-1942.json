@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "360p · Español",
+      "description": "100 min · 275 MB · HTTP directo",
+      "url": "https://archive.org/download/yo-baile-con-don-porfirio-emiliotuero/YO%20BAILE%20CON%20DON%20PORFIRIO.mp4",
+      "quality": "360p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "cc-el-profe-1971",
+    "type": "movie",
+    "name": "El Profe",
+    "poster": "https://image.tmdb.org/t/p/w500/9UJIzv7raCVIcZMuUfsvkgXW6lW.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/3wGH8zyy8mZTJbklkjI3iyncomW.jpg",
+    "description": "Cantinflas es un profesor enviado a una pequeña ciudad en el medio de la nada, en donde pide una escuela para poder enseñar. Acaba de darle la mano a la ciudad. Cuando llega llega a conocer a los líderes corruptos que a través de la película tratan de hacerle salir. A pesar de que está siendo acosado se puede ver lo mucho que se preocupa por los niños y sus circunstancias. Él se ocupa de los problemas mediante el uso de sus comentarios hilarantes.",
+    "releaseInfo": "1971",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Familia"
+    ],
+    "language": "es",
+    "runtime": "117 min",
+    "country": "MX",
+    "imdbRating": "7.9"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-cria-cuervos-1976",
+    "type": "movie",
+    "name": "Cría cuervos",
+    "poster": "https://image.tmdb.org/t/p/w500/kbe6KjerFbvXaQvLkwa8KCoUlDJ.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/sc600L1efonWcAm1HDA6WMAAmn0.jpg",
+    "description": "Ana, una niña de ocho años que vive en Madrid con su abuela y sus dos hermanas, llora la muerte de su madre.",
+    "releaseInfo": "1976",
+    "genres": [
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "105 min",
+    "country": "ES",
+    "imdbRating": "7.5"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "720p · Español",
+      "description": "81 min · 1381 MB · HTTP directo",
+      "url": "https://archive.org/download/los.-olvidados.-1950.1080p./Los.Olvidados.1950.1080p.BluRay.x264.AAC-%5BYTS.MX%5D.mp4",
+      "quality": "720p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

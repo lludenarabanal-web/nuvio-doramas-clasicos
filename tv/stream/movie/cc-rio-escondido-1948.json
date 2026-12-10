@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "360p · Español",
+      "description": "103 min · 173 MB · HTTP directo",
+      "url": "https://archive.org/download/rioescondido/pelicula-rio-escondido-con-maria-felix-y-carlos-lopez-moctezuma-cine-de-oro-mexicano-ytmp4.savetube.vip.mp4",
+      "quality": "360p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

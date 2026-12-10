@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-el-portero-1950",
+    "type": "movie",
+    "name": "El Portero",
+    "poster": "https://image.tmdb.org/t/p/w500/eK4yWDnNCDUIRkSbufSlcmRF98W.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/2kTDOKW5mEqPbKKTJUkjr85dFvz.jpg",
+    "description": "El portero de un popular edificio es un hombre muy generoso, siempre dispuesto a ayudar a todo el mundo. Esta enamorado de María Rosa, una joven inválida y hace lo imposible hasta conseguir que la operen y recupere la movilidad; pero la joven esta enamorada de un apuesto teniente.",
+    "releaseInfo": "1950",
+    "genres": [
+      "Comedia"
+    ],
+    "language": "es",
+    "runtime": "113 min",
+    "country": "MX",
+    "imdbRating": "7.8"
+  }
+}

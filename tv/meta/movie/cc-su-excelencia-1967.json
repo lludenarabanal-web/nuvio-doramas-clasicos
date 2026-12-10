@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "cc-su-excelencia-1967",
+    "type": "movie",
+    "name": "Su Excelencia",
+    "poster": "https://image.tmdb.org/t/p/w500/tk8siRaXDF8YRdS1zBD2S4c2O1Z.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/8Bwag72rklgGnGmNfoomkK1kGHg.jpg",
+    "description": "Lopitos, que es horriblemente ineficaz, pero rápido de ingenio, está invitado (a causa de la superstición del actual embajador alrededor de 13 sentado a una comida) a un banquete con la asistencia de los embajadores de ambas superpotencias. Después de la noticia de una serie de golpes de estado en Los Cocos llega durante toda la comida, Lopitos se convierte en el embajador oficial. En una cumbre de líderes mundiales, los representantes de las dos superpotencias del mundo cortejan las lealtades de los diplomáticos del tercer mundo para inclinar el equilibrio del poder global en su favor. El último diplomático que permaneció sin alineación, Lopitos en lugar harangues las superpotencias por violar los derechos de los países en desarrollo a la libre determinación, hablando con ellos con su punto de vista como un ciudadano no como embajador porque organizó su fallecimiento como embajador un día antes de su discurso.",
+    "releaseInfo": "1967",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "134 min",
+    "country": "MX",
+    "imdbRating": "8.1"
+  }
+}

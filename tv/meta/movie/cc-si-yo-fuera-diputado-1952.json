@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-si-yo-fuera-diputado-1952",
+    "type": "movie",
+    "name": "Si yo fuera diputado",
+    "poster": "https://image.tmdb.org/t/p/w500/qh9FQJxmPKCXSmJkll7bhd8TBzx.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/oNAf3P2qxcQp02AmcZJvOiHNMsI.jpg",
+    "description": "Cantinflas es un singular barbero (peluquero en otras zonas de Latinoamérica), quien intercambia con un anciano vecino de profesión abogado, lecciones de leyes a cambio de cortes de cabello y rasuradas. Éste le propone asesoramiento para defender en los tribunales a los desfavorecidos del barrio. Su éxito le procura los votos de diputado, ya que el otro candidato, don Próculo, no es aceptado por nadie más que por sus propios guardaespaldas. Don Próculo hará uso de cuanta artimaña conozca para ganar las elecciones por la Diputación, y también por el cariño de \"Sarita\"",
+    "releaseInfo": "1952",
+    "genres": [
+      "Comedia"
+    ],
+    "language": "es",
+    "runtime": "95 min",
+    "country": "MX",
+    "imdbRating": "7.4"
+  }
+}

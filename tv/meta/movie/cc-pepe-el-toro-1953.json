@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-pepe-el-toro-1953",
+    "type": "movie",
+    "name": "Pepe El Toro",
+    "poster": "https://image.tmdb.org/t/p/w500/vsJRIFfCFBo4aesXTcv8QRGIC5B.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/zpBrbGFamyqyawXbMjlcXFKbnXo.jpg",
+    "description": "La vida sencilla y los valores de lealtad y solidaridad de la gente humilde en el ambiente del boxeo profesional, son la trama de esta película, donde Pepe el Toro muestra el esfuerzo y las tragedias que se viven en esta profesión.",
+    "releaseInfo": "1953",
+    "genres": [
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "120 min",
+    "country": "MX",
+    "imdbRating": "6.5"
+  }
+}

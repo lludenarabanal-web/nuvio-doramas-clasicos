@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "cc-el-verdugo-1963",
+    "type": "movie",
+    "name": "El verdugo",
+    "poster": "https://image.tmdb.org/t/p/w500/izUE1KNCIq3bNIyMtxDKLh7WOna.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/2Pr7CpHan1PUvXafEjczAimZqP2.jpg",
+    "description": "José Luis, empleado en una funeraria, está pensando en emigrar a Alemania para convertirse en un buen mecánico. Enamorado de Carmen, hija de Amadeo, un «administrador de justicia» que parece tener soluciones para todo, será sorprendido con ella en la intimidad, por lo que se ven obligados a casarse. Ante la acuciante falta de medios económicos y la necesidad de buscar un piso para fundar el nuevo hogar, Amadeo, que está a punto de jubilarse, convence a José Luis para que solicite la plaza de verdugo que va a dejar vacante, y con la que tendrá derecho a una vivienda. Basta con que José Luis herede la profesión de su suegro. Esa es la única condición que pone el Patronato de la Vivienda. Presionado por la familia, José Luis acepta y, convencido de que jamás ejercerá, se hace verdugo.",
+    "releaseInfo": "1963",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "91 min",
+    "country": "ES",
+    "imdbRating": "7.6"
+  }
+}

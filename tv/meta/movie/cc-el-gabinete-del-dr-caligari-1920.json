@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "cc-el-gabinete-del-dr-caligari-1920",
+    "type": "movie",
+    "name": "El gabinete del Dr. Caligari",
+    "poster": "https://image.tmdb.org/t/p/w500/xehDbRVWuS31FBU73AUIoiVePIe.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/sLq72hBx8Xs2IISVsZJqgjOd31b.jpg",
+    "description": "Francis, un joven, recuerda en su memoria las horribles experiencias por las que él y su prometida Jane pasaron recientemente. Francis y su amigo Alan visitan El gabinete del Dr. Caligari, una exhibición donde el misterioso doctor muestra al sonámbulo Cesare, y lo despierta por unos momentos de su sueño de muerte.",
+    "releaseInfo": "1920",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Suspense",
+      "Crimen"
+    ],
+    "language": "es",
+    "runtime": "76 min",
+    "country": "DE",
+    "imdbRating": "7.9"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-la-muerte-de-un-burocrata-1966",
+    "type": "movie",
+    "name": "La muerte de un burócrata",
+    "poster": "https://image.tmdb.org/t/p/w500/fvyjMrzLJfPoin4s50zuKx4c2Tb.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/a8kLcUyRNWllXyyazDe2slmLV2B.jpg",
+    "description": "Es una sátira de la burocracia cubana de la época posterior a la revolución, y de lo enrevesado que puede llegar a ser conseguir cosas aparentemente sencillas.",
+    "releaseInfo": "1966",
+    "genres": [
+      "Comedia"
+    ],
+    "language": "es",
+    "runtime": "84 min",
+    "country": "CU",
+    "imdbRating": "7.4"
+  }
+}

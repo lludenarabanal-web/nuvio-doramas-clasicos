@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "cc-metropolis-1927",
+    "type": "movie",
+    "name": "Metrópolis",
+    "poster": "https://image.tmdb.org/t/p/w500/fCWd45ybxghuvaeSMcBsLFKY6PG.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/eeMoFKxjjiCi6iep2GEZtSAMYIr.jpg",
+    "description": "En una megalópolis del año 2000, los obreros están condenados a vivir recluidos en un gueto subterráneo, donde se encuentra el corazón industrial de la ciudad. Sin embargo, incitados por un robot, se rebelan contra la clase dominante y amenazan con destruir la ciudad exterior. Freder (Gustav Frölich), el hijo del soberano de Metrópolis, y María, una muchacha de origen humilde, intentarán evitar la destrucción apelando a los sentimientos y al amor.",
+    "releaseInfo": "1927",
+    "genres": [
+      "Drama",
+      "Ciencia ficción"
+    ],
+    "language": "es",
+    "runtime": "123 min",
+    "country": "DE",
+    "imdbRating": "8.1"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "cc-la-familia-perez-1949",
+    "type": "movie",
+    "name": "La familia Pérez",
+    "poster": "https://image.tmdb.org/t/p/w500/yMijpFGHehAi7OAnqBwsOhUaPPk.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w500/yMijpFGHehAi7OAnqBwsOhUaPPk.jpg",
+    "description": "Gumaro Pérez debe cumplir todos los caprichos de su esposa, quien se jura dama de sociedad aun cuando los Pérez no son una familia adinerada. Para no quedar mal con su esposa, Gumaro pide un préstamo, pero cuando lo recibe, todos sus compañeros de trabajo se lo quitan ya que a todos les debe dinero Ahora Gumero deberá fingir que sí tiene ese préstamo antes de que su esposa se entere de todo.",
+    "releaseInfo": "1949",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "93 min",
+    "country": "MX",
+    "imdbRating": "6.5"
+  }
+}

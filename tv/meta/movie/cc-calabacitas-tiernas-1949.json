@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-calabacitas-tiernas-1949",
+    "type": "movie",
+    "name": "Calabacitas Tiernas",
+    "poster": "https://image.tmdb.org/t/p/w500/7GLtooRW6rk15DWvSgzrwQAt3s6.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/j9P2Ih4aMmaEPc0hOBRA5e2aLNR.jpg",
+    "description": "Accidentalmente, Tin Tan se relaciona con un pícaro empresario arruinado que lo hace pasar por sí mismo para evitar dar la cara ante sus acreedores. En su nueva personalidad, Tin Tan monta un espectáculo musical con hermosas chicas.",
+    "releaseInfo": "1949",
+    "genres": [
+      "Comedia"
+    ],
+    "language": "es",
+    "runtime": "101 min",
+    "country": "MX",
+    "imdbRating": "6.3"
+  }
+}

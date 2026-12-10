@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "480p · Español",
+      "description": "100 min · 554 MB · HTTP directo",
+      "url": "https://archive.org/download/el-libro-de-piedra-1969-sd/El%20Libro%20De%20Piedra%20(1969)%20SD.mp4",
+      "quality": "480p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

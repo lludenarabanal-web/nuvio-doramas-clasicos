@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "cc-yo-baile-con-don-porfirio-1942",
+    "type": "movie",
+    "name": "Yo bailé con Don Porfirio",
+    "poster": "https://image.tmdb.org/t/p/w500/iLC96jrzV0yQoMou2glH2JH7zwv.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/knRETeqcGYTaZfneX1UovoOjPEv.jpg",
+    "description": "Comedia ligera en la que Mapy Cortés y Joaquín Pardavé unen sus talentos, escrita y dirigida por Gilberto Martínez Solares. Aborda la vida de un par de gemelas provenientes de una familia provinciana que emigra a la ciudad; ahí una de ellas comienza a trabajar en un teatro de revista y ocasionalmente es confundida con su hermana, lo que ocasiona problemas con sus respectivos novios.",
+    "releaseInfo": "1942",
+    "genres": [
+      "Comedia",
+      "Música"
+    ],
+    "language": "es",
+    "runtime": "102 min",
+    "country": "MX",
+    "imdbRating": "6"
+  }
+}

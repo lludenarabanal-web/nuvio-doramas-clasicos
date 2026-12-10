@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "cc-el-rey-del-barrio-1950",
+    "type": "movie",
+    "name": "El rey del barrio",
+    "poster": "https://image.tmdb.org/t/p/w500/7UFaB1yqgQBAS4o7hXHojfVNqyX.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/ghJPRcW7cnWnPGkomW8vEgAOXYP.jpg",
+    "description": "Un ferrocarrilero de buen corazón y desinteresado lleva una vida sorprendente en paralelo: es líder de una banda de ladrones y es experto en el arte del disfraz. Es hábil con las manos y es irresistible para las mujeres. Sin embargo, su vida se vuelve aún más complicada cuando Nena, una mujer excéntrica y adinerada, se enamora perdidamente de él y quiere casarse.",
+    "releaseInfo": "1950",
+    "genres": [
+      "Comedia",
+      "Crimen"
+    ],
+    "language": "es",
+    "runtime": "98 min",
+    "country": "MX",
+    "imdbRating": "8.4"
+  }
+}

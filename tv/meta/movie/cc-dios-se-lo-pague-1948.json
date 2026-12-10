@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-dios-se-lo-pague-1948",
+    "type": "movie",
+    "name": "Dios se lo pague",
+    "poster": "https://image.tmdb.org/t/p/w500/2aaxWQ4pVtWpLvHTPS9rUUeu6t0.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/yFM1W4Ulz5lu1QeHzvG5bnBaqyP.jpg",
+    "description": "Una mujer jugadora, Nancy, que ostenta su elegancia para disimular su pobreza mientras espera que un hombre adinerado aparezca y se ocupe de ella, conversa con el viejo que mendiga en la puerta de un casino. Poco después, un pretendiente rico y misterioso le ofrece una vida de lujos, aunque alejada de las convenciones sociales.",
+    "releaseInfo": "1948",
+    "genres": [
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "120 min",
+    "country": "AR",
+    "imdbRating": "6.8"
+  }
+}

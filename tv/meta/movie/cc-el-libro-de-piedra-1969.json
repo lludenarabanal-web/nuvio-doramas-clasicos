@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "cc-el-libro-de-piedra-1969",
+    "type": "movie",
+    "name": "El libro de piedra",
+    "poster": "https://image.tmdb.org/t/p/w500/jfx0gPzmECyZg1z39wl6MR74Ke1.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/c9QSAjnkMX9KocxexKJp3njQ4qc.jpg",
+    "description": "A petición del acaudalado Eugenio Ruvalcaba, la institutriz Julia Septién es contratada para hacerse cargo de la educación de la pequeña Silvia, hija de Eugenio y de su difunta esposa. La niña se comporta de una manera extraña y afirma jugar con Hugo, la estatua de piedra de un niño leyendo un libro que adorna los jardines de la mansión. Lo que al principio parece un simple juego de la imaginación infantil, se va transformando hasta convertirse en una macabra obsesión...",
+    "releaseInfo": "1969",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "language": "es",
+    "runtime": "99 min",
+    "country": "MX",
+    "imdbRating": "7.8"
+  }
+}

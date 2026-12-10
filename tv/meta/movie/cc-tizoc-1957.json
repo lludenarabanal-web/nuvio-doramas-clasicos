@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "cc-tizoc-1957",
+    "type": "movie",
+    "name": "Tizoc",
+    "poster": "https://image.tmdb.org/t/p/w500/ljEXzxsLSe6Lrs4HDmcpZU1zluX.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/A1olW7VVLM5TTaRNUenN3UjMoF5.jpg",
+    "description": "La historia de un indio que da la vida por amor a una mujer blanca, confundiéndola por su belleza con la Vírgen María, luchando contra la sociedad, los prejuicios y la raza. El cree que ella se va a casar con él cuando ella le regala su pañuelo, costumbre dentro de su pueblo indio.",
+    "releaseInfo": "1957",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "language": "es",
+    "runtime": "1 min",
+    "country": "MX",
+    "imdbRating": "7.6"
+  }
+}

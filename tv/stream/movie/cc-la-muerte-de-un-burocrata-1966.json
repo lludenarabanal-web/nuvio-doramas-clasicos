@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "360p · Español",
+      "description": "84 min · 316 MB · HTTP directo",
+      "url": "https://archive.org/download/la-muerte-de-un-burocrata-1966-pelicula-completa-hd/LA%20MUERTE%20DE%20UN%20BUROCRATA%20(1966)%20Pel%C3%ADcula%20Completa%20HD.mp4",
+      "quality": "360p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

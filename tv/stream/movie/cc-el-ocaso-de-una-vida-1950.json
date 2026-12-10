@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "480p · VOSE (subtítulos en español)",
+      "description": "110 min · 575 MB · HTTP directo",
+      "url": "https://archive.org/download/1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder/1950%20-%20Sunset%20Boulevard%20-%20El%20crep%C3%BAsculo%20de%20los%20dioses%20-%20El%20ocaso%20de%20una%20vida%20-%20Billy%20Wilder%20-%20VOSE.mp4",
+      "quality": "480p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

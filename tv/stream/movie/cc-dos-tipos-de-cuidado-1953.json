@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "480p · Español",
+      "description": "109 min · 610 MB · HTTP directo",
+      "url": "https://archive.org/download/dos-tipos-de-cuidado-1953edition-60-fps/DOS%20TIPOS%20DE%20CUIDADO(1953)%7Bedition-60FPS%7D.mp4",
+      "quality": "480p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "cc-ensayo-de-un-crimen-1955",
+    "type": "movie",
+    "name": "Ensayo de un crimen",
+    "poster": "https://image.tmdb.org/t/p/w500/dT5gYM1usXWmxfbcD68JBjxKZpH.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/lgNnEQCRGVibL8NYW5pKZFwdQLI.jpg",
+    "description": "Archibaldo de la Cruz ha visto en su infancia morir a su institutriz, alcanzada por una bala perdida, mientras él se escondía en el ropero de su madre. Ya adulto, la muerte de varias mujeres cercanas a él hacen que Archibaldo crea que es un asesino. Su único argumento es que él deseó todas esas muertes y que las mujeres terminaron siendo asesinadas. Interrogado por un juez, Archibaldo desvela su vida y las razones por las que piensa que debe ser juzgado. Desde su particular punto de vista, él es el verdadero culpable de todos esos crímenes.",
+    "releaseInfo": "1955",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Crimen"
+    ],
+    "language": "es",
+    "runtime": "89 min",
+    "country": "MX",
+    "imdbRating": "7.3"
+  }
+}

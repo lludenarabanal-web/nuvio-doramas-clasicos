@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-el-padrecito-1964",
+    "type": "movie",
+    "name": "El padrecito",
+    "poster": "https://image.tmdb.org/t/p/w500/6JFwd5sPetqxOvVc64idZftcSA6.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/9AGFKROeShI8JtO4xLro6HlyVQm.jpg",
+    "description": "El sacerdote padre Sebastián es asignado a una parroquia de San Jerónimo el Alto, donde no es bien recibido por la comunidad, particularmente por el sacerdote residente Padre Damián. El recién llegado poco a poco gana la confianza de la gente a través del humor, pero con firmeza capta sus corazones por salvar la fiesta de la ciudad por la lucha contra un toro cuando el torero contratado no se muestra.",
+    "releaseInfo": "1964",
+    "genres": [
+      "Comedia"
+    ],
+    "language": "es",
+    "runtime": "130 min",
+    "country": "MX",
+    "imdbRating": "8.2"
+  }
+}

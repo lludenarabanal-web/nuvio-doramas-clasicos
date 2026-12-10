@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-la-risa-de-la-ciudad-1963",
+    "type": "movie",
+    "name": "La risa de la ciudad",
+    "poster": "https://archive.org/services/img/larisadelaciudad1963gilbertogazcon",
+    "posterShape": "poster",
+    "background": "https://archive.org/services/img/larisadelaciudad1963gilbertogazcon",
+    "description": "Un grupo de marginados vive ilegalmente en un terreno y sus miembros trabajan de criqueros, cantantes y carteristas. Los habitantes se mudan a un conjunto habitacional, debido a un incendio y ahí aprenden nuevos oficios.",
+    "releaseInfo": "1963",
+    "genres": [
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "104 min",
+    "country": "MX",
+    "imdbRating": "6.6"
+  }
+}

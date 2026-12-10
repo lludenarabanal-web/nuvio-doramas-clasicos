@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-memorias-del-subdesarrollo-1968",
+    "type": "movie",
+    "name": "Memorias del subdesarrollo",
+    "poster": "https://image.tmdb.org/t/p/w500/xViL8NUM9E9PXA71cr5BXBlXOfs.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/mE58wQKaXb09zjrGrCVjWrkp7Xn.jpg",
+    "description": "Que las contradicciones del burgués reflejan las de la sociedad dominada por la burguesía, lo demuestra esta amarga historia, que hubiera sido intrascendente si no hubiera ocurrido en los vertiginosos días de la revolución, cuando todas las contradicciones se pusieron al rojo vivo. La película ofrece un monólogo interior dirigido a la calle. Inspirada en la novela homónima de Edmundo Desnoes.",
+    "releaseInfo": "1968",
+    "genres": [
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "99 min",
+    "country": "CU",
+    "imdbRating": "7.2"
+  }
+}

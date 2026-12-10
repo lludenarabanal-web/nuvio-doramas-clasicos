@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "cc-la-negra-angustias-1950",
+    "type": "movie",
+    "name": "La negra Angustias",
+    "poster": "https://image.tmdb.org/t/p/w500/ku4oyqQpHvpQF9FqLdXmXS3vxwX.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/r5jTD3P1HMh4DkMyJUKIA6xLPBU.jpg",
+    "description": "La pastora Angustias vive con Crescencia, pero un día su padre se la lleva a un pueblo. Un hombre intenta violarla, ella lo mata y huye. El Picao también quiere abusar de ella y huye con El Huitlacoche. Se hace coronela y apresa al Picao, pero en un tiroteo muere El Huitlacoche y ella se vuelve más aguerrida.",
+    "releaseInfo": "1950",
+    "genres": [
+      "Bélica",
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "82 min",
+    "country": "MX",
+    "imdbRating": "4.9"
+  }
+}

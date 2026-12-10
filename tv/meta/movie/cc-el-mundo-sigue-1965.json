@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-el-mundo-sigue-1965",
+    "type": "movie",
+    "name": "El mundo sigue",
+    "poster": "https://image.tmdb.org/t/p/w500/kc30bNd44EtN6Wq5qg9o2WbVNSQ.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/4QG8VZpefSmTstnBbISdg44ESqW.jpg",
+    "description": "Eloísa, una abnegada esposa y madre eficiente, vive en el madrileño barrio de Maravillas con su marido, un violento guardia municipal; su hijo, un santurrón que se pasa la vida estudiando y rezando para expiar los pecados de su familia; y sus dos hijas, obsesionadas con la riqueza, que se profesan mutuamente un odio profundo.",
+    "releaseInfo": "1965",
+    "genres": [
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "119 min",
+    "country": "ES",
+    "imdbRating": "7.3"
+  }
+}

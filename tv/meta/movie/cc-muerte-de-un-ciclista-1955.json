@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "cc-muerte-de-un-ciclista-1955",
+    "type": "movie",
+    "name": "Muerte de un ciclista",
+    "poster": "https://image.tmdb.org/t/p/w500/tEZsQIM6EVujzj3ezXJiaLwt0HI.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/5uWYbklhgBtr9P90IvhY8g4BgR.jpg",
+    "description": "Un profesor de universidad y su amante, una mujer casada de la burguesía, atropellan accidentalemente a un ciclista. Temerorosos de que se descubra el adulterio, deciden ocultar el trágico accidente.  Sin embargo, este accidente pronto despierta la conciencia de él, sobre todo cuando deciden visitar a la familia del ciclista y se dan cuenta de la miseria en la que vive. Mientras Juan revisa sus principios, María José apenas se siente preocupada por lo sucedido, hasta que Rafael Sandoval, un crítico de arte que frecuenta los ambientes de la alta sociedad, comienza a insinuar que sabe algo, aunque no sea cierto. La idílica historia de amor empieza a enfriarse.",
+    "releaseInfo": "1955",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "language": "es",
+    "runtime": "88 min",
+    "country": "ES",
+    "imdbRating": "7.1"
+  }
+}

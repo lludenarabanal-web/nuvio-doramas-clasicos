@@ -1,0 +1,101 @@
+{
+  "catalogs": [
+    { "id": "cine-mexicano", "name": "Cine Mexicano Clásico" },
+    { "id": "cine-mundo", "name": "Clásicos del Mundo" }
+  ],
+  "movies": [
+    { "ia": "ahiestaeldetalle1940", "q": "Ahí está el detalle", "year": 1940, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "nosotros-los-pobres-1948", "q": "Nosotros los pobres", "year": 1948, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "Ustedes.Los.Ricos", "q": "Ustedes los ricos", "year": 1948, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "pepe-el-toro-1953", "q": "Pepe el Toro", "year": 1953, "catalog": "cine-mexicano", "lang": "Español" },
+    {
+      "ia": "LosTresGarciaPEDROINFANTE", "q": "Los tres García", "year": 1947, "catalog": "cine-mexicano", "lang": "Español",
+      "extra": [
+        { "ia": "los-tres-garcia-1947edition-color", "file": "Los Tres Garcia (1947){edition-COLOR}.mp4", "quality": "1080p", "lang": "Español (colorizado)" }
+      ]
+    },
+    { "ia": "pedroinfantevuelvenlosgarcia", "q": "Vuelven los García", "year": 1947, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "dos-tipos-de-cuidado-1953edition-60-fps", "q": "Dos tipos de cuidado", "year": 1953, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "el-rey-del-barrio-1950", "q": "El rey del barrio", "year": 1950, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "y-2mate.com-tin-tan-calabacitas-tiernas-1948-360p", "q": "Calabacitas tiernas", "year": 1949, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "ELPORTERO", "q": "El portero", "year": 1950, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "si-yo-fuera-diputado-1952_202008", "q": "Si yo fuera diputado", "year": 1952, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "cantinflas-el-profe-1971", "q": "El profe", "year": 1971, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "vamonos-con-pancho-villa", "q": "Vámonos con Pancho Villa", "year": 1936, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "alla-en-el-rancho-grande", "q": "Allá en el Rancho Grande", "year": 1936, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "rioescondido", "q": "Río Escondido", "year": 1948, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "enamorada_202604", "q": "Enamorada", "year": 1946, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "salon.-mexico.-1949.1080p.-blu-ray.x-264-yts.-lt", "q": "Salón México", "year": 1949, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "los.-olvidados.-1950.1080p.", "q": "Los olvidados", "year": 1950, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "ElCompadreMendoza", "q": "El compadre Mendoza", "year": 1934, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "LosTresHuastecos1948", "q": "Los tres huastecos", "year": 1948, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "ElGavilanPolleroSun", "q": "El gavilán pollero", "year": 1953, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "cine.bucanero", "q": "Soy charro de levita", "year": 1949, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "LaOvejaNegrasun", "q": "La oveja negra", "year": 1949, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "ElSeminarista1949sun", "q": "El seminarista", "year": 1949, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "LaFamiliaPerez_201709", "q": "La familia Pérez", "year": 1949, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "el-mago-1949", "q": "El mago", "year": 1949, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "yo-baile-con-don-porfirio-emiliotuero", "q": "Yo bailé con Don Porfirio", "year": 1942, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "distinto-amanecer-julio-bracho-1943", "q": "Distinto amanecer", "year": 1943, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "el-esqueleto-de-la-senora-morales_202509", "q": "El esqueleto de la señora Morales", "year": 1960, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "macario-1960", "q": "Macario", "year": 1960, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "hasta-el-viento-tiene-miedo-1968_202503", "q": "Hasta el viento tiene miedo", "year": 1968, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "el-libro-de-piedra-1969-sd", "q": "El libro de piedra", "year": 1969, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "EnsayoDeUnCrimen", "q": "Ensayo de un crimen", "year": 1955, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "los-caifanes-1967", "q": "Los Caifanes", "year": 1967, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "la-negra-angustias-matilde-landeta-1949", "q": "La negra Angustias", "year": 1949, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "larisadelaciudad1963gilbertogazcon", "q": "La risa de la ciudad", "year": 1963, "catalog": "cine-mexicano", "lang": "Español" },
+    {
+      "ia": "ELBOLERODERAQUEL", "q": "El bolero de Raquel", "year": 1957, "catalog": "cine-mexicano", "lang": "Español",
+      "extra": [
+        { "ia": "el-bolero-de-raquel-1957", "quality": "1080p", "lang": "Español" }
+      ]
+    },
+    { "ia": "ELANALFABETO", "q": "El analfabeto", "year": 1961, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "ElPadrecito_201806", "q": "El padrecito", "year": 1964, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "su-excelencia", "q": "Su excelencia", "year": 1967, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "un-quijote-sin-mancha-1969", "q": "Un quijote sin mancha", "year": 1969, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "el-barrendero_202212", "q": "El barrendero", "year": 1981, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "conserje-en-condominio", "q": "Conserje en condominio", "year": 1974, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "escuela-de-rateros-1958", "q": "Escuela de rateros", "year": 1958, "catalog": "cine-mexicano", "lang": "Español" },
+    { "ia": "tizoc-pelicula-remasterizada-en-hd.-pedro-infante-maria-felix", "q": "Tizoc", "year": 1957, "catalog": "cine-mexicano", "lang": "Español" },
+    {
+      "ia": "ElInocenteSunpex", "q": "El inocente", "year": 1956, "catalog": "cine-mexicano", "lang": "Español",
+      "extra": [
+        { "ia": "el-inocente-pedro-infante-cine-mexicano-en-hd-hd", "quality": "720p", "lang": "Español" }
+      ]
+    },
+
+    { "ia": "viridiana_202108", "q": "Viridiana", "year": 1961, "catalog": "cine-mundo", "lang": "Español" },
+    { "ia": "elangelexterminadorluisbunuel", "q": "El ángel exterminador", "year": 1962, "catalog": "cine-mundo", "lang": "Español" },
+    { "ia": "simonofthedesert", "q": "Simón del desierto", "year": 1965, "catalog": "cine-mundo", "lang": "Español" },
+    { "ia": "el-verdugo-1963-luis-g.-berlanga", "q": "El verdugo", "year": 1963, "catalog": "cine-mundo", "lang": "Español" },
+    { "ia": "pokolenievoseandrzejwajda1955", "q": "Muerte de un ciclista", "year": 1955, "catalog": "cine-mundo", "lang": "Español" },
+    { "ia": "Surcos_201803", "q": "Surcos", "year": 1951, "catalog": "cine-mundo", "lang": "Español" },
+    { "ia": "dios-se-lo-pague-1948", "q": "Dios se lo pague", "year": 1948, "catalog": "cine-mundo", "lang": "Español" },
+    { "ia": "las-aguas-bajan-turbias-1952_202502", "q": "Las aguas bajan turbias", "year": 1952, "catalog": "cine-mundo", "lang": "Español" },
+    { "ia": "MemoriasDelSubdesarrollo", "q": "Memorias del subdesarrollo", "year": 1968, "catalog": "cine-mundo", "lang": "Español" },
+    { "ia": "la-muerte-de-un-burocrata-1966-pelicula-completa-hd", "q": "La muerte de un burócrata", "year": 1966, "catalog": "cine-mundo", "lang": "Español" },
+    { "ia": "ElEspirituDeLaColmena", "q": "El espíritu de la colmena", "year": 1973, "catalog": "cine-mundo", "lang": "Español" },
+    {
+      "ia": "cria-cuervos-1976_202610", "q": "Cría cuervos", "year": 1976, "catalog": "cine-mundo", "lang": "Español",
+      "extra": [
+        { "ia": "cria.-cuervos.-1976.-spanish.-1080p.-blu-ray.-h-264.-aac-vxt", "quality": "1080p", "lang": "Español" }
+      ]
+    },
+    { "ia": "El.Mundo.Sigue", "q": "El mundo sigue", "year": 1963, "catalog": "cine-mundo", "lang": "Español" },
+    { "ia": "los-golfos", "q": "Los golfos", "year": 1960, "catalog": "cine-mundo", "lang": "Español" },
+    { "ia": "la-ciudad-no-es-para-mi-hd", "q": "La ciudad no es para mí", "year": 1966, "catalog": "cine-mundo", "lang": "Español" },
+    { "ia": "sor-citroen-hd", "q": "Sor Citroën", "year": 1967, "catalog": "cine-mundo", "lang": "Español" },
+    { "ia": "el-cochecito-the-little-coach-1960-wo-tcm-segments", "q": "El cochecito", "year": 1960, "catalog": "cine-mundo", "lang": "Español" },
+    { "ia": "snap-save.io-tiempos-modernos-charles-chaplin-espanol-360p.mp4", "q": "Tiempos modernos", "year": 1936, "catalog": "cine-mundo", "lang": "Español" },
+    { "ia": "los-siete-samurais-1954-espanol", "q": "Los siete samuráis", "year": 1954, "catalog": "cine-mundo", "lang": "Español" },
+    { "ia": "1949-the-third-man-el-tercer-hombre-carol-reed-vose", "q": "El tercer hombre", "year": 1949, "catalog": "cine-mundo", "lang": "VOSE (subtítulos en español)" },
+    { "ia": "1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder", "q": "El crepúsculo de los dioses", "year": 1950, "catalog": "cine-mundo", "lang": "VOSE (subtítulos en español)" },
+    { "ia": "1944-double-indemnity-billy-wilder-vose", "q": "Perdición", "year": 1944, "catalog": "cine-mundo", "lang": "VOSE (subtítulos en español)" },
+    { "ia": "elgabinetedeldoctorcaligari1920vose", "q": "El gabinete del doctor Caligari", "year": 1920, "catalog": "cine-mundo", "lang": "VOSE (subtítulos en español)" },
+    { "ia": "el-halcon-maltes-hd", "q": "El halcón maltés", "year": 1941, "catalog": "cine-mundo", "lang": "Castellano" },
+    { "ia": "metropolis_20251011", "q": "Metrópolis", "year": 1927, "catalog": "cine-mundo", "lang": "Muda (intertítulos)" },
+    { "ia": "el-ladron-de-bicicletas-1948", "q": "Ladrón de bicicletas", "year": 1948, "catalog": "cine-mundo", "lang": "Español" }
+  ]
+}

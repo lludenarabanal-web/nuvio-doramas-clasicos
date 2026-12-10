@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "cc-conserje-en-condominio-1974",
+    "type": "movie",
+    "name": "Conserje en Condominio",
+    "poster": "https://image.tmdb.org/t/p/w500/7Sqt5XWnT9PJh5YNS0eupTg3nKO.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/yhb064cdjAAG89HAO7Me6HEsHXs.jpg",
+    "description": "Después de leer en el periódico, Úrsulo corre a buscar empleo. Es el puesto de vigilante de un edificio de apartamentos de lujo habitado por personas más heterogéneas: el modelo profesional, el espiritualista, hippies y todos se vuelven a él para resolver sus problemas. Pero alguien en el edificio, secuestró a una persona importante y Úrsulo se convierte en un investigador privado.",
+    "releaseInfo": "1974",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "118 min",
+    "country": "MX",
+    "imdbRating": "6.9"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "720p · VOSE (subtítulos en español)",
+      "description": "108 min · 1863 MB · HTTP directo",
+      "url": "https://archive.org/download/1944-double-indemnity-billy-wilder-vose/1944%20-%20Double%20Indemnity%20-%20Billy%20Wilder%20-%20VOSE.mp4",
+      "quality": "720p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

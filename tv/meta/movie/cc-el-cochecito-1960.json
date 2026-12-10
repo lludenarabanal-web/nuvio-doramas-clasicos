@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-el-cochecito-1960",
+    "type": "movie",
+    "name": "El cochecito",
+    "poster": "https://image.tmdb.org/t/p/w500/jDh5pJ4EnIEwR9JS7DU0Mt47p6P.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/mJ6SbrfWwviKF1NGp2z89Px7Zij.jpg",
+    "description": "Don Anselmo, un anciano jubilado, decide comprar un cochecito motorizado para discapacitados ya que todos sus amigos pensionistas tienen uno. Su familia se niega rotundamente a que compre el vehículo, así que don Anselmo decide tomar medidas extremas para lograr su objetivo…",
+    "releaseInfo": "1960",
+    "genres": [
+      "Comedia"
+    ],
+    "language": "es",
+    "runtime": "86 min",
+    "country": "ES",
+    "imdbRating": "6.8"
+  }
+}

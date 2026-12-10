@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "480p · VOSE (subtítulos en español)",
+      "description": "105 min · 841 MB · HTTP directo",
+      "url": "https://archive.org/download/1949-the-third-man-el-tercer-hombre-carol-reed-vose/1949%20-%20The%20Third%20Man%20-%20El%20tercer%20hombre%20-%20Carol%20Reed%20-%20VOSE.mp4",
+      "quality": "480p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

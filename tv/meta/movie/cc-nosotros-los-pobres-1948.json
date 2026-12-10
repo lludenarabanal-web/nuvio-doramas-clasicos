@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-nosotros-los-pobres-1948",
+    "type": "movie",
+    "name": "Nosotros los pobres",
+    "poster": "https://image.tmdb.org/t/p/w500/ApnG8a3kNHyOUhuUjs2Zt2i24wC.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/qxncAxaSl8LztlPXUQXxawBgTrh.jpg",
+    "description": "El humilde carpintero Pepe \"El Toro\" vive las alegrías y sinsabores de la pobreza junto a su hija Chachita, su madre paralítica y su novia Celia \"La Chorreada\". Ayudados por un pintoresco grupo de vecinos y amigos, Pepe y su familia librarán una ardua batalla contra la injusticia cuando él es acusado de un asesinato que no cometió.",
+    "releaseInfo": "1948",
+    "genres": [
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "128 min",
+    "country": "MX",
+    "imdbRating": "8.2"
+  }
+}

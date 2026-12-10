@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "cc-el-inocente-1956",
+    "type": "movie",
+    "name": "El inocente",
+    "poster": "https://image.tmdb.org/t/p/w500/8UyuXUT4ybcxQFdb7cTmFcBWmGJ.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/9chLVCUCyezoJr2kLNwRM47IhOo.jpg",
+    "description": "Después de una pelea con su novio en la víspera de Año Nuevo, Mané conduce su automóvil desde la ciudad de México a Cuernavaca para visitar a sus padres en su casa de campo. El auto se descompone en la carretera y Mané tiene que pedir ayuda.\r El mecánico Cruci llega y, después de probar el auto, le ofrece a Mané un paseo en su motocicleta. De vuelta en la casa de Mané, ella lo invita a tomar unas copas para celebrar la víspera de Año Nuevo, se emborrachan y, a la mañana siguiente, llegan los padres de Mané y los encuentran durmiendo juntos.  Sin saber lo que pasó, Mane y Cruci se ven obligados a casarse contra su voluntad.",
+    "releaseInfo": "1956",
+    "genres": [
+      "Comedia",
+      "Música",
+      "Romance"
+    ],
+    "language": "es",
+    "runtime": "99 min",
+    "country": "MX",
+    "imdbRating": "7.1"
+  }
+}

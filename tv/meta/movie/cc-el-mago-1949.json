@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-el-mago-1949",
+    "type": "movie",
+    "name": "El Mago",
+    "poster": "https://image.tmdb.org/t/p/w500/sjE66tZ9QFfTh65yH98ciFOSBUp.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/5YET9m7TTrKyc5bxG9lzSo29buk.jpg",
+    "description": "Cantinflas es esta vez, un clarividente que ve lo que le ocurrirá a las personas en el futuro y lo que ya les pasó. Pero esta vez no puede ver lo que le está por suceder, cuando le piden que se haga pasar por un príncipe oriental. Muchos y poderosos enemigos intentarán dar muerte al supuesto príncipe.",
+    "releaseInfo": "1949",
+    "genres": [
+      "Comedia"
+    ],
+    "language": "es",
+    "runtime": "100 min",
+    "country": "MX",
+    "imdbRating": "7.4"
+  }
+}

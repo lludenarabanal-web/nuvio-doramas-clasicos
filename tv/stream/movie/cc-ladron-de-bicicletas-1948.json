@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "240p · Español",
+      "description": "81 min · 179 MB · HTTP directo",
+      "url": "https://archive.org/download/el-ladron-de-bicicletas-1948/El%20ladron%20de%20bicicletas%20-%201948.mp4",
+      "quality": "240p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

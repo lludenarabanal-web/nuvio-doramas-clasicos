@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-rio-escondido-1948",
+    "type": "movie",
+    "name": "Río escondido",
+    "poster": "https://image.tmdb.org/t/p/w500/mYTBLf8YaAYVQLfIS38A4TaMhxx.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/6NmVVIvESy76dbF6w5xKNPju1rz.jpg",
+    "description": "El presidente ordena a la maestra rural Rosaura ir a trabajar al pueblo de Río Escondido donde se enfrentará con diferentes obstáculos que querrán impedir que cumpla su trabajo. El cacique la pretende y comienza a verse envuelta en muchos problemas pero su único objetivo será cumplir con la encomienda impuesta por el presidente.",
+    "releaseInfo": "1948",
+    "genres": [
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "110 min",
+    "country": "MX",
+    "imdbRating": "6.2"
+  }
+}

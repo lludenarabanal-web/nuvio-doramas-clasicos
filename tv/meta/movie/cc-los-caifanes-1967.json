@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-los-caifanes-1967",
+    "type": "movie",
+    "name": "Los Caifanes",
+    "poster": "https://image.tmdb.org/t/p/w500/5bqviDmyeRntL5kAMNFjEN7Fkyw.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/s8InPXG9h4ZqjAXDdiBpASDpNvo.jpg",
+    "description": "Una pareja a punto de casarse se mezcla con una pandilla de matones en este drama criminal de rutina que subraya la disparidad socioeconómica en la cultura mexicana. La pareja de clase alta viaja junto con forasteros que van de discoteca y recurren a pequeños robos. Después de su aventura, la pareja se pregunta si son adecuados el uno para el otro.",
+    "releaseInfo": "1967",
+    "genres": [
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "95 min",
+    "country": "MX",
+    "imdbRating": "8"
+  }
+}

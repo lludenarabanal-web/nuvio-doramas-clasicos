@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Internet Archive",
+      "title": "480p · Español",
+      "description": "95 min · 517 MB · HTTP directo",
+      "url": "https://archive.org/download/escuela-de-rateros-1958/Escuela%20de%20rateros%20(1958)(Latino-Mex).DescargaCineClasico.Net_rhea1.ia.mp4",
+      "quality": "480p",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

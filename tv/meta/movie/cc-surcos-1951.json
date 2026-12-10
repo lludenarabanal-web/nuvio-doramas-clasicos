@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "cc-surcos-1951",
+    "type": "movie",
+    "name": "Surcos",
+    "poster": "https://image.tmdb.org/t/p/w500/x5G5Oen4mik64ewaFu7Prnm0meW.jpg",
+    "posterShape": "poster",
+    "background": "https://image.tmdb.org/t/p/w780/oRg2GM5QjypBcsirPJHvCzmgPRx.jpg",
+    "description": "En los años 40, finalizado el conflicto de la Guerra Civil Española, una familia abandona el campo y emigra a Madrid con la esperanza de mejorar sus condiciones de vida. Sin embargo, la vida en la ciudad es cruel y está llena de desengaños y penalidades. Manuel, el padre, encuentra trabajo en una fundición, pero no puede soportar el ritmo de trabajo. Pepe, el hijo mayor, se dedica a turbios asuntos relacionados con el estraperlo. Manolo, el hijo menor, encuentra trabajo como chico de los recados, y Tonia, la hermana, empieza a trabajar como asistenta.",
+    "releaseInfo": "1951",
+    "genres": [
+      "Drama"
+    ],
+    "language": "es",
+    "runtime": "104 min",
+    "country": "ES",
+    "imdbRating": "7.2"
+  }
+}
