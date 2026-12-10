@@ -22,9 +22,12 @@ Instalar en **Perfil → Configuración → Contenido y descubrimiento → Compl
 | Cinemeta 3.0.14 | `https://v3-cinemeta.strem.io/manifest.json` |
 | OpenSubtitles v3 | `https://opensubtitles-v3.strem.io/manifest.json` |
 | SubSense 2.4.3 (es + en) | `https://subsense.nepiraw.com/9mlra24a-%7B%22languages%22%3A%5B%22es%22%2C%22en%22%5D%7D/manifest.json` |
-| HentaiStream 1.0.0 | `https://hentaistream-addon.keypop3750.workers.dev/manifest.json` |
+| TV y Cine en Vivo 1.2.0 | `https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/tv-peru-v1/tv/manifest.json` |
 
-Resultado: **5 complementos, 41 catálogos**.
+Resultado: **5 complementos, 46 catálogos**.
+
+> No instalar HentaiStream ni ningún addon +18. Los perfiles deben quedar sin
+> contenido para adultos; el addon publico anterior no se reinstala.
 
 ## 3. Repositorios de proveedores (plugins)
 
@@ -34,7 +37,7 @@ En **Perfil → Configuración → Contenido y descubrimiento → Plugins**:
 |---|---|
 | Nuvio Latam+ 2.2.30 | `https://raw.githubusercontent.com/tico%6cibre/Nuvio/%6dain/manifest.json` |
 | Donghua Extensions 1.1.0 | `https://raw.githubusercontent.com/robertozv80/nuvio-donghua/47488915ecdab3fc29464f0086c5d57756bfa30f/manifest.json` |
-| Doramas Clásicos ES 1.2.0 | `https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/2f591c61928b8945697989f459256a3e6d49982e/manifest.json` |
+| Doramas Clásicos ES 1.2.0 | `https://raw.githubusercontent.com/lludenarabanal-web/nuvio-doramas-clasicos/15861228c91d254f479a990a12e8f0229b9e452b/manifest.json` |
 
 - Activar **Habilitar proveedores de complementos a nivel mundial**.
 - Activar **Proveedores de complementos de grupo por repositorio**.
@@ -146,8 +149,8 @@ En **Perfil → Configuración → Apariencia**:
 - **SISI**: perfil 4, avatar Elle, creado con **Usar addons principales: OFF**
   para que tenga su propia lista de 5 addons.
 
-CoreAngh y DIANA comparten los addons principales (5 complementos, 41
-catálogos). SISI tiene su propia lista, también con 5 complementos y 41
+CoreAngh y DIANA comparten los addons principales (5 complementos, 46
+catálogos). SISI tiene su propia lista, también con 5 complementos y 46
 catálogos. Los tres perfiles usan la misma configuración de reproductor, audio,
 subtítulos, vídeo, TMDB y apariencia. Los interruptores ON/OFF de proveedores
 no se sincronizan entre perfiles: hay que dejarlos como en el paso 4.
@@ -158,16 +161,21 @@ no se sincronizan entre perfiles: hay que dejarlos como en el paso 4.
    - Debe aparecer el proveedor **Doramas Clásicos ES** con el stream
      "Una joya en el palacio (Español)" 480p.
    - Audio español, sin subtítulos en inglés incrustados.
-   - Faltan los episodios 37, 38, 44 y 48.
+   - Faltan solo los episodios 37 y 38; el 44 y el 48 ya están disponibles.
 2. **Escalera al Cielo** T1 E1:
    - Debe aparecer **Doramas Clásicos ES** con el stream 360p.
 3. Un anime (p. ej. Jujutsu Kaisen) para confirmar audio japonés y subtítulos español.
-4. Un hentai desde HentaiStream para confirmar subtítulos español.
+4. **Cine Mexicano Clásico** → *Ahí está el detalle* (1940):
+   - Debe abrir la ficha con póster y sinopsis de TMDB.
+   - Reproducir desde **Internet Archive**, 480p, audio español, HTTP directo.
+5. Repetir la reproducción de una película en cada perfil y reiniciar Nuvio:
+   las filas **Cine Mexicano Clásico** y **Clásicos del Mundo** deben seguir
+   visibles y la película debe seguir reproduciendo.
 
 ## 13. Limitaciones conocidas
 
 - La copia de Internet Archive de *Una joya en el palacio* no tiene los
-  episodios 37, 38, 44 y 48.
+  episodios 37 y 38. El 44 y el 48 sí existen y quedaron habilitados.
 - *Otoño en mi corazón* (TMDB 14807) no tiene fuente en español localizada.
 - Filemoon no se puede resolver (SPA React "Byse Frontend"); DoramaYT solo
   entrega enlaces Pixeldrain.
@@ -177,7 +185,8 @@ no se sincronizan entre perfiles: hay que dejarlos como en el paso 4.
 
 ## 14. Créditos y fuentes
 
-- Internet Archive / catálogo Videoplaytv (audio español).
+- Internet Archive / catálogo Videoplaytv (audio español y cine clásico).
+- TMDB (carátulas y sinopsis de las películas).
 - Repositorios de la comunidad: Nuvio Latam+, Donghua Extensions, SubSense,
-  Cinemeta, OpenSubtitles, HentaiStream.
+  Cinemeta y OpenSubtitles.
 - Configuración armada para el Redmi Note 14 y replicable en otro dispositivo.
