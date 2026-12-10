@@ -1,7 +1,7 @@
 // Proveedor exclusivo para "Una joya en el palacio" (TMDB 333)
 // Fuente: Internet Archive, audio en español, HTTP directo (sin P2P).
 var ARCHIVE_BASE = "https://archive.org/download/videoplaytv-una-joya-en-el-palacio-/Una%20joya%20en%20el%20palacio/";
-var MISSING = [37, 38, 44, 48];
+var MISSING = [37, 38];
 
 function pad2(n) {
   return (n < 10 ? "0" : "") + n;
