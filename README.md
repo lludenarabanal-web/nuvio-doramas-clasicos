@@ -38,6 +38,8 @@ servidos por **HTTP directo** desde Internet Archive. Sin torrent, sin P2P y sin
 
 > La URL usa un commit fijo para que una actualización del repositorio no rompa
 > la instalación. Este commit ya incluye los episodios 44 y 48 de *Una joya*.
+> Los repositorios son **por perfil**: instala la misma URL en cada perfil
+> (CoreAngh, DIANA, SISI). Oculta el teclado antes de pulsar **Instalar**.
 
 ### Addon TV y Cine en Vivo
 
